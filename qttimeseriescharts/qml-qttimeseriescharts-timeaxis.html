@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qtimeaxis.cpp -->
+  <meta name="description" content="Renders time axis.">
+  <title>TimeAxis QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>TimeAxis</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">TimeAxis QML Type</h1>
+<!-- $$$TimeAxis-brief -->
+<p>Renders time axis. <a href="#details">More...</a></p>
+<!-- @@@TimeAxis -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qtimeaxis.html" translate="no">QTimeAxis</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractaxis.html" translate="no">AbstractAxis</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-timeaxis-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#contentWidth-prop" translate="no">contentWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#contentX-prop" translate="no">contentX</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#minBarSpacing-prop" translate="no">minBarSpacing</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#timeZoneIANA-prop" translate="no">timeZoneIANA</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a></b> : date</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a></b> : date</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacingChanged-signal" translate="no">barSpacingChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#contentWidthChanged-signal" translate="no">contentWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#contentXChanged-signal" translate="no">contentXChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#minBarSpacingChanged-signal" translate="no">minBarSpacingChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#rightOffsetChanged-signal" translate="no">rightOffsetChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#timeZoneIANAChanged-signal" translate="no">timeZoneIANAChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMaxChanged-signal" translate="no">visibleDateTimeMaxChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMinChanged-signal" translate="no">visibleDateTimeMinChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-timeaxis.html#setVisibleDateTimeRange-method" translate="no">setVisibleDateTimeRange</a></b>(date <i>from</i>, date <i>to</i>)</li>
+</ul>
+<!-- $$$TimeAxis-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Renders time axis. Time axis is always horizontal.</p>
+<!-- @@@TimeAxis -->
+<h2>Property Documentation</h2>
+<!-- $$$barSpacing -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="barSpacing-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">barSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The bar spacing of the axis.</p>
+<p><a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> consists of an array of discrete items spaced evenly across the whole length, this property defines the width in logical pixels of one bar, a unit on the <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a>. It is a primary variable that defines the zoom of the axis, other scaling properties are derived from it and if modified, they're transformed and modify this variable in the end.</p>
+<p>The default value is 6.0.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#minBarSpacing-prop" translate="no">minBarSpacing</a> and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+</div></div><!-- @@@barSpacing -->
+<br/>
+<!-- $$$contentWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="contentWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">contentWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of all connected series.</p>
+<p>This value is transofrmed from the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and the number of all time bars of the connected series. If modified it is transformed and modifes the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+</div></div><!-- @@@contentWidth -->
+<br/>
+<!-- $$$contentX -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="contentX-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">contentX</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The X coordinate of the first bar of all connected series.</p>
+<p>This value is transofrmed from the <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> property, <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and the number of all time bars of the connected series. If modified it is transformed and modifes the <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variable in the end.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+</div></div><!-- @@@contentX -->
+<br/>
+<!-- $$$minBarSpacing -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="minBarSpacing-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">minBarSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The minimum bar spacing of the axis.</p>
+<p>Limits <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> to a minimum value to prevent zooming out too much with time bars being too thin to discern visually.</p>
+<p>The default value is 2.0.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>.</p>
+</div></div><!-- @@@minBarSpacing -->
+<br/>
+<!-- $$$rightOffset -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rightOffset-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">rightOffset</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The right offset of the axis.</p>
+<p>The distance in time bars from the right edge of the axis to the last time bar of all series connected to the axis. It is a primary variable that defines the pan of the axis, other scaling properties are derived from it and if modified, they're transformed and modify this variable in the end.</p>
+<p>The default value is 0.0.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>.</p>
+</div></div><!-- @@@rightOffset -->
+<br/>
+<!-- $$$timeZoneIANA -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="timeZoneIANA-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">timeZoneIANA</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Time Zone IANA ID of the time axis.</p>
+<p>Specifies the time zone of the axis.</p>
+<div class="admonition warning">
+<p><b>Warning: </b>Because QML uses JavaScript engine, it always automatically converts dates to the time zone of the platform the application runs on. Handling time zones in QML needs special attention.</p>
+</div>
+<p>The default value is <code translate="no">&quot;UTC&quot;</code>.</p>
+</div></div><!-- @@@timeZoneIANA -->
+<br/>
+<!-- $$$visibleDateTimeMax -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleDateTimeMax-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">visibleDateTimeMax</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-date.html" translate="no">date</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The maximum visible date of the axis.</p>
+<p>This value specifies the visible range of the axis. It is transofrmed from the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> and querying time data of the connected series. If modified it is transformed it is not interpolated or extrapolated and takes the closest time from the connected series. It modifes the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>, <a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a>, and <a href="qml-qttimeseriescharts-timeaxis.html#setVisibleDateTimeRange-method" translate="no">setVisibleDateTimeRange</a>().</p>
+</div></div><!-- @@@visibleDateTimeMax -->
+<br/>
+<!-- $$$visibleDateTimeMin -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleDateTimeMin-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">visibleDateTimeMin</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-date.html" translate="no">date</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The minimum visible date of the axis.</p>
+<p>This value specifies the visible range of the axis. It is transofrmed from the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> and querying time data of the connected series. If modified it is transformed it is not interpolated or extrapolated and takes the closest time from the connected series. It modifes the <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>, and <a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a>.</p>
+</div></div><!-- @@@visibleDateTimeMin -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$barSpacingChanged[overload1]$$$barSpacingChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="barSpacingChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">barSpacingChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bar spacing changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBarSpacingChanged</code>.</p>
+</div></div></div><!-- @@@barSpacingChanged -->
+<br/>
+<!-- $$$contentWidthChanged[overload1]$$$contentWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="contentWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">contentWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when content width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onContentWidthChanged</code>.</p>
+</div></div></div><!-- @@@contentWidthChanged -->
+<br/>
+<!-- $$$contentXChanged[overload1]$$$contentXChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="contentXChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">contentXChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when content X changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onContentXChanged</code>.</p>
+</div></div></div><!-- @@@contentXChanged -->
+<br/>
+<!-- $$$minBarSpacingChanged[overload1]$$$minBarSpacingChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="minBarSpacingChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">minBarSpacingChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the minimum bar spacing changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onMinBarSpacingChanged</code>.</p>
+</div></div></div><!-- @@@minBarSpacingChanged -->
+<br/>
+<!-- $$$rightOffsetChanged[overload1]$$$rightOffsetChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rightOffsetChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">rightOffsetChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the right offset changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRightOffsetChanged</code>.</p>
+</div></div></div><!-- @@@rightOffsetChanged -->
+<br/>
+<!-- $$$timeZoneIANAChanged[overload1]$$$timeZoneIANAChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="timeZoneIANAChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">timeZoneIANAChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when <a href="qml-qttimeseriescharts-timeaxis.html#timeZoneIANA-prop" translate="no">timeZoneIANA</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTimeZoneIANAChanged</code>.</p>
+</div></div></div><!-- @@@timeZoneIANAChanged -->
+<br/>
+<!-- $$$visibleDateTimeMaxChanged[overload1]$$$visibleDateTimeMaxChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleDateTimeMaxChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">visibleDateTimeMaxChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when visible maximum time changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVisibleDateTimeMaxChanged</code>.</p>
+</div></div></div><!-- @@@visibleDateTimeMaxChanged -->
+<br/>
+<!-- $$$visibleDateTimeMinChanged[overload1]$$$visibleDateTimeMinChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleDateTimeMinChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">visibleDateTimeMinChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when visible mimumum time changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVisibleDateTimeMinChanged</code>.</p>
+</div></div></div><!-- @@@visibleDateTimeMinChanged -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$setVisibleDateTimeRange[overload1]$$$setVisibleDateTimeRangedatedate -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="setVisibleDateTimeRange-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">setVisibleDateTimeRange</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-date.html" translate="no">date</a></span> <i>from</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-date.html" translate="no">date</a></span> <i>to</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Scales the visible range to the range defined by <i translate="no">from</i> and <i translate="no">to</i> values, it doesn't interpolate or extrapolate time values, it picks the closest available from the connected series.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a>, <a href="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a>, <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, and <a href="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+</div></div><!-- @@@setVisibleDateTimeRange -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

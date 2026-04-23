@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qabstractseries.cpp -->
+  <meta name="description" content="Base class for all series QML types.">
+  <title>QAbstractSeries Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QAbstractSeries</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#public-types">Public Types</a></li>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#protected-functions">Protected Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QAbstractSeries Class</h1>
+<!-- $$$QAbstractSeries-brief -->
+<p>Base class for all series QML types. <a href="#details">More...</a></p>
+<!-- @@@QAbstractSeries -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/series/qabstractseries.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-abstractseries.html" translate="no">AbstractSeries</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qabstractrenderable.html" translate="no">QAbstractRenderable</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qbandseries.html" translate="no">QBandSeries</a>, <a href="qcolorseries.html" translate="no">QColorSeries</a>, <a href="qohlcseries.html" translate="no">QOhlcSeries</a>, and <a href="qvalueseries.html" translate="no">QValueSeries</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qabstractseries-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="public-types">Public Types</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#Representation-enum" translate="no">Representation</a></b> { Line, Area, Histogram, Candlesticks }</td></tr>
+</table></div>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#areaAppearance-prop" translate="no">areaAppearance</a></b> : QAreaAppearance* const</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#autoScaleAnimation-prop" translate="no">autoScaleAnimation</a></b> : QChartsAnimation* const</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#dataResizeAnimation-prop" translate="no">dataResizeAnimation</a></b> : QDataResizeAnimation* const</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#histogramAppearance-prop" translate="no">histogramAppearance</a></b> : QHistogramAppearance* const</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#lastValueAnimation-prop" translate="no">lastValueAnimation</a></b> : QChartsAnimation* const</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#lineAppearance-prop" translate="no">lineAppearance</a></b> : QLineAppearance* const</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#representation-prop" translate="no">representation</a></b> : Representation</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#timeAxis-prop" translate="no">timeAxis</a></b> : QTimeAxis*</li>
+<li class="fn" translate="no"><b><a href="qabstractseries.html#valueAxis-prop" translate="no">valueAxis</a></b> : QValueAxis*</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> QAreaAppearance *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#areaAppearance-prop" translate="no">areaAppearance</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QChartsAnimation *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#autoScaleAnimation-prop" translate="no">autoScaleAnimation</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#connectModelMapper" translate="no">connectModelMapper</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QDataResizeAnimation *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#dataResizeAnimation-prop" translate="no">dataResizeAnimation</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#firstVisibleIndex" translate="no">firstVisibleIndex</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#firstVisibleValue" translate="no">firstVisibleValue</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QHistogramAppearance *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#histogramAppearance-prop" translate="no">histogramAppearance</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#indexToTimeIndex" translate="no">indexToTimeIndex</a></b>(int <i>index</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QChartsAnimation *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lastValueAnimation-prop" translate="no">lastValueAnimation</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lastVisibleIndex" translate="no">lastVisibleIndex</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lastVisibleValue" translate="no">lastVisibleValue</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QLineAppearance *</td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lineAppearance-prop" translate="no">lineAppearance</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QAbstractSeries::Representation </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#representation-prop" translate="no">representation</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#representation-prop" translate="no">setRepresentation</a></b>(QAbstractSeries::Representation <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#timeAxis-prop" translate="no">setTimeAxis</a></b>(QPointer&lt;QTimeAxis&gt; <i>axis</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#valueAxis-prop" translate="no">setValueAxis</a></b>(QPointer&lt;QValueAxis&gt; <i>axis</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QPointer&lt;QTimeAxis&gt; </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#timeAxis-prop" translate="no">timeAxis</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#timeIndexToIndex" translate="no">timeIndexToIndex</a></b>(int <i>timeIndex</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QPointer&lt;QValueAxis&gt; </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#valueAxis-prop" translate="no">valueAxis</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#valueToLogical" translate="no">valueToLogical</a></b>(qreal <i>value</i>) const</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#areaAppearance-prop" translate="no">areaAppearanceChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#autoScaleAnimation-prop" translate="no">autoScaleAnimationChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#dataResizeAnimation-prop" translate="no">dataResizeAnimationChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#histogramAppearance-prop" translate="no">histogramAppearanceChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lastValueAnimation-prop" translate="no">lastValueAnimationChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#lineAppearance-prop" translate="no">lineAppearanceChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#representation-prop" translate="no">representationChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#timeAxis-prop" translate="no">timeAxisChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#valueAxis-prop" translate="no">valueAxisChanged</a></b>()</td></tr>
+</table></div>
+<h2 id="protected-functions">Protected Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#markRenderersDirty" translate="no">markRenderersDirty</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#onModelDataAboutToBeRemoved" translate="no">onModelDataAboutToBeRemoved</a></b>(QAbstractSeries *<i>series</i>, int <i>leftIndex</i>, int <i>rightIndex</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractseries.html#onModelDataChanged" translate="no">onModelDataChanged</a></b>(QAbstractSeries *<i>series</i>, int <i>leftIndex</i>, int <i>rightIndex</i>)</td></tr>
+</table></div>
+<!-- $$$QAbstractSeries-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>The visual representation of the series is configurend by the representation property and configuration of the corresponding appearance properties.</p>
+<p>Specific inherited classes are used instead of the base class.</p>
+</div>
+<!-- @@@QAbstractSeries -->
+<div class="types">
+<h2>Member Type Documentation</h2>
+<!-- $$$Representation$$$Line$$$Area$$$Histogram$$$Candlesticks -->
+<h3 class="fn" translate="no" id="Representation-enum">enum QAbstractSeries::<span class="name">Representation</span></h3>
+<p>Specifies the representation of the series.</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tblval">Value</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">QAbstractSeries::Line</code></td><td class="topAlign tblval"><code translate="no">0</code></td><td class="topAlign">Series rendered as line.</td></tr>
+<tr><td class="topAlign"><code translate="no">QAbstractSeries::Area</code></td><td class="topAlign tblval"><code translate="no">1</code></td><td class="topAlign">Series rendered as area.</td></tr>
+<tr><td class="topAlign"><code translate="no">QAbstractSeries::Histogram</code></td><td class="topAlign tblval"><code translate="no">2</code></td><td class="topAlign">Series rendered as histogram.</td></tr>
+<tr><td class="topAlign"><code translate="no">QAbstractSeries::Candlesticks</code></td><td class="topAlign tblval"><code translate="no">3</code></td><td class="topAlign">Series rendered as candlesticks.</td></tr>
+</table></div>
+<!-- @@@Representation -->
+</div>
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$areaAppearance-prop$$$areaAppearance$$$areaAppearanceChanged -->
+<h3 class="fn" translate="no" id="areaAppearance-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">areaAppearance</span> : <span class="type"><a href="qareaappearance.html" translate="no">QAreaAppearance</a></span>* const</h3>
+<p>Configures area appearance of the series.</p>
+<p>Specifies the configuration the series rendered as area.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QAreaAppearance *</td><td class="memItemRight bottomAlign"><span class="name"><b>areaAppearance</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>areaAppearanceChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html" translate="no">QAreaAppearance</a>.</p>
+<!-- @@@areaAppearance -->
+<!-- $$$autoScaleAnimation-prop$$$autoScaleAnimation$$$autoScaleAnimationChanged -->
+<h3 class="fn" translate="no" id="autoScaleAnimation-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">autoScaleAnimation</span> : <span class="type"><a href="qchartsanimation.html" translate="no">QChartsAnimation</a></span>* const</h3>
+<p>Configures auto scale animation of the series.</p>
+<p>Specifies the configuration of the series auto scale animation. It can be used for parallax effect, when different series scale with different timing from each other and the axis auto scale.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QChartsAnimation *</td><td class="memItemRight bottomAlign"><span class="name"><b>autoScaleAnimation</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>autoScaleAnimationChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qchartsanimation.html" translate="no">QChartsAnimation</a>.</p>
+<!-- @@@autoScaleAnimation -->
+<!-- $$$dataResizeAnimation-prop$$$dataResizeAnimation$$$dataResizeAnimationChanged -->
+<h3 class="fn" translate="no" id="dataResizeAnimation-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">dataResizeAnimation</span> : <span class="type"><a href="qdataresizeanimation.html" translate="no">QDataResizeAnimation</a></span>* const</h3>
+<p>Configures data resize animation of the series.</p>
+<p>Specifies the configuration the series data resize animation.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QDataResizeAnimation *</td><td class="memItemRight bottomAlign"><span class="name"><b>dataResizeAnimation</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>dataResizeAnimationChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qdataresizeanimation.html" translate="no">QDataResizeAnimation</a>.</p>
+<!-- @@@dataResizeAnimation -->
+<!-- $$$histogramAppearance-prop$$$histogramAppearance$$$histogramAppearanceChanged -->
+<h3 class="fn" translate="no" id="histogramAppearance-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">histogramAppearance</span> : <span class="type"><a href="qhistogramappearance.html" translate="no">QHistogramAppearance</a></span>* const</h3>
+<p>Configures histogram appearance of the series.</p>
+<p>Specifies the configuration the series rendered as histogram.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QHistogramAppearance *</td><td class="memItemRight bottomAlign"><span class="name"><b>histogramAppearance</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>histogramAppearanceChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qhistogramappearance.html" translate="no">QHistogramAppearance</a>.</p>
+<!-- @@@histogramAppearance -->
+<!-- $$$lastValueAnimation-prop$$$lastValueAnimation$$$lastValueAnimationChanged -->
+<h3 class="fn" translate="no" id="lastValueAnimation-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">lastValueAnimation</span> : <span class="type"><a href="qchartsanimation.html" translate="no">QChartsAnimation</a></span>* const</h3>
+<p>Configures last value animation of the series.</p>
+<p>Specifies the configuration the series last value animation.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QChartsAnimation *</td><td class="memItemRight bottomAlign"><span class="name"><b>lastValueAnimation</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>lastValueAnimationChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qchartsanimation.html" translate="no">QChartsAnimation</a>.</p>
+<!-- @@@lastValueAnimation -->
+<!-- $$$lineAppearance-prop$$$lineAppearance$$$lineAppearanceChanged -->
+<h3 class="fn" translate="no" id="lineAppearance-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">lineAppearance</span> : <span class="type"><a href="qlineappearance.html" translate="no">QLineAppearance</a></span>* const</h3>
+<p>Configures line appearance of the series.</p>
+<p>Specifies the configuration the series rendered as line.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QLineAppearance *</td><td class="memItemRight bottomAlign"><span class="name"><b>lineAppearance</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>lineAppearanceChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qlineappearance.html" translate="no">QLineAppearance</a>.</p>
+<!-- @@@lineAppearance -->
+<!-- $$$representation-prop$$$representation$$$setRepresentationQAbstractSeries::Representation$$$representationChanged -->
+<h3 class="fn" translate="no" id="representation-prop"><span class="name">representation</span> : <span class="type"><a href="qabstractseries.html#Representation-enum" translate="no">Representation</a></span></h3>
+<p>Representation of the series.</p>
+<p>Specifies how series is represented.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QAbstractSeries::Representation </td><td class="memItemRight bottomAlign"><span class="name"><b>representation</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setRepresentation</b></span>(QAbstractSeries::Representation <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>representationChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@representation -->
+<!-- $$$timeAxis-prop$$$timeAxis$$$setTimeAxisQPointer<QTimeAxis>$$$timeAxisChanged -->
+<h3 class="fn" translate="no" id="timeAxis-prop"><span class="name">timeAxis</span> : <span class="type"><a href="qtimeaxis.html" translate="no">QTimeAxis</a></span>*</h3>
+<p>Time axis of the series.</p>
+<p>Specifies the time axis of the series</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QPointer&lt;QTimeAxis&gt; </td><td class="memItemRight bottomAlign"><span class="name"><b>timeAxis</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> virtual void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTimeAxis</b></span>(QPointer&lt;QTimeAxis&gt; <i>axis</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>timeAxisChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html" translate="no">QTimeAxis</a>.</p>
+<!-- @@@timeAxis -->
+<!-- $$$valueAxis-prop$$$valueAxis$$$setValueAxisQPointer<QValueAxis>$$$valueAxisChanged -->
+<h3 class="fn" translate="no" id="valueAxis-prop"><span class="name">valueAxis</span> : <span class="type"><a href="qvalueaxis.html" translate="no">QValueAxis</a></span>*</h3>
+<p>Value axis of the series.</p>
+<p>Specifies the value axis of the series</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QPointer&lt;QValueAxis&gt; </td><td class="memItemRight bottomAlign"><span class="name"><b>valueAxis</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> virtual void </td><td class="memItemRight bottomAlign"><span class="name"><b>setValueAxis</b></span>(QPointer&lt;QValueAxis&gt; <i>axis</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>valueAxisChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qvalueaxis.html" translate="no">QValueAxis</a>.</p>
+<!-- @@@valueAxis -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$connectModelMapper[overload1]$$$connectModelMapper -->
+<h3 class="fn" translate="no" id="connectModelMapper"><span class="type">void</span> QAbstractSeries::<span class="name">connectModelMapper</span>()</h3>
+<p>Connects the series handlers to model mapper's signals.</p>
+<!-- @@@connectModelMapper -->
+<!-- $$$firstVisibleIndex[overload1]$$$firstVisibleIndex -->
+<h3 class="fn" translate="no" id="firstVisibleIndex"><code class="details extra" translate="no">[invokable]</code> <span class="type">int</span> QAbstractSeries::<span class="name">firstVisibleIndex</span>() const</h3>
+<p>Returns first visible index of the series.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qabstractseries.html#lastVisibleIndex" translate="no">lastVisibleIndex</a>().</p>
+<!-- @@@firstVisibleIndex -->
+<!-- $$$firstVisibleValue[overload1]$$$firstVisibleValue -->
+<h3 class="fn" translate="no" id="firstVisibleValue"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractSeries::<span class="name">firstVisibleValue</span>() const</h3>
+<p>Returns first visible value of the series.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qabstractseries.html#lastVisibleValue" translate="no">lastVisibleValue</a>().</p>
+<!-- @@@firstVisibleValue -->
+<!-- $$$indexToTimeIndex[overload1]$$$indexToTimeIndexint -->
+<h3 class="fn" translate="no" id="indexToTimeIndex"><code class="details extra" translate="no">[invokable]</code> <span class="type">int</span> QAbstractSeries::<span class="name">indexToTimeIndex</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Converts series <i translate="no">index</i> to the index of the connected <a href="qtimeaxis.html" translate="no">QTimeAxis</a>, which is also its logical value.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qabstractseries.html#timeIndexToIndex" translate="no">timeIndexToIndex</a>().</p>
+<!-- @@@indexToTimeIndex -->
+<!-- $$$lastVisibleIndex[overload1]$$$lastVisibleIndex -->
+<h3 class="fn" translate="no" id="lastVisibleIndex"><code class="details extra" translate="no">[invokable]</code> <span class="type">int</span> QAbstractSeries::<span class="name">lastVisibleIndex</span>() const</h3>
+<p>Returns last visible index of the series.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b>lastVisibleIndex().</p>
+<!-- @@@lastVisibleIndex -->
+<!-- $$$lastVisibleValue[overload1]$$$lastVisibleValue -->
+<h3 class="fn" translate="no" id="lastVisibleValue"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractSeries::<span class="name">lastVisibleValue</span>() const</h3>
+<p>Returns last visible value of the series.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qabstractseries.html#firstVisibleValue" translate="no">firstVisibleValue</a>().</p>
+<!-- @@@lastVisibleValue -->
+<!-- $$$markRenderersDirty[overload1]$$$markRenderersDirty -->
+<h3 class="fn" translate="no" id="markRenderersDirty"><code class="details extra" translate="no">[virtual protected]</code> <span class="type">void</span> QAbstractSeries::<span class="name">markRenderersDirty</span>()</h3>
+<p>Marks series internal renderers dirty.</p>
+<!-- @@@markRenderersDirty -->
+<!-- $$$onModelDataAboutToBeRemoved[overload1]$$$onModelDataAboutToBeRemovedQAbstractSeries*intint -->
+<h3 class="fn" translate="no" id="onModelDataAboutToBeRemoved"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractSeries::<span class="name">onModelDataAboutToBeRemoved</span>(<span class="type"><a href="qabstractseries.html" translate="no">QAbstractSeries</a></span> *<i>series</i>, <span class="type">int</span> <i>leftIndex</i>, <span class="type">int</span> <i>rightIndex</i>)</h3>
+<p>Handles model mapper's signal of data removal in the range from <i translate="no">leftIndex</i> to <i translate="no">rightIndex</i> for <i translate="no">series</i>.</p>
+<!-- @@@onModelDataAboutToBeRemoved -->
+<!-- $$$onModelDataChanged[overload1]$$$onModelDataChangedQAbstractSeries*intint -->
+<h3 class="fn" translate="no" id="onModelDataChanged"><code class="details extra" translate="no">[virtual protected]</code> <span class="type">void</span> QAbstractSeries::<span class="name">onModelDataChanged</span>(<span class="type"><a href="qabstractseries.html" translate="no">QAbstractSeries</a></span> *<i>series</i>, <span class="type">int</span> <i>leftIndex</i>, <span class="type">int</span> <i>rightIndex</i>)</h3>
+<p>Handles model mapper's signal of data change in the range from <i translate="no">leftIndex</i> to <i translate="no">rightIndex</i> for <i translate="no">series</i>.</p>
+<!-- @@@onModelDataChanged -->
+<!-- $$$timeIndexToIndex[overload1]$$$timeIndexToIndexint -->
+<h3 class="fn" translate="no" id="timeIndexToIndex"><code class="details extra" translate="no">[invokable]</code> <span class="type">int</span> QAbstractSeries::<span class="name">timeIndexToIndex</span>(<span class="type">int</span> <i>timeIndex</i>) const</h3>
+<p>Converts <i translate="no">timeIndex</i> of the connected <a href="qtimeaxis.html" translate="no">QTimeAxis</a>, which is also its logical value, to a series index.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qabstractseries.html#indexToTimeIndex" translate="no">indexToTimeIndex</a>().</p>
+<!-- @@@timeIndexToIndex -->
+<!-- $$$valueToLogical[overload1]$$$valueToLogicalqreal -->
+<h3 class="fn" translate="no" id="valueToLogical"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractSeries::<span class="name">valueToLogical</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>value</i>) const</h3>
+<p>Converts series <i translate="no">value</i> to the logical value of the connected <a href="qvalueaxis.html" translate="no">QValueAxis</a>.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@valueToLogical -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

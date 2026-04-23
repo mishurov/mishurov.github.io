@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- modelmappers.cpp -->
+  <meta name="description" content="Base class for all model mapper types.">
+  <title>QAbstractModelMapper Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QAbstractModelMapper</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#protected-functions">Protected Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QAbstractModelMapper Class</h1>
+<!-- $$$QAbstractModelMapper-brief -->
+<p>Base class for all model mapper types. <a href="#details">More...</a></p>
+<!-- @@@QAbstractModelMapper -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;datamodel/odelmappers.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-abstractmodelmapper.html" translate="no">AbstractModelMapper</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="https://doc.qt.io/qt/qobject.html" translate="no">QObject</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qbandmodelmapper.html" translate="no">QBandModelMapper</a>, <a href="qohlcmodelmapper.html" translate="no">QOhlcModelMapper</a>, and <a href="qvaluemodelmapper.html" translate="no">QValueModelMapper</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qabstractmodelmapper-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qabstractmodelmapper.html#dateTimeIndex-prop" translate="no">dateTimeIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qabstractmodelmapper.html#model-prop" translate="no">model</a></b> : QAbstractItemModel*</li>
+<li class="fn" translate="no"><b><a href="qabstractmodelmapper.html#orientation-prop" translate="no">orientation</a></b> : Qt::Orientation</li>
+</ul>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#clearGhostData" translate="no">clearGhostData</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#dataGhosting" translate="no">dataGhosting</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QDateTime </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#dateTime" translate="no">dateTime</a></b>(int <i>index</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#dateTimeIndex-prop" translate="no">dateTimeIndex</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#empty" translate="no">empty</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual bool </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#isItemEmpty" translate="no">isItemEmpty</a></b>(int <i>index</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QAbstractItemModel *</td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#model-prop" translate="no">model</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::Orientation </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#orientation-prop" translate="no">orientation</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#setDataGhosting" translate="no">setDataGhosting</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#dateTimeIndex-prop" translate="no">setDateTimeIndex</a></b>(int <i>index</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#model-prop" translate="no">setModel</a></b>(QAbstractItemModel *<i>model</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#orientation-prop" translate="no">setOrientation</a></b>(Qt::Orientation <i>orientation</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#setSeries" translate="no">setSeries</a></b>(QAbstractSeries *<i>series</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#size" translate="no">size</a></b>() const</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#dateTimeIndex-prop" translate="no">dateTimeIndexChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#model-prop" translate="no">modelChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#orientation-prop" translate="no">orientationChanged</a></b>()</td></tr>
+</table></div>
+<h2 id="protected-functions">Protected Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#fillGhostData" translate="no">fillGhostData</a></b>(int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QVariant </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#getData" translate="no">getData</a></b>(int <i>dataIndex</i>, int <i>valueIndex</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QModelIndex </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#modelIndex" translate="no">modelIndex</a></b>(int <i>dataIndex</i>, int <i>valueIndex</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#modelValue" translate="no">modelValue</a></b>(int <i>dataIndex</i>, int <i>valueIndex</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onColumnsAboutToBeRemoved" translate="no">onColumnsAboutToBeRemoved</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onColumnsInserted" translate="no">onColumnsInserted</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onColumnsRemoved" translate="no">onColumnsRemoved</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onDataChanged" translate="no">onDataChanged</a></b>(const QModelIndex &amp;<i>topLeft</i>, const QModelIndex &amp;<i>bottomRight</i>, const QList&lt;int&gt; &amp;<i>roles</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onModelAmended" translate="no">onModelAmended</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onModelDestroyed" translate="no">onModelDestroyed</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onRowsAboutToBeRemoved" translate="no">onRowsAboutToBeRemoved</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onRowsInserted" translate="no">onRowsInserted</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractmodelmapper.html#onRowsRemoved" translate="no">onRowsRemoved</a></b>(const QModelIndex &amp;<i>parent</i>, int <i>first</i>, int <i>last</i>)</td></tr>
+</table></div>
+<!-- $$$QAbstractModelMapper-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Specific inherited classes are used instead of the base class. It is used to connect models to series. It maps model fields to corresponding vales recognisable by series to render data and connects model signals to rerender series on data updates. It also provides a universal interface to access the data rendered by series.</p>
+</div>
+<!-- @@@QAbstractModelMapper -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$dateTimeIndex-prop$$$dateTimeIndex$$$setDateTimeIndexint$$$dateTimeIndexChanged -->
+<h3 class="fn" translate="no" id="dateTimeIndex-prop"><span class="name">dateTimeIndex</span> : <span class="type">int</span></h3>
+<p>This property holds the index of a row or a column containing time data.</p>
+<p>Specifies the index of a row or a column containing time data. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt::Vertical</a>, the value of this property sets the index of the column in the model.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> int </td><td class="memItemRight bottomAlign"><span class="name"><b>dateTimeIndex</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setDateTimeIndex</b></span>(int <i>index</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>dateTimeIndexChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@dateTimeIndex -->
+<!-- $$$model-prop$$$model$$$setModelQAbstractItemModel*$$$modelChanged -->
+<h3 class="fn" translate="no" id="model-prop"><span class="name">model</span> : <span class="type"><a href="https://doc.qt.io/qt/qabstractitemmodel.html" translate="no">QAbstractItemModel</a></span>*</h3>
+<p>This property holds a model connected to the series via this mapper.</p>
+<p>Specifies the the model to connect to the series.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QAbstractItemModel *</td><td class="memItemRight bottomAlign"><span class="name"><b>model</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setModel</b></span>(QAbstractItemModel *<i>model</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>modelChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@model -->
+<!-- $$$orientation-prop$$$orientation$$$setOrientationQt::Orientation$$$orientationChanged -->
+<h3 class="fn" translate="no" id="orientation-prop"><span class="name">orientation</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt::Orientation</a></span></h3>
+<p>This property holds the orientation of the model data.</p>
+<p>Specifies the the orientation of the model data. If it is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt::Vertical</a>, data items are arranged in the series of rows with columns for time, value, etc.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::Orientation </td><td class="memItemRight bottomAlign"><span class="name"><b>orientation</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setOrientation</b></span>(Qt::Orientation <i>orientation</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>orientationChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@orientation -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$clearGhostData[overload1]$$$clearGhostData -->
+<h3 class="fn" translate="no" id="clearGhostData"><span class="type">void</span> QAbstractModelMapper::<span class="name">clearGhostData</span>()</h3>
+<p>Removes the data temporarily saved for animation.</p>
+<p><b>See also </b><a href="qabstractmodelmapper.html#setDataGhosting" translate="no">setDataGhosting</a>().</p>
+<!-- @@@clearGhostData -->
+<!-- $$$dataGhosting[overload1]$$$dataGhosting -->
+<h3 class="fn" translate="no" id="dataGhosting"><span class="type">bool</span> QAbstractModelMapper::<span class="name">dataGhosting</span>() const</h3>
+<p>Returns <code translate="no">true</code> if data ghosting is enabled.</p>
+<p><b>See also </b><a href="qabstractmodelmapper.html#setDataGhosting" translate="no">setDataGhosting</a>().</p>
+<!-- @@@dataGhosting -->
+<!-- $$$dateTime[overload1]$$$dateTimeint -->
+<h3 class="fn" translate="no" id="dateTime"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qdatetime.html" translate="no">QDateTime</a></span> QAbstractModelMapper::<span class="name">dateTime</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Returns the time data of the model entry at <i translate="no">index</i>.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@dateTime -->
+<!-- $$$empty[overload1]$$$empty -->
+<h3 class="fn" translate="no" id="empty"><span class="type">bool</span> QAbstractModelMapper::<span class="name">empty</span>() const</h3>
+<p>Returns <code translate="no">true</code> if the number of entries in the model equals 0.</p>
+<!-- @@@empty -->
+<!-- $$$fillGhostData[overload1]$$$fillGhostDataintint -->
+<h3 class="fn" translate="no" id="fillGhostData"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">fillGhostData</span>(<span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Saves the data in the range from <i translate="no">first</i> to <i translate="no">last</i> to keep it temporarily for animation.</p>
+<p><b>See also </b><a href="qabstractmodelmapper.html#setDataGhosting" translate="no">setDataGhosting</a>().</p>
+<!-- @@@fillGhostData -->
+<!-- $$$getData[overload1]$$$getDataintint -->
+<h3 class="fn" translate="no" id="getData"><code class="details extra" translate="no">[protected]</code> <span class="type"><a href="https://doc.qt.io/qt/qvariant.html" translate="no">QVariant</a></span> QAbstractModelMapper::<span class="name">getData</span>(<span class="type">int</span> <i>dataIndex</i>, <span class="type">int</span> <i>valueIndex</i>) const</h3>
+<p>Creates a <a href="https://doc.qt.io/qt/qvariant.html" translate="no">QVariant</a> value of the model at <i translate="no">dataIndex</i> and <i translate="no">valueIndex</i>.</p>
+<!-- @@@getData -->
+<!-- $$$isItemEmpty[overload1]$$$isItemEmptyint -->
+<h3 class="fn" translate="no" id="isItemEmpty"><code class="details extra" translate="no">[virtual]</code> <span class="type">bool</span> QAbstractModelMapper::<span class="name">isItemEmpty</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Returns <code translate="no">true</code> if the value of the model entry at <i translate="no">index</i> is not finite.</p>
+<!-- @@@isItemEmpty -->
+<!-- $$$modelIndex[overload1]$$$modelIndexintint -->
+<h3 class="fn" translate="no" id="modelIndex"><code class="details extra" translate="no">[protected]</code> <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> QAbstractModelMapper::<span class="name">modelIndex</span>(<span class="type">int</span> <i>dataIndex</i>, <span class="type">int</span> <i>valueIndex</i>) const</h3>
+<p>Creates a <a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a> at <i translate="no">dataIndex</i> and <i translate="no">valueIndex</i> of the connected model.</p>
+<!-- @@@modelIndex -->
+<!-- $$$modelValue[overload1]$$$modelValueintint -->
+<h3 class="fn" translate="no" id="modelValue"><code class="details extra" translate="no">[protected]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractModelMapper::<span class="name">modelValue</span>(<span class="type">int</span> <i>dataIndex</i>, <span class="type">int</span> <i>valueIndex</i>) const</h3>
+<p>Returns qreal value of a model at <i translate="no">dataIndex</i> and <i translate="no">valueIndex</i> if it can be converted to qreal.</p>
+<!-- @@@modelValue -->
+<!-- $$$onColumnsAboutToBeRemoved[overload1]$$$onColumnsAboutToBeRemovedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onColumnsAboutToBeRemoved"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onColumnsAboutToBeRemoved</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's columns removal signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onColumnsAboutToBeRemoved -->
+<!-- $$$onColumnsInserted[overload1]$$$onColumnsInsertedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onColumnsInserted"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onColumnsInserted</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's columns inseted signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onColumnsInserted -->
+<!-- $$$onColumnsRemoved[overload1]$$$onColumnsRemovedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onColumnsRemoved"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onColumnsRemoved</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's columns removed signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onColumnsRemoved -->
+<!-- $$$onDataChanged[overload1]$$$onDataChangedconstQModelIndex&constQModelIndex&constQList<int>& -->
+<h3 class="fn" translate="no" id="onDataChanged"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onDataChanged</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>topLeft</i>, const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>bottomRight</i>, const <span class="type"><a href="https://doc.qt.io/qt/qlist.html" translate="no">QList</a></span>&lt;<span class="type">int</span>&gt; &amp;<i>roles</i>)</h3>
+<p>Handles model's data change signals in the range from <i translate="no">topLeft</i> to <i translate="no">bottomRight</i> indices with <i translate="no">roles</i> and reemits its own dataChanged signal.</p>
+<!-- @@@onDataChanged -->
+<!-- $$$onModelAmended[overload1]$$$onModelAmended -->
+<h3 class="fn" translate="no" id="onModelAmended"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onModelAmended</span>()</h3>
+<p>Handles the signal when model structure is modified.</p>
+<!-- @@@onModelAmended -->
+<!-- $$$onModelDestroyed[overload1]$$$onModelDestroyed -->
+<h3 class="fn" translate="no" id="onModelDestroyed"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onModelDestroyed</span>()</h3>
+<p>Handles destruction of a model.</p>
+<!-- @@@onModelDestroyed -->
+<!-- $$$onRowsAboutToBeRemoved[overload1]$$$onRowsAboutToBeRemovedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onRowsAboutToBeRemoved"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onRowsAboutToBeRemoved</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's rows removal signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onRowsAboutToBeRemoved -->
+<!-- $$$onRowsInserted[overload1]$$$onRowsInsertedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onRowsInserted"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onRowsInserted</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's rows inseted signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onRowsInserted -->
+<!-- $$$onRowsRemoved[overload1]$$$onRowsRemovedconstQModelIndex&intint -->
+<h3 class="fn" translate="no" id="onRowsRemoved"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractModelMapper::<span class="name">onRowsRemoved</span>(const <span class="type"><a href="https://doc.qt.io/qt/qmodelindex.html" translate="no">QModelIndex</a></span> &amp;<i>parent</i>, <span class="type">int</span> <i>first</i>, <span class="type">int</span> <i>last</i>)</h3>
+<p>Handles model's rows removed signal in the range from <i translate="no">first</i> to <i translate="no">last</i> with <i translate="no">parent</i> index.</p>
+<!-- @@@onRowsRemoved -->
+<!-- $$$setDataGhosting[overload1]$$$setDataGhostingbool -->
+<h3 class="fn" translate="no" id="setDataGhosting"><span class="type">void</span> QAbstractModelMapper::<span class="name">setDataGhosting</span>(<span class="type">bool</span> <i>value</i>)</h3>
+<p>Enables data ghosting if <i translate="no">value</i> is <code translate="no">true</code>. Gosting is a trick for the animation, when data is removed, model mapper copies the data and holds it until animation ends and calls <a href="qabstractmodelmapper.html#clearGhostData" translate="no">clearGhostData</a>() to to remove the temporary data.</p>
+<p><b>See also </b><a href="qabstractmodelmapper.html#dataGhosting" translate="no">dataGhosting</a>() and <a href="qabstractmodelmapper.html#clearGhostData" translate="no">clearGhostData</a>().</p>
+<!-- @@@setDataGhosting -->
+<!-- $$$setSeries[overload1]$$$setSeriesQAbstractSeries* -->
+<h3 class="fn" translate="no" id="setSeries"><span class="type">void</span> QAbstractModelMapper::<span class="name">setSeries</span>(<span class="type"><a href="qabstractseries.html" translate="no">QAbstractSeries</a></span> *<i>series</i>)</h3>
+<p>Sets a <i translate="no">series</i> to whom a model will be connected. It is used internally by series. Series instances create their correpsonding mappers automatiacally.</p>
+<!-- @@@setSeries -->
+<!-- $$$size[overload1]$$$size -->
+<h3 class="fn" translate="no" id="size"><code class="details extra" translate="no">[invokable]</code> <span class="type">int</span> QAbstractModelMapper::<span class="name">size</span>() const</h3>
+<p>Returns the number of entries in the model.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@size -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

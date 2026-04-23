@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qabstractaxis.cpp -->
+  <meta name="description" content="Base class for all axes QML types.">
+  <title>QAbstractAxis Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QAbstractAxis</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#protected-functions">Protected Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QAbstractAxis Class</h1>
+<!-- $$$QAbstractAxis-brief -->
+<p>Base class for all axes QML types. <a href="#details">More...</a></p>
+<!-- @@@QAbstractAxis -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/axes/qabstractaxis.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-abstractaxis.html" translate="no">AbstractAxis</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qabstractrenderable.html" translate="no">QAbstractRenderable</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qtimeaxis.html" translate="no">QTimeAxis</a> and <a href="qvalueaxis.html" translate="no">QValueAxis</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qabstractaxis-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#borderCapStyle-prop" translate="no">borderCapStyle</a></b> : Qt::PenCapStyle</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#borderColor-prop" translate="no">borderColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#borderWidth-prop" translate="no">borderWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#drawBorder-prop" translate="no">drawBorder</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#drawTicks-prop" translate="no">drawTicks</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#font-prop" translate="no">font</a></b> : QFont</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#gridLinesColor-prop" translate="no">gridLinesColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#gridLinesWidth-prop" translate="no">gridLinesWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#localeName-prop" translate="no">localeName</a></b> : QString</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#padding-prop" translate="no">padding</a></b> : qreal</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#tickLabelFormatter-prop" translate="no">tickLabelFormatter</a></b> : QJSValue</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#tickLabelsColor-prop" translate="no">tickLabelsColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#tickSpacing-prop" translate="no">tickSpacing</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#ticksAlignment-prop" translate="no">ticksAlignment</a></b> : Qt::Alignment</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#ticksCapStyle-prop" translate="no">ticksCapStyle</a></b> : Qt::PenCapStyle</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#ticksColor-prop" translate="no">ticksColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#ticksLength-prop" translate="no">ticksLength</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#ticksWidth-prop" translate="no">ticksWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qabstractaxis.html#visibleLogicalMin-prop" translate="no">visibleLogicalMin</a></b> : qreal</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderCapStyle-prop" translate="no">borderCapStyle</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderColor-prop" translate="no">borderColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderWidth-prop" translate="no">borderWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#coordinateToLogical" translate="no">coordinateToLogical</a></b>(qreal <i>coordinate</i>) const = 0</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawBorder-prop" translate="no">drawBorder</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawTicks-prop" translate="no">drawTicks</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QFont </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#font-prop" translate="no">font</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesColor-prop" translate="no">gridLinesColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesWidth-prop" translate="no">gridLinesWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#localeName-prop" translate="no">localeName</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#logicalToCoordinate" translate="no">logicalToCoordinate</a></b>(qreal <i>logical</i>) const = 0</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual QString </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#logicalToLabel" translate="no">logicalToLabel</a></b>(qreal <i>logical</i>) const = 0</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#padding-prop" translate="no">padding</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#pan" translate="no">pan</a></b>(qreal <i>offset</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderCapStyle-prop" translate="no">setBorderCapStyle</a></b>(Qt::PenCapStyle <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderColor-prop" translate="no">setBorderColor</a></b>(const QColor &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderWidth-prop" translate="no">setBorderWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawBorder-prop" translate="no">setDrawBorder</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawTicks-prop" translate="no">setDrawTicks</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#font-prop" translate="no">setFont</a></b>(const QFont &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesColor-prop" translate="no">setGridLinesColor</a></b>(const QColor &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesWidth-prop" translate="no">setGridLinesWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#localeName-prop" translate="no">setLocaleName</a></b>(const QString &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#padding-prop" translate="no">setPadding</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelFormatter-prop" translate="no">setTickLabelFormatter</a></b>(const QJSValue &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelsColor-prop" translate="no">setTickLabelsColor</a></b>(const QColor &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickSpacing-prop" translate="no">setTickSpacing</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksAlignment-prop" translate="no">setTicksAlignment</a></b>(Qt::Alignment <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksCapStyle-prop" translate="no">setTicksCapStyle</a></b>(Qt::PenCapStyle <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksColor-prop" translate="no">setTicksColor</a></b>(const QColor &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksLength-prop" translate="no">setTicksLength</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksWidth-prop" translate="no">setTicksWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMax-prop" translate="no">setVisibleLogicalMax</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMin-prop" translate="no">setVisibleLogicalMin</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#setVisibleLogicalRange" translate="no">setVisibleLogicalRange</a></b>(qreal <i>min</i>, qreal <i>max</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> const QJSValue &amp;</td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelFormatter-prop" translate="no">tickLabelFormatter</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelsColor-prop" translate="no">tickLabelsColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickSpacing-prop" translate="no">tickSpacing</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::Alignment </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksAlignment-prop" translate="no">ticksAlignment</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksCapStyle-prop" translate="no">ticksCapStyle</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksColor-prop" translate="no">ticksColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksLength-prop" translate="no">ticksLength</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksWidth-prop" translate="no">ticksWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMax-prop" translate="no">visibleLogicalMax</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMin-prop" translate="no">visibleLogicalMin</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#zoom" translate="no">zoom</a></b>(qreal <i>scale</i>, qreal <i>position</i> = qQNaN())</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderColor-prop" translate="no">borderColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#borderWidth-prop" translate="no">borderWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawBorder-prop" translate="no">drawBorderChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#drawTicks-prop" translate="no">drawTicksChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#font-prop" translate="no">fontChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesColor-prop" translate="no">gridLinesColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#gridLinesWidth-prop" translate="no">gridLinesWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#localeName-prop" translate="no">localeNameChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#padding-prop" translate="no">paddingChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelFormatter-prop" translate="no">tickLabelFormatterChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickLabelsColor-prop" translate="no">tickLabelsColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#tickSpacing-prop" translate="no">tickSpacingChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksAlignment-prop" translate="no">ticksAlignmentChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksColor-prop" translate="no">ticksColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksLength-prop" translate="no">ticksLengthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#ticksWidth-prop" translate="no">ticksWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMax-prop" translate="no">visibleLogicalMaxChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#visibleLogicalMin-prop" translate="no">visibleLogicalMinChanged</a></b>()</td></tr>
+</table></div>
+<h2 id="protected-functions">Protected Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qabstractaxis.html#onSeriesDataChanged" translate="no">onSeriesDataChanged</a></b>(QAbstractSeries *<i>series</i>, int <i>leftIndex</i>, int <i>rightIndex</i>)</td></tr>
+</table></div>
+<!-- $$$QAbstractAxis-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Specific inherited classes are used instead of the base class.</p>
+</div>
+<!-- @@@QAbstractAxis -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$borderCapStyle-prop$$$borderCapStyle$$$setBorderCapStyleQt::PenCapStyle -->
+<h3 class="fn" translate="no" id="borderCapStyle-prop"><span class="name">borderCapStyle</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a></span></h3>
+<p>Cap style of the border.</p>
+<p>Specifies cap style the border. Default value <a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::FlatCap</a>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><span class="name"><b>borderCapStyle</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBorderCapStyle</b></span>(Qt::PenCapStyle <i>value</i>)</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a>.</p>
+<!-- @@@borderCapStyle -->
+<!-- $$$borderColor-prop$$$borderColor$$$setBorderColorconstQColor&$$$borderColorChanged -->
+<h3 class="fn" translate="no" id="borderColor-prop"><span class="name">borderColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the color of the border.</p>
+<p>Specifies the color of the border.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>borderColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBorderColor</b></span>(const QColor &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>borderColorChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@borderColor -->
+<!-- $$$borderWidth-prop$$$borderWidth$$$setBorderWidthqreal$$$borderWidthChanged -->
+<h3 class="fn" translate="no" id="borderWidth-prop"><span class="name">borderWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the width of the border.</p>
+<p>Specifies the width of the border. The default value is 1.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>borderWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBorderWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>borderWidthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@borderWidth -->
+<!-- $$$drawBorder-prop$$$drawBorder$$$setDrawBorderbool$$$drawBorderChanged -->
+<h3 class="fn" translate="no" id="drawBorder-prop"><span class="name">drawBorder</span> : <span class="type">bool</span></h3>
+<p>Enables or disables axis border rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the axis border is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> bool </td><td class="memItemRight bottomAlign"><span class="name"><b>drawBorder</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setDrawBorder</b></span>(bool <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>drawBorderChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@drawBorder -->
+<!-- $$$drawTicks-prop$$$drawTicks$$$setDrawTicksbool$$$drawTicksChanged -->
+<h3 class="fn" translate="no" id="drawTicks-prop"><span class="name">drawTicks</span> : <span class="type">bool</span></h3>
+<p>Enables or disables axis ticks rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the axis ticks are not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> bool </td><td class="memItemRight bottomAlign"><span class="name"><b>drawTicks</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setDrawTicks</b></span>(bool <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>drawTicksChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@drawTicks -->
+<!-- $$$font-prop$$$font$$$setFontconstQFont&$$$fontChanged -->
+<h3 class="fn" translate="no" id="font-prop"><span class="name">font</span> : <span class="type"><a href="https://doc.qt.io/qt/qfont.html" translate="no">QFont</a></span></h3>
+<p>This property holds the font of the axis labels.</p>
+<p>Specifies the font of the axis labels.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QFont </td><td class="memItemRight bottomAlign"><span class="name"><b>font</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setFont</b></span>(const QFont &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>fontChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@font -->
+<!-- $$$gridLinesColor-prop$$$gridLinesColor$$$setGridLinesColorconstQColor&$$$gridLinesColorChanged -->
+<h3 class="fn" translate="no" id="gridLinesColor-prop"><span class="name">gridLinesColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the color of the grid lines.</p>
+<p>If the axis is connected to <a href="qgridlines.html" translate="no">QGridLines</a>, it can specify grid lines colors specific for this particular axis, if the value is unset, the <a href="qgridlines.html" translate="no">QGridLines</a> QML item uses its own value.</p>
+<p>The default value is unset .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>gridLinesColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setGridLinesColor</b></span>(const QColor &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>gridLinesColorChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@gridLinesColor -->
+<!-- $$$gridLinesWidth-prop$$$gridLinesWidth$$$setGridLinesWidthqreal$$$gridLinesWidthChanged -->
+<h3 class="fn" translate="no" id="gridLinesWidth-prop"><span class="name">gridLinesWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the width of the grid lines.</p>
+<p>If the axis is connected to <a href="qgridlines.html" translate="no">QGridLines</a>, it can specify grid lines width specific for this particular axis, if the value is <code translate="no">qQNaN()</code> , the <a href="qgridlines.html" translate="no">QGridLines</a> QML item uses its own value.</p>
+<p>The default value is <code translate="no">qQNaN()</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>gridLinesWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setGridLinesWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>gridLinesWidthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@gridLinesWidth -->
+<!-- $$$localeName-prop$$$localeName$$$setLocaleNameconstQString&$$$localeNameChanged -->
+<h3 class="fn" translate="no" id="localeName-prop"><span class="name">localeName</span> : <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span></h3>
+<p>This property holds the name of the locale for tick labels.</p>
+<p>Specifies the name of the locale.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QString </td><td class="memItemRight bottomAlign"><span class="name"><b>localeName</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setLocaleName</b></span>(const QString &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>localeNameChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@localeName -->
+<!-- $$$padding-prop$$$padding$$$setPaddingqreal$$$paddingChanged -->
+<h3 class="fn" translate="no" id="padding-prop"><span class="name">padding</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the padding of the axis.</p>
+<p>Specifies the empty space from labels to the axis edge opposite to the border and ticks. The default value is 4.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>padding</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setPadding</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>paddingChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@padding -->
+<!-- $$$tickLabelFormatter-prop$$$tickLabelFormatter$$$setTickLabelFormatterconstQJSValue&$$$tickLabelFormatterChanged -->
+<h3 class="fn" translate="no" id="tickLabelFormatter-prop"><span class="name">tickLabelFormatter</span> : <span class="type"><a href="https://doc.qt.io/qt/qjsvalue.html" translate="no">QJSValue</a></span></h3>
+<p>Formatter JS function for labels.</p>
+<p>It is intended to be specified in QML, the function should return a string containing the text of the label. The function for <a href="qtimeaxis.html" translate="no">QTimeAxis</a> accepts three arguments: a UTC timestamp in seconds, a tick weight type and a name of the locale. The function for <a href="qvalueaxis.html" translate="no">QValueAxis</a> accepts two arguments: a value and a name of the locale.</p>
+<p>By default the function is unset and the axis uses its own default formatting.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> const QJSValue &amp;</td><td class="memItemRight bottomAlign"><span class="name"><b>tickLabelFormatter</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTickLabelFormatter</b></span>(const QJSValue &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>tickLabelFormatterChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@tickLabelFormatter -->
+<!-- $$$tickLabelsColor-prop$$$tickLabelsColor$$$setTickLabelsColorconstQColor&$$$tickLabelsColorChanged -->
+<h3 class="fn" translate="no" id="tickLabelsColor-prop"><span class="name">tickLabelsColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the color of the tick labels.</p>
+<p>Specifies the color of the tick labels.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>tickLabelsColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTickLabelsColor</b></span>(const QColor &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>tickLabelsColorChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@tickLabelsColor -->
+<!-- $$$tickSpacing-prop$$$tickSpacing$$$setTickSpacingqreal$$$tickSpacingChanged -->
+<h3 class="fn" translate="no" id="tickSpacing-prop"><span class="name">tickSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the spacing between the ticks.</p>
+<p>Specifies spacing between ticks. A theoretical height of the ticks of <a href="qvalueaxis.html" translate="no">QValueAxis</a> is computed from the font and its size. A theoretical width of the ticks of <a href="qtimeaxis.html" translate="no">QTimeAxis</a> is computed from the font, its size and a potential length of the longest label text.</p>
+<p>The default value is 5.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>tickSpacing</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTickSpacing</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>tickSpacingChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@tickSpacing -->
+<!-- $$$ticksAlignment-prop$$$ticksAlignment$$$setTicksAlignmentQt::Alignment$$$ticksAlignmentChanged -->
+<h3 class="fn" translate="no" id="ticksAlignment-prop"><span class="name">ticksAlignment</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::Alignment</a></span></h3>
+<p>Alignment of the axis ticks.</p>
+<p>Specifies the ticks alignment of the axis. <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> is always horizontal and the property can be either <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignTop</a> or <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignBottom</a>. Value Axis is always vertical and the property can be either <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignLeft</a> or <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignRight</a>. If the property is unset or the property set to other value than mentioned above, the axis is not rendered.</p>
+<p>By default the value is unset.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::Alignment </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksAlignment</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTicksAlignment</b></span>(Qt::Alignment <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksAlignmentChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignmentFlag</a>.</p>
+<!-- @@@ticksAlignment -->
+<!-- $$$ticksCapStyle-prop$$$ticksCapStyle$$$setTicksCapStyleQt::PenCapStyle -->
+<h3 class="fn" translate="no" id="ticksCapStyle-prop"><span class="name">ticksCapStyle</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a></span></h3>
+<p>Cap style of the ticks.</p>
+<p>Specifies cap style the ticks. Default value <a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::FlatCap</a>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksCapStyle</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTicksCapStyle</b></span>(Qt::PenCapStyle <i>value</i>)</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a>.</p>
+<!-- @@@ticksCapStyle -->
+<!-- $$$ticksColor-prop$$$ticksColor$$$setTicksColorconstQColor&$$$ticksColorChanged -->
+<h3 class="fn" translate="no" id="ticksColor-prop"><span class="name">ticksColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the color of the ticks.</p>
+<p>Specifies the color of the ticks.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTicksColor</b></span>(const QColor &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksColorChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@ticksColor -->
+<!-- $$$ticksLength-prop$$$ticksLength$$$setTicksLengthqreal$$$ticksLengthChanged -->
+<h3 class="fn" translate="no" id="ticksLength-prop"><span class="name">ticksLength</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the length of the ticks.</p>
+<p>Specifies the length of the ticks. The default value is 4.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksLength</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTicksLength</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksLengthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@ticksLength -->
+<!-- $$$ticksWidth-prop$$$ticksWidth$$$setTicksWidthqreal$$$ticksWidthChanged -->
+<h3 class="fn" translate="no" id="ticksWidth-prop"><span class="name">ticksWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the width of the ticks.</p>
+<p>Specifies the width of the ticks. The default value is 1.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTicksWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>ticksWidthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@ticksWidth -->
+<!-- $$$visibleLogicalMin-prop$$$visibleLogicalMin$$$setVisibleLogicalMinqreal$$$visibleLogicalMinChanged -->
+<h3 class="fn" translate="no" id="visibleLogicalMin-prop"><span class="name">visibleLogicalMin</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>Visible logical minimum of the axis.</p>
+<p>Specifies the minimum logical value of the visible range of the axis.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleLogicalMin</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> virtual void </td><td class="memItemRight bottomAlign"><span class="name"><b>setVisibleLogicalMin</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleLogicalMinChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@visibleLogicalMin -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$coordinateToLogical[overload1]$$$coordinateToLogicalqreal -->
+<h3 class="fn" translate="no" id="coordinateToLogical"><code class="details extra" translate="no">[pure virtual invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractAxis::<span class="name">coordinateToLogical</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>coordinate</i>) const</h3>
+<p>Converts <i translate="no">coordinate</i> in screen pixels to the logical value of the axis.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@coordinateToLogical -->
+<!-- $$$logicalToCoordinate[overload1]$$$logicalToCoordinateqreal -->
+<h3 class="fn" translate="no" id="logicalToCoordinate"><code class="details extra" translate="no">[pure virtual invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QAbstractAxis::<span class="name">logicalToCoordinate</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Converts <i translate="no">logical</i> value of the axis to the coordinate in screen pixels.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@logicalToCoordinate -->
+<!-- $$$logicalToLabel[overload1]$$$logicalToLabelqreal -->
+<h3 class="fn" translate="no" id="logicalToLabel"><code class="details extra" translate="no">[pure virtual invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> QAbstractAxis::<span class="name">logicalToLabel</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Converts <i translate="no">logical</i> value of the axis to the label string.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@logicalToLabel -->
+<!-- $$$onSeriesDataChanged[overload1]$$$onSeriesDataChangedQAbstractSeries*intint -->
+<h3 class="fn" translate="no" id="onSeriesDataChanged"><code class="details extra" translate="no">[protected]</code> <span class="type">void</span> QAbstractAxis::<span class="name">onSeriesDataChanged</span>(<span class="type"><a href="qabstractseries.html" translate="no">QAbstractSeries</a></span> *<i>series</i>, <span class="type">int</span> <i>leftIndex</i>, <span class="type">int</span> <i>rightIndex</i>)</h3>
+<p>Handles series data change of <i translate="no">series</i> in the range from <i translate="no">leftIndex</i> to <i translate="no">rightIndex</i> , to update maximum and minimum values and so on.</p>
+<!-- @@@onSeriesDataChanged -->
+<!-- $$$pan[overload1]$$$panqreal -->
+<h3 class="fn" translate="no" id="pan"><code class="details extra" translate="no">[virtual invokable]</code> <span class="type">void</span> QAbstractAxis::<span class="name">pan</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>offset</i>)</h3>
+<p>Pans the visible range of the axis by <i translate="no">offset</i> in screen pixels.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@pan -->
+<!-- $$$setVisibleLogicalRange[overload1]$$$setVisibleLogicalRangeqrealqreal -->
+<h3 class="fn" translate="no" id="setVisibleLogicalRange"><code class="details extra" translate="no">[virtual invokable]</code> <span class="type">void</span> QAbstractAxis::<span class="name">setVisibleLogicalRange</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>min</i>, <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>max</i>)</h3>
+<p>Scales the visible range to the range from <i translate="no">min</i> to <i translate="no">max</i> logical values.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@setVisibleLogicalRange -->
+<!-- $$$zoom[overload1]$$$zoomqrealqreal -->
+<h3 class="fn" translate="no" id="zoom"><code class="details extra" translate="no">[virtual invokable]</code> <span class="type">void</span> QAbstractAxis::<span class="name">zoom</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>scale</i>, <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>position</i> = qQNaN())</h3>
+<p>Zooms the visible range of the axis by <i translate="no">scale</i> multiplier at <i translate="no">position</i> .</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@zoom -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

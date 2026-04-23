@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qtimeaxis.cpp -->
+  <meta name="description" content="Renders time axis.">
+  <title>QTimeAxis Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QTimeAxis</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#reimplemented-public-functions">Reimplemented Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QTimeAxis Class</h1>
+<!-- $$$QTimeAxis-brief -->
+<p>Renders time axis. <a href="#details">More...</a></p>
+<!-- @@@QTimeAxis -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/axes/qtimeaxis.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qabstractaxis.html" translate="no">QAbstractAxis</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qtimeaxis-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#contentWidth-prop" translate="no">contentWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#contentX-prop" translate="no">contentX</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#minBarSpacing-prop" translate="no">minBarSpacing</a></b> : qreal</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#timeZoneIANA-prop" translate="no">timeZoneIANA</a></b> : QByteArray</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a></b> : QDateTime</li>
+<li class="fn" translate="no"><b><a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a></b> : QDateTime</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentWidth-prop" translate="no">contentWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentX-prop" translate="no">contentX</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#minBarSpacing-prop" translate="no">minBarSpacing</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#barSpacing-prop" translate="no">setBarSpacing</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentWidth-prop" translate="no">setContentWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentX-prop" translate="no">setContentX</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#minBarSpacing-prop" translate="no">setMinBarSpacing</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#rightOffset-prop" translate="no">setRightOffset</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#timeZoneIANA-prop" translate="no">setTimeZoneIANA</a></b>(QByteArray <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">setVisibleDateTimeMax</a></b>(const QDateTime &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">setVisibleDateTimeMin</a></b>(const QDateTime &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#setVisibleDateTimeRange" translate="no">setVisibleDateTimeRange</a></b>(const QDateTime &amp;<i>from</i>, const QDateTime &amp;<i>to</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QByteArray </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#timeZoneIANA-prop" translate="no">timeZoneIANA</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QDateTime </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QDateTime </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a></b>() const</td></tr>
+</table></div>
+<h2 id="reimplemented-public-functions">Reimplemented Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#coordinateToLogical" translate="no">coordinateToLogical</a></b>(qreal <i>coordinate</i>) const override</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#logicalToCoordinate" translate="no">logicalToCoordinate</a></b>(qreal <i>logical</i>) const override</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual QString </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#logicalToLabel" translate="no">logicalToLabel</a></b>(qreal <i>logical</i>) const override</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacingChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentWidth-prop" translate="no">contentWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#contentX-prop" translate="no">contentXChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#minBarSpacing-prop" translate="no">minBarSpacingChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffsetChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#timeZoneIANA-prop" translate="no">timeZoneIANAChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMaxChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMinChanged</a></b>()</td></tr>
+</table></div>
+<!-- $$$QTimeAxis-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Renders time axis. Time axis is always horizontal.</p>
+</div>
+<!-- @@@QTimeAxis -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$barSpacing-prop$$$barSpacing$$$setBarSpacingqreal$$$barSpacingChanged -->
+<h3 class="fn" translate="no" id="barSpacing-prop"><span class="name">barSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the bar spacing of the axis.</p>
+<p><a href="qtimeaxis.html" translate="no">QTimeAxis</a> consists of an array of discrete items spaced evenly across the whole length, this property defines the width in logical pixels of one bar, a unit on the <a href="qtimeaxis.html" translate="no">QTimeAxis</a>. It is a primary variable that defines the zoom of the axis, other scaling properties are derived from it and if modified, they're transformed and modify this variable in the end.</p>
+<p>The default value is 6.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>barSpacing</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBarSpacing</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>barSpacingChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#minBarSpacing-prop" translate="no">minBarSpacing</a> and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+<!-- @@@barSpacing -->
+<!-- $$$contentWidth-prop$$$contentWidth$$$setContentWidthqreal$$$contentWidthChanged -->
+<h3 class="fn" translate="no" id="contentWidth-prop"><span class="name">contentWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the width of all connected series.</p>
+<p>This value is transofrmed from the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and the number of all time bars of the connected series. If modified it is transformed and modifes the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>contentWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setContentWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>contentWidthChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+<!-- @@@contentWidth -->
+<!-- $$$contentX-prop$$$contentX$$$setContentXqreal$$$contentXChanged -->
+<h3 class="fn" translate="no" id="contentX-prop"><span class="name">contentX</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the X coordinate of the first bar of all connected series.</p>
+<p>This value is transofrmed from the <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> property, <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and the number of all time bars of the connected series. If modified it is transformed and modifes the <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variable in the end.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>contentX</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setContentX</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>contentXChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+<!-- @@@contentX -->
+<!-- $$$minBarSpacing-prop$$$minBarSpacing$$$setMinBarSpacingqreal$$$minBarSpacingChanged -->
+<h3 class="fn" translate="no" id="minBarSpacing-prop"><span class="name">minBarSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the minimum bar spacing of the axis.</p>
+<p>Limits <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> to a minimum value to prevent zooming out too much with time bars being too thin to discern visually.</p>
+<p>The default value is 2.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>minBarSpacing</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setMinBarSpacing</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>minBarSpacingChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>.</p>
+<!-- @@@minBarSpacing -->
+<!-- $$$rightOffset-prop$$$rightOffset$$$setRightOffsetqreal$$$rightOffsetChanged -->
+<h3 class="fn" translate="no" id="rightOffset-prop"><span class="name">rightOffset</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the right offset of the axis.</p>
+<p>The distance in time bars from the right edge of the axis to the last time bar of all series connected to the axis. It is a primary variable that defines the pan of the axis, other scaling properties are derived from it and if modified, they're transformed and modify this variable in the end.</p>
+<p>The default value is 0.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>rightOffset</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setRightOffset</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>rightOffsetChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>.</p>
+<!-- @@@rightOffset -->
+<!-- $$$timeZoneIANA-prop$$$timeZoneIANA$$$setTimeZoneIANAQByteArray$$$timeZoneIANAChanged -->
+<h3 class="fn" translate="no" id="timeZoneIANA-prop"><span class="name">timeZoneIANA</span> : <span class="type"><a href="https://doc.qt.io/qt/qbytearray.html" translate="no">QByteArray</a></span></h3>
+<p>Time Zone IANA ID of the time axis.</p>
+<p>Specifies the time zone of the axis.</p>
+<div class="admonition warning">
+<p><b>Warning: </b>Because QML uses JavaScript engine, it always automatically converts dates to the time zone of the platform the application runs on. Handling time zones in QML needs special attention.</p>
+</div>
+<p>The default value is <code translate="no">&quot;UTC&quot;</code>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QByteArray </td><td class="memItemRight bottomAlign"><span class="name"><b>timeZoneIANA</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTimeZoneIANA</b></span>(QByteArray <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>timeZoneIANAChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@timeZoneIANA -->
+<!-- $$$visibleDateTimeMax-prop$$$visibleDateTimeMax$$$setVisibleDateTimeMaxconstQDateTime&$$$visibleDateTimeMaxChanged -->
+<h3 class="fn" translate="no" id="visibleDateTimeMax-prop"><span class="name">visibleDateTimeMax</span> : <span class="type"><a href="https://doc.qt.io/qt/qdatetime.html" translate="no">QDateTime</a></span></h3>
+<p>This property holds the maximum visible date time of the axis.</p>
+<p>This value specifies the visible range of the axis. It is transofrmed from the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> and querying time data of the connected series. If modified it is transformed it is not interpolated or extrapolated and takes the closest time from the connected series. It modifes the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QDateTime </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleDateTimeMax</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setVisibleDateTimeMax</b></span>(const QDateTime &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleDateTimeMaxChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>, <a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a>, and <a href="qtimeaxis.html#setVisibleDateTimeRange" translate="no">setVisibleDateTimeRange</a>().</p>
+<!-- @@@visibleDateTimeMax -->
+<!-- $$$visibleDateTimeMin-prop$$$visibleDateTimeMin$$$setVisibleDateTimeMinconstQDateTime&$$$visibleDateTimeMinChanged -->
+<h3 class="fn" translate="no" id="visibleDateTimeMin-prop"><span class="name">visibleDateTimeMin</span> : <span class="type"><a href="https://doc.qt.io/qt/qdatetime.html" translate="no">QDateTime</a></span></h3>
+<p>This property holds the minimum visible date time of the axis.</p>
+<p>This value specifies the visible range of the axis. It is transofrmed from the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> and querying time data of the connected series. If modified it is transformed it is not interpolated or extrapolated and takes the closest time from the connected series. It modifes the <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a> and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a> variables in the end.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QDateTime </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleDateTimeMin</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setVisibleDateTimeMin</b></span>(const QDateTime &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>visibleDateTimeMinChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>, and <a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a>.</p>
+<!-- @@@visibleDateTimeMin -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$coordinateToLogical[overload1]$$$coordinateToLogicalqreal -->
+<h3 class="fn" translate="no" id="coordinateToLogical"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QTimeAxis::<span class="name">coordinateToLogical</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>coordinate</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#coordinateToLogical" translate="no">QAbstractAxis::coordinateToLogical</a>(qreal coordinate) const.</p>
+<!-- @@@coordinateToLogical -->
+<!-- $$$logicalToCoordinate[overload1]$$$logicalToCoordinateqreal -->
+<h3 class="fn" translate="no" id="logicalToCoordinate"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QTimeAxis::<span class="name">logicalToCoordinate</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#logicalToCoordinate" translate="no">QAbstractAxis::logicalToCoordinate</a>(qreal logical) const.</p>
+<!-- @@@logicalToCoordinate -->
+<!-- $$$logicalToLabel[overload1]$$$logicalToLabelqreal -->
+<h3 class="fn" translate="no" id="logicalToLabel"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> QTimeAxis::<span class="name">logicalToLabel</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#logicalToLabel" translate="no">QAbstractAxis::logicalToLabel</a>(qreal logical) const.</p>
+<!-- @@@logicalToLabel -->
+<!-- $$$setVisibleDateTimeRange[overload1]$$$setVisibleDateTimeRangeconstQDateTime&constQDateTime& -->
+<h3 class="fn" translate="no" id="setVisibleDateTimeRange"><code class="details extra" translate="no">[invokable]</code> <span class="type">void</span> QTimeAxis::<span class="name">setVisibleDateTimeRange</span>(const <span class="type"><a href="https://doc.qt.io/qt/qdatetime.html" translate="no">QDateTime</a></span> &amp;<i>from</i>, const <span class="type"><a href="https://doc.qt.io/qt/qdatetime.html" translate="no">QDateTime</a></span> &amp;<i>to</i>)</h3>
+<p>Scales the visible range to the range defined by <i translate="no">from</i> and <i translate="no">to</i> values, it doesn't interpolate or extrapolate time values, it picks the closest available from the connected series.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><p><b>See also </b><a href="qtimeaxis.html#visibleDateTimeMin-prop" translate="no">visibleDateTimeMin</a>, <a href="qtimeaxis.html#visibleDateTimeMax-prop" translate="no">visibleDateTimeMax</a>, <a href="qtimeaxis.html#barSpacing-prop" translate="no">barSpacing</a>, and <a href="qtimeaxis.html#rightOffset-prop" translate="no">rightOffset</a>.</p>
+<!-- @@@setVisibleDateTimeRange -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

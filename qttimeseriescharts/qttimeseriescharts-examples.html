@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qttimeseriescharts-examples.qdoc -->
+  <meta name="description" content="Examples of using the Qt Time Series Charts.">
+  <title>Qt Time Series Charts Examples | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li>Qt Time Series Charts Examples</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+  <link rel="prev" href="qttimeseriescharts-qmlmodule.html" />
+<p class="naviNextPrevious headerNavi">
+<a class="prevPage" href="qttimeseriescharts-qmlmodule.html">QML Types</a>
+</p>
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#overview">Overview</a></li>
+<li class="level2"><a href="#trading-chart-with-flickable-interaction-and-resizable-panes">Trading chart with flickable interaction and resizable panes</a></li>
+<li class="level2"><a href="#color-data-dash-patterns-n-gons-rounded-corners-area-with-baseline-custom-grid-and-axis-position">Color data, dash patterns, n-gons, rounded corners, area with baseline, custom grid and axis position</a></li>
+<li class="level1"><a href="#layouts">Layouts</a></li>
+<li class="level2"><a href="#shared-axes-custom-axis-labels-formatter">Shared axes, custom axis labels formatter</a></li>
+<li class="level2"><a href="#scale-modes-multiple-axes-event-handling">Scale modes, multiple axes event handling</a></li>
+<li class="level1"><a href="#rendering">Rendering</a></li>
+<li class="level2"><a href="#candles-band-histogram-custom-grid-lines-for-axes">Candles, band, histogram, custom grid lines for axes</a></li>
+<li class="level2"><a href="#lines-area-stepped-dash-patterns-base-value-ngons-on-hover">Lines, area, stepped, dash patterns, base value, ngons on hover</a></li>
+<li class="level2"><a href="#histogram-custom-stroke-color-data-smoothed-colors">Histogram, custom stroke, color data, smoothed colors</a></li>
+<li class="level2"><a href="#light-and-dark-themes-custom-colors-font-axis-lines-candles">Light and dark themes, custom colors, font, axis lines, candles</a></li>
+<li class="level1"><a href="#fluidity">Fluidity</a></li>
+<li class="level2"><a href="#spring-animation-on-pan-return-to-bounds-flickable-pane">Spring animation on pan, return to bounds, flickable pane</a></li>
+<li class="level2"><a href="#data-change-animation-autoscale-animation">Data change animation, autoscale animation</a></li>
+<li class="level1"><a href="#data">Data</a></li>
+<li class="level2"><a href="#data-manipulation-via-model">Data manipulation via model</a></li>
+<li class="level2"><a href="#date-range-selection-updating-model-from-c-python">Date range selection, updating model from C++/Python</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">Qt Time Series Charts Examples</h1>
+<!-- $$$qttimeseriescharts-examples.html-description -->
+<div class="descr" id="details">
+<p>The project with example is located in the <code translate="no">examples/</code> diretory. it is a single application with several sections. The QML files with the examples are located in the <code translate="no">examples/Charts/</code> directory, they also use helper components in <code translate="no">examples/Charts/Auxiliary/</code> directory.</p>
+<p>The module itself provides only basic renderable items it makes the module more flexible and customisable.</p>
+<h2 id="overview">Overview</h2>
+<h3 id="trading-chart-with-flickable-interaction-and-resizable-panes">Trading chart with flickable interaction and resizable panes</h3>
+<p><code translate="no">examples/Charts/Intro.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-o1.png" alt="Intro" /></p></div><p>A trading chart, it uses <a href="https://doc.qt.io/qt/qml-qtquick-controls-splitview.html" translate="no">SplitView</a> for resizable panes and shows several series stacked over each other or overlaid, some customisable options for candlesticks.</p>
+<h3 id="color-data-dash-patterns-n-gons-rounded-corners-area-with-baseline-custom-grid-and-axis-position">Color data, dash patterns, n-gons, rounded corners, area with baseline, custom grid and axis position</h3>
+<p><code translate="no">examples/Charts/Colorful.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-o2.png" alt="Colorful" /></p></div><p>Stacked charts inside <a href="https://doc.qt.io/qt/qml-qtquick-controls-splitview.html" translate="no">SplitView</a> for resizable panes. <a href="qml-qttimeseriescharts-ngons.html" translate="no">NGons</a> aligned with chart points, customisable stroke, smoothed colour taken from <a href="qml-qttimeseriescharts-colorseries.html" translate="no">ColorSeries</a> data and represented as line or area. Axes with custom options for grids, borders, etc.</p>
+<h2 id="layouts">Layouts</h2>
+<h3 id="shared-axes-custom-axis-labels-formatter">Shared axes, custom axis labels formatter</h3>
+<p><code translate="no">examples/Charts/Four.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-l1.png" alt="Four" /></p></div><p>Charts organised in <a href="https://doc.qt.io/qt/qml-qtquick-layouts-gridlayout.html" translate="no">GridLayout</a>, value axis and time axis instances shared horizontally and vertically between corresponding charts. Axes use custom JavaScript function to format labels.</p>
+<h3 id="scale-modes-multiple-axes-event-handling">Scale modes, multiple axes event handling</h3>
+<p><code translate="no">examples/Charts/Scales.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-l2.png" alt="Scales" /></p></div><p>Pointer and wheel event handlers resize several charts at once. <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a> instances show different scaling modes.</p>
+<h2 id="rendering">Rendering</h2>
+<h3 id="candles-band-histogram-custom-grid-lines-for-axes">Candles, band, histogram, custom grid lines for axes</h3>
+<p><code translate="no">examples/Charts/Candles.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-r1.png" alt="Candles" /></p></div><p><a href="qml-qttimeseriescharts-bandseries.html" translate="no">BandSeries</a> with custom stroke, two instances of <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>, located at the left and right sides of the chart and connected to different series. <a href="qml-qttimeseriescharts-ohlcseries.html" translate="no">OhlcSeries</a> and <a href="qml-qttimeseriescharts-colorseries.html" translate="no">ColorSeries</a> represented as histogram.</p>
+<h3 id="lines-area-stepped-dash-patterns-base-value-ngons-on-hover">Lines, area, stepped, dash patterns, base value, ngons on hover</h3>
+<p><code translate="no">examples/Charts/Area.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-r2.png" alt="Area" /></p></div><p>Various configurations for LineRepresentation and AreaRepresentation, <a href="qml-qttimeseriescharts-ngons.html" translate="no">NGons</a> aligned with series points on hover.</p>
+<h3 id="histogram-custom-stroke-color-data-smoothed-colors">Histogram, custom stroke, color data, smoothed colors</h3>
+<p><code translate="no">examples/Charts/Histogram.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-r3.png" alt="Histogram" /></p></div><p>Various configurations for HistogramRepresentation.</p>
+<h3 id="light-and-dark-themes-custom-colors-font-axis-lines-candles">Light and dark themes, custom colors, font, axis lines, candles</h3>
+<p><code translate="no">examples/Charts/Themes.qml</code></p>
+<div class="examplesScreenshot"><p class="centerAlign"><img src="images/examples-r4.png" alt="Themes" /></p></div><p>Customisable colours for background, representations and axis lines, customisable font, axis lines with different width, custom stroke for candlesticks.</p>
+<h2 id="fluidity">Fluidity</h2>
+<h3 id="spring-animation-on-pan-return-to-bounds-flickable-pane">Spring animation on pan, return to bounds, flickable pane</h3>
+<p><code translate="no">examples/Charts/Panning.qml</code></p>
+<p>Panning with spring animation using <a href="https://doc.qt.io/qt/qml-qtquick-springanimation.html" translate="no">SpringAnimation</a>. A chart inside a <a href="https://doc.qt.io/qt/qml-qtquick-flickable.html" translate="no">Flickable</a>.</p>
+<h3 id="data-change-animation-autoscale-animation">Data change animation, autoscale animation</h3>
+<p><code translate="no">examples/Charts/Animating.qml</code></p>
+<p>Customisable animation on adding or removing data, autoscale animation, smooth transition of the last value when it changes.</p>
+<h2 id="data">Data</h2>
+<h3 id="data-manipulation-via-model">Data manipulation via model</h3>
+<p><code translate="no">examples/Charts/Model.qml</code></p>
+<p>Shows how to use <a href="qml-qttimeseriescharts-simpletablemodel.html" translate="no">SimpleTableModel</a> methods to manipulate time series data.</p>
+<h3 id="date-range-selection-updating-model-from-c-python">Date range selection, updating model from C++/Python</h3>
+<p><code translate="no">examples/Charts/Range.qml</code>, <code translate="no">examples/Charts/External.qml</code></p>
+<p>The left chart, <code translate="no">Range.qml</code>, shows how to set date range via <a href="https://doc.qt.io/qt/qml-qtquick-controls-textfield.html" translate="no">TextField</a>. The right chart, <code translate="no">External.qml</code>, shows how data is updated by <a href="qsimpletablemodel.html" translate="no">QSimpleTableModel</a> methods from backend written in C++ or Python via Python binding.</p>
+</div>
+<!-- @@@qttimeseriescharts-examples.html -->
+<p class="naviNextPrevious footerNavi">
+<a class="prevPage" href="qttimeseriescharts-qmlmodule.html">QML Types</a>
+</p>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

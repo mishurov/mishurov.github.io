@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- animations.cpp -->
+  <meta name="description" content="Basic animation type holding properties to configure animation.">
+  <title>ChartsAnimation QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>ChartsAnimation</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ChartsAnimation QML Type</h1>
+<!-- $$$ChartsAnimation-brief -->
+<p>Basic animation type holding properties to configure animation. <a href="#details">More...</a></p>
+<!-- @@@ChartsAnimation -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qchartsanimation.html" translate="no">QChartsAnimation</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-chartsabstractanimation.html" translate="no">ChartsAbstractAnimation</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-chartsanimation-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#duration-prop" translate="no">duration</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#easingCurve-prop" translate="no">easingCurve</a></b> : easingCurve</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#axesChanged-signal" translate="no">axesChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#capStyleChanged-signal" translate="no">capStyleChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#colorChanged-signal" translate="no">colorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#columnCountChanged-signal" translate="no">columnCountChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#columnNamesChanged-signal" translate="no">columnNamesChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#coordinatesChanged-signal" translate="no">coordinatesChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#cornerRadiusChanged-signal" translate="no">cornerRadiusChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#dashPatternChanged-signal" translate="no">dashPatternChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#durationChanged-signal" translate="no">durationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#easingCurveChanged-signal" translate="no">easingCurveChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#fillColorsChanged-signal" translate="no">fillColorsChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#horizontalLinesColorChanged-signal" translate="no">horizontalLinesColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#horizontalLinesWidthChanged-signal" translate="no">horizontalLinesWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#namedRowDataChanged-signal" translate="no">namedRowDataChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#orientationChanged-signal" translate="no">orientationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#radiusesChanged-signal" translate="no">radiusesChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#rowCountChanged-signal" translate="no">rowCountChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#rowDataChanged-signal" translate="no">rowDataChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#sideCountChanged-signal" translate="no">sideCountChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#strokeColorChanged-signal" translate="no">strokeColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#strokeWidthChanged-signal" translate="no">strokeWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#verticalLinesColorChanged-signal" translate="no">verticalLinesColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimation.html#verticalLinesWidthChanged-signal" translate="no">verticalLinesWidthChanged</a></b>()</li>
+</ul>
+<!-- $$$ChartsAnimation-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly. It is used as a property of other items to configure their animation.</p>
+<!-- @@@ChartsAnimation -->
+<h2>Property Documentation</h2>
+<!-- $$$duration -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="duration-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">duration</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Duration of the animation.</p>
+<p>This property describes the duration in milliseconds of the animation. The default duration is 250 milliseconds.</p>
+</div></div><!-- @@@duration -->
+<br/>
+<!-- $$$easingCurve -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurve-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">easingCurve</span> : <span class="type">easingCurve</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Easing curve of the animation.</p>
+<p>By default, the value is <code translate="no">Easing.Linear</code>, the default value may be different in the types using this type as a property.</p>
+</div></div><!-- @@@easingCurve -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$axesChanged[overload1]$$$axesChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="axesChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">axesChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when connected axes change.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAxesChanged</code>.</p>
+</div></div></div><!-- @@@axesChanged -->
+<br/>
+<!-- $$$capStyleChanged[overload1]$$$capStyleChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="capStyleChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">capStyleChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when cap style changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCapStyleChanged</code>.</p>
+</div></div></div><!-- @@@capStyleChanged -->
+<br/>
+<!-- $$$colorChanged[overload1]$$$colorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="colorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">colorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onColorChanged</code>.</p>
+</div></div></div><!-- @@@colorChanged -->
+<br/>
+<!-- $$$columnCountChanged[overload1]$$$columnCountChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="columnCountChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">columnCountChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the column count changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onColumnCountChanged</code>.</p>
+</div></div></div><!-- @@@columnCountChanged -->
+<br/>
+<!-- $$$columnNamesChanged[overload1]$$$columnNamesChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="columnNamesChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">columnNamesChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the column names change.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onColumnNamesChanged</code>.</p>
+</div></div></div><!-- @@@columnNamesChanged -->
+<br/>
+<!-- $$$coordinatesChanged[overload1]$$$coordinatesChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="coordinatesChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">coordinatesChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the coordinates change.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCoordinatesChanged</code>.</p>
+</div></div></div><!-- @@@coordinatesChanged -->
+<br/>
+<!-- $$$cornerRadiusChanged[overload1]$$$cornerRadiusChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="cornerRadiusChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">cornerRadiusChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the radous of corners changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCornerRadiusChanged</code>.</p>
+</div></div></div><!-- @@@cornerRadiusChanged -->
+<br/>
+<!-- $$$dashPatternChanged[overload1]$$$dashPatternChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="dashPatternChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">dashPatternChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when dash pattern changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDashPatternChanged</code>.</p>
+</div></div></div><!-- @@@dashPatternChanged -->
+<br/>
+<!-- $$$durationChanged[overload1]$$$durationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="durationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">durationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when duration changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDurationChanged</code>.</p>
+</div></div></div><!-- @@@durationChanged -->
+<br/>
+<!-- $$$easingCurveChanged[overload1]$$$easingCurveChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurveChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">easingCurveChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when easing curve changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onEasingCurveChanged</code>.</p>
+</div></div></div><!-- @@@easingCurveChanged -->
+<br/>
+<!-- $$$fillColorsChanged[overload1]$$$fillColorsChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="fillColorsChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">fillColorsChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the colors change.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onFillColorsChanged</code>.</p>
+</div></div></div><!-- @@@fillColorsChanged -->
+<br/>
+<!-- $$$horizontalLinesColorChanged[overload1]$$$horizontalLinesColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="horizontalLinesColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">horizontalLinesColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the color of the horizontal lines changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHorizontalLinesColorChanged</code>.</p>
+</div></div></div><!-- @@@horizontalLinesColorChanged -->
+<br/>
+<!-- $$$horizontalLinesWidthChanged[overload1]$$$horizontalLinesWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="horizontalLinesWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">horizontalLinesWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the width of the horizontal lines changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHorizontalLinesWidthChanged</code>.</p>
+</div></div></div><!-- @@@horizontalLinesWidthChanged -->
+<br/>
+<!-- $$$namedRowDataChanged[overload1]$$$namedRowDataChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="namedRowDataChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">namedRowDataChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when named row data changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onNamedRowDataChanged</code>.</p>
+</div></div></div><!-- @@@namedRowDataChanged -->
+<br/>
+<!-- $$$orientationChanged[overload1]$$$orientationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="orientationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">orientationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when orientation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onOrientationChanged</code>.</p>
+</div></div></div><!-- @@@orientationChanged -->
+<br/>
+<!-- $$$radiusesChanged[overload1]$$$radiusesChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="radiusesChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">radiusesChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the radiuses change.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRadiusesChanged</code>.</p>
+</div></div></div><!-- @@@radiusesChanged -->
+<br/>
+<!-- $$$rowCountChanged[overload1]$$$rowCountChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rowCountChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">rowCountChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the column count changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRowCountChanged</code>.</p>
+</div></div></div><!-- @@@rowCountChanged -->
+<br/>
+<!-- $$$rowDataChanged[overload1]$$$rowDataChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rowDataChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">rowDataChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when row data changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRowDataChanged</code>.</p>
+</div></div></div><!-- @@@rowDataChanged -->
+<br/>
+<!-- $$$sideCountChanged[overload1]$$$sideCountChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="sideCountChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">sideCountChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the number of sides changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onSideCountChanged</code>.</p>
+</div></div></div><!-- @@@sideCountChanged -->
+<br/>
+<!-- $$$strokeColorChanged[overload1]$$$strokeColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the stroke color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeColorChanged</code>.</p>
+</div></div></div><!-- @@@strokeColorChanged -->
+<br/>
+<!-- $$$strokeWidthChanged[overload1]$$$strokeWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the stroke width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeWidthChanged</code>.</p>
+</div></div></div><!-- @@@strokeWidthChanged -->
+<br/>
+<!-- $$$verticalLinesColorChanged[overload1]$$$verticalLinesColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="verticalLinesColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">verticalLinesColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the color of the vertical lines changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVerticalLinesColorChanged</code>.</p>
+</div></div></div><!-- @@@verticalLinesColorChanged -->
+<br/>
+<!-- $$$verticalLinesWidthChanged[overload1]$$$verticalLinesWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="verticalLinesWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">verticalLinesWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the width of the vertical lines changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVerticalLinesWidthChanged</code>.</p>
+</div></div></div><!-- @@@verticalLinesWidthChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

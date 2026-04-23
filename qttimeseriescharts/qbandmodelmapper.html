@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- modelmappers.cpp -->
+  <meta name="description" content="Connects a model to QBandSeries.">
+  <title>QBandModelMapper Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QBandModelMapper</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#reimplemented-public-functions">Reimplemented Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QBandModelMapper Class</h1>
+<!-- $$$QBandModelMapper-brief -->
+<p>Connects a model to <a href="qbandseries.html" translate="no">QBandSeries</a>. <a href="#details">More...</a></p>
+<!-- @@@QBandModelMapper -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;datamodel/modelmappers.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-bandmodelmapper.html" translate="no">BandModelMapper</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qabstractmodelmapper.html" translate="no">QAbstractModelMapper</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qbandmodelmapper-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qbandmodelmapper.html#lowerIndex-prop" translate="no">lowerIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qbandmodelmapper.html#upperIndex-prop" translate="no">upperIndex</a></b> : int</li>
+</ul>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#lower" translate="no">lower</a></b>(int <i>index</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#lowerIndex-prop" translate="no">lowerIndex</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#lowerIndex-prop" translate="no">setLowerIndex</a></b>(int <i>index</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#upperIndex-prop" translate="no">setUpperIndex</a></b>(int <i>index</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#upper" translate="no">upper</a></b>(int <i>index</i>) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#upperIndex-prop" translate="no">upperIndex</a></b>() const</td></tr>
+</table></div>
+<h2 id="reimplemented-public-functions">Reimplemented Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> virtual bool </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#isItemEmpty" translate="no">isItemEmpty</a></b>(int <i>index</i>) const override</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#value" translate="no">value</a></b>(int <i>index</i>) const override</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qbandmodelmapper.html#upperIndex-prop" translate="no">upperIndexChanged</a></b>()</td></tr>
+</table></div>
+<!-- $$$QBandModelMapper-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>It connects a model to <a href="qbandseries.html" translate="no">QBandSeries</a>. It expect from a model to contain items with time and floating number value.</p>
+</div>
+<!-- @@@QBandModelMapper -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$lowerIndex-prop$$$lowerIndex$$$setLowerIndexint$$$upperIndexChanged -->
+<h3 class="fn" translate="no" id="lowerIndex-prop"><span class="name">lowerIndex</span> : <span class="type">int</span></h3>
+<p>This property holds the index of a row or a column containing data for lower value.</p>
+<p>Specifies the index of a row or a column containing floating point number data for lower value. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt::Vertical</a>, the value of this property sets the index of the column in the model.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> int </td><td class="memItemRight bottomAlign"><span class="name"><b>lowerIndex</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setLowerIndex</b></span>(int <i>index</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b><a href="qbandmodelmapper.html#upperIndex-prop" translate="no">upperIndexChanged</a></b></span>()</td></tr>
+</table></div>
+<!-- @@@lowerIndex -->
+<!-- $$$upperIndex-prop$$$upperIndex$$$setUpperIndexint$$$upperIndexChanged -->
+<h3 class="fn" translate="no" id="upperIndex-prop"><span class="name">upperIndex</span> : <span class="type">int</span></h3>
+<p>This property holds the index of a row or a column containing data for upper value.</p>
+<p>Specifies the index of a row or a column containing floating point number data for upper value. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt::Vertical</a>, the value of this property sets the index of the column in the model.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> int </td><td class="memItemRight bottomAlign"><span class="name"><b>upperIndex</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setUpperIndex</b></span>(int <i>index</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>upperIndexChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@upperIndex -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$isItemEmpty[overload1]$$$isItemEmptyint -->
+<h3 class="fn" translate="no" id="isItemEmpty"><code class="details extra" translate="no">[override virtual]</code> <span class="type">bool</span> QBandModelMapper::<span class="name">isItemEmpty</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Reimplements: <a href="qabstractmodelmapper.html#isItemEmpty" translate="no">QAbstractModelMapper::isItemEmpty</a>(int index) const.</p>
+<!-- @@@isItemEmpty -->
+<!-- $$$lower[overload1]$$$lowerint -->
+<h3 class="fn" translate="no" id="lower"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QBandModelMapper::<span class="name">lower</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Returns the lower value of the model entry at <i translate="no">index</i> .</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@lower -->
+<!-- $$$upper[overload1]$$$upperint -->
+<h3 class="fn" translate="no" id="upper"><code class="details extra" translate="no">[invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QBandModelMapper::<span class="name">upper</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Returns the upper value of the model entry at <i translate="no">index</i> .</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@upper -->
+<!-- $$$value[overload1]$$$valueint -->
+<h3 class="fn" translate="no" id="value"><code class="details extra" translate="no">[override virtual invokable]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QBandModelMapper::<span class="name">value</span>(<span class="type">int</span> <i>index</i>) const</h3>
+<p>Returns the primary value of the model entry at <i translate="no">index</i>, which is equal to the upper value at the same index.</p>
+<div class="admonition note"><p><b>Note: </b>This function can be invoked via the meta-object system and from QML. See <a href="https://doc.qt.io/qt/qobject.html#Q_INVOKABLE" translate="no">Q_INVOKABLE</a>.</p>
+</div><!-- @@@value -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

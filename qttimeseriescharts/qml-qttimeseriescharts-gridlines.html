@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qgridlines.cpp -->
+  <meta name="description" content="Renders grid lines for connected axes.">
+  <title>GridLines QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>GridLines</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">GridLines QML Type</h1>
+<!-- $$$GridLines-brief -->
+<p>Renders grid lines for connected axes. <a href="#details">More...</a></p>
+<!-- @@@GridLines -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qgridlines.html" translate="no">QGridLines</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractrenderable.html" translate="no">AbstractRenderable</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-gridlines-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-gridlines.html#axes-prop" translate="no">axes</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-gridlines.html#horizontalLinesColor-prop" translate="no">horizontalLinesColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-gridlines.html#horizontalLinesWidth-prop" translate="no">horizontalLinesWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-gridlines.html#verticalLinesColor-prop" translate="no">verticalLinesColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-gridlines.html#verticalLinesWidth-prop" translate="no">verticalLinesWidth</a></b> : real</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-gridlines.html#addAxis-method" translate="no">addAxis</a></b>(AbstractAxis <i>axis</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-gridlines.html#removeAxis-method" translate="no">removeAxis</a></b>(AbstractAxis <i>axis</i>)</li>
+</ul>
+<!-- $$$GridLines-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The class renders grid lines for connected axes with customisable color and width.</p>
+<!-- @@@GridLines -->
+<h2>Property Documentation</h2>
+<!-- $$$axes -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="axes-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">axes</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Axes for whom grid lines should be rendered.</p>
+<p>Specifies the axes for whose ticks grid lines should be rendered</p>
+</div></div><!-- @@@axes -->
+<br/>
+<!-- $$$horizontalLinesColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="horizontalLinesColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">horizontalLinesColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Color of the horizontal lines.</p>
+<p>Specifies the color of the horizontal lines. If axis defines its own color for grid lines, this value will be overriden. By default, the value is <code translate="no">#78787878</code> .</p>
+</div></div><!-- @@@horizontalLinesColor -->
+<br/>
+<!-- $$$horizontalLinesWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="horizontalLinesWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">horizontalLinesWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Width of the horizontal lines.</p>
+<p>Specifies the width of the horizontal lines. If axis defines its own width for grid lines, this value will be overriden. By default, the value is 1.0.</p>
+</div></div><!-- @@@horizontalLinesWidth -->
+<br/>
+<!-- $$$verticalLinesColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="verticalLinesColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">verticalLinesColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Color of the vertical lines.</p>
+<p>Specifies the color of the vertical lines. If axis defines its own color for grid lines, this value will be overriden. By default, the value is <code translate="no">#78787878</code> .</p>
+</div></div><!-- @@@verticalLinesColor -->
+<br/>
+<!-- $$$verticalLinesWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="verticalLinesWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">verticalLinesWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Width of the vertical lines.</p>
+<p>Specifies the width of the vertical lines. If axis defines its own width for grid lines, this value will be overriden. By default, the value is 1.0.</p>
+</div></div><!-- @@@verticalLinesWidth -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$addAxis[overload1]$$$addAxisAbstractAxis -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="addAxis-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">addAxis</span>(<span class="type"><a href="qml-qttimeseriescharts-abstractaxis.html" translate="no">AbstractAxis</a></span> <i>axis</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Adds <i translate="no">axis</i> to the list of connected axes.</p>
+</div></div><!-- @@@addAxis -->
+<br/>
+<!-- $$$removeAxis[overload1]$$$removeAxisAbstractAxis -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="removeAxis-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">removeAxis</span>(<span class="type"><a href="qml-qttimeseriescharts-abstractaxis.html" translate="no">AbstractAxis</a></span> <i>axis</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Removes <i translate="no">axis</i> from the list of connected axes if it exists in the list.</p>
+</div></div><!-- @@@removeAxis -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

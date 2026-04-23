@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- appearances.cpp -->
+  <meta name="description" content="Configures candlestick appearance for series.">
+  <title>CandlestickAppearance QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>CandlestickAppearance</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">CandlestickAppearance QML Type</h1>
+<!-- $$$CandlestickAppearance-brief -->
+<p>Configures candlestick appearance for series. <a href="#details">More...</a></p>
+<!-- @@@CandlestickAppearance -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qcandlestickappearance.html" translate="no">QCandlestickAppearance</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractstrokeappearance.html" translate="no">AbstractStrokeAppearance</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-candlestickappearance-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyDownColor-prop" translate="no">bodyDownColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyUpColor-prop" translate="no">bodyUpColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyWidth-prop" translate="no">bodyWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#cornerRadius-prop" translate="no">cornerRadius</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#drawBodies-prop" translate="no">drawBodies</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#drawStroke-prop" translate="no">drawStroke</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#strokeDownColor-prop" translate="no">strokeDownColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#strokeUpColor-prop" translate="no">strokeUpColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#wickDownColor-prop" translate="no">wickDownColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#wickStrokeConfiguration-prop" translate="no">wickStrokeConfiguration</a></b> : StrokeConfiguration</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#wickUpColor-prop" translate="no">wickUpColor</a></b> : color</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyDownColorChanged-signal" translate="no">bodyDownColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyUpColorChanged-signal" translate="no">bodyUpColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#bodyWidthChanged-signal" translate="no">bodyWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#cornerRadiusChanged-signal" translate="no">cornerRadiusChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#drawBodiesChanged-signal" translate="no">drawBodiesChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#drawStrokeChanged-signal" translate="no">drawStrokeChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#strokeDownColorChanged-signal" translate="no">strokeDownColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#strokeUpColorChanged-signal" translate="no">strokeUpColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#wickDownColorChanged-signal" translate="no">wickDownColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-candlestickappearance.html#wickUpColorChanged-signal" translate="no">wickUpColorChanged</a></b>()</li>
+</ul>
+<!-- $$$CandlestickAppearance-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly. It is used as a property to configure candlestick appearance of series.</p>
+<!-- @@@CandlestickAppearance -->
+<h2>Property Documentation</h2>
+<!-- $$$bodyDownColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyDownColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bodyDownColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the bodies if close value is less or equal to open value.</p>
+<p>Specifies the color of the bodies if close value is less or equal to open value.</p>
+<p>The default value is <code translate="no">#e3250b</code> .</p>
+</div></div><!-- @@@bodyDownColor -->
+<br/>
+<!-- $$$bodyUpColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyUpColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bodyUpColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the bodies if close value is greater than open value.</p>
+<p>Specifies the color of the bodies if close value is greater than open value.</p>
+<p>The default value is <code translate="no">#269635</code> .</p>
+</div></div><!-- @@@bodyUpColor -->
+<br/>
+<!-- $$$bodyWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bodyWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the bodies bars.</p>
+<p>Specifies the width of the bodies bars, it is a proportional value to <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">TimeAxis::barSpacing</a>, 0.8 means that the bars will fill 80% of the axis space for one time unit.</p>
+<p>The default value is 0.8.</p>
+</div></div><!-- @@@bodyWidth -->
+<br/>
+<!-- $$$cornerRadius -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="cornerRadius-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">cornerRadius</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The corner radius of the bodies bars.</p>
+<p>Specifies the corner radius of the bodies bars.</p>
+<p>The default value is 0.0.</p>
+</div></div><!-- @@@cornerRadius -->
+<br/>
+<!-- $$$drawBodies -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawBodies-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawBodies</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables fill rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the bodies fill is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+</div></div><!-- @@@drawBodies -->
+<br/>
+<!-- $$$drawStroke -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawStroke-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawStroke</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables stroke rendering for bodies.</p>
+<p>If this property is set to <code translate="no">false</code>, the bodies stroke is not rendered.</p>
+<p>The default value is <code translate="no">false</code> .</p>
+</div></div><!-- @@@drawStroke -->
+<br/>
+<!-- $$$strokeDownColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeDownColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">strokeDownColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the bodies stroke if close value is less or equal to open value.</p>
+<p>Specifies the color of the bodies stroke if close value is less or equal to open value.</p>
+<p>The default value is <code translate="no">#fa5255</code> .</p>
+</div></div><!-- @@@strokeDownColor -->
+<br/>
+<!-- $$$strokeUpColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeUpColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">strokeUpColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the bodies stroke if close value is greater than open value.</p>
+<p>Specifies the color of the bodies stroke if close value is greater than open value.</p>
+<p>The default value is <code translate="no">#3cd651</code> .</p>
+</div></div><!-- @@@strokeUpColor -->
+<br/>
+<!-- $$$wickDownColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="wickDownColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">wickDownColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the wicks if close value is less or equal to open value.</p>
+<p>Specifies the color of the wicks if close value is less or equal to open value.</p>
+<p>The default value is <code translate="no">#e3250b</code> .</p>
+</div></div><!-- @@@wickDownColor -->
+<br/>
+<!-- $$$wickStrokeConfiguration -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="wickStrokeConfiguration-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">wickStrokeConfiguration</span> : <span class="type"><a href="qml-qttimeseriescharts-strokeconfiguration.html" translate="no">StrokeConfiguration</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures the wicks stroke of the appearance.</p>
+<p>Specifies the wicks stroke configuration of the appearance</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-strokeconfiguration.html" translate="no">StrokeConfiguration</a>.</p>
+</div></div><!-- @@@wickStrokeConfiguration -->
+<br/>
+<!-- $$$wickUpColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="wickUpColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">wickUpColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the wicks if close value is greater than open value.</p>
+<p>Specifies the color of the wicks if close value is greater than open value.</p>
+<p>The default value is <code translate="no">#269635</code> .</p>
+</div></div><!-- @@@wickUpColor -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$bodyDownColorChanged[overload1]$$$bodyDownColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyDownColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bodyDownColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bodies down color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBodyDownColorChanged</code>.</p>
+</div></div></div><!-- @@@bodyDownColorChanged -->
+<br/>
+<!-- $$$bodyUpColorChanged[overload1]$$$bodyUpColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyUpColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bodyUpColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bodies up color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBodyUpColorChanged</code>.</p>
+</div></div></div><!-- @@@bodyUpColorChanged -->
+<br/>
+<!-- $$$bodyWidthChanged[overload1]$$$bodyWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bodyWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bodyWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the body width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBodyWidthChanged</code>.</p>
+</div></div></div><!-- @@@bodyWidthChanged -->
+<br/>
+<!-- $$$cornerRadiusChanged[overload1]$$$cornerRadiusChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="cornerRadiusChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">cornerRadiusChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the corner radius changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCornerRadiusChanged</code>.</p>
+</div></div></div><!-- @@@cornerRadiusChanged -->
+<br/>
+<!-- $$$drawBodiesChanged[overload1]$$$drawBodiesChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawBodiesChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawBodiesChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-candlestickappearance.html#drawBodies-prop" translate="no">drawBodies</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawBodiesChanged</code>.</p>
+</div></div></div><!-- @@@drawBodiesChanged -->
+<br/>
+<!-- $$$drawStrokeChanged[overload1]$$$drawStrokeChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawStrokeChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawStrokeChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-candlestickappearance.html#drawStroke-prop" translate="no">drawStroke</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawStrokeChanged</code>.</p>
+</div></div></div><!-- @@@drawStrokeChanged -->
+<br/>
+<!-- $$$strokeDownColorChanged[overload1]$$$strokeDownColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeDownColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeDownColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bodies stroke down color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeDownColorChanged</code>.</p>
+</div></div></div><!-- @@@strokeDownColorChanged -->
+<br/>
+<!-- $$$strokeUpColorChanged[overload1]$$$strokeUpColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeUpColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeUpColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bodies stroke up color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeUpColorChanged</code>.</p>
+</div></div></div><!-- @@@strokeUpColorChanged -->
+<br/>
+<!-- $$$wickDownColorChanged[overload1]$$$wickDownColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="wickDownColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">wickDownColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the wicks down color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onWickDownColorChanged</code>.</p>
+</div></div></div><!-- @@@wickDownColorChanged -->
+<br/>
+<!-- $$$wickUpColorChanged[overload1]$$$wickUpColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="wickUpColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">wickUpColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the wicks up color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onWickUpColorChanged</code>.</p>
+</div></div></div><!-- @@@wickUpColorChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

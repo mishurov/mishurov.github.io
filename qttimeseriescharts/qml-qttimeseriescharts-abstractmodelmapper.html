@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- modelmappers.cpp -->
+  <meta name="description" content="Base type for all model mapper types.">
+  <title>AbstractModelMapper QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AbstractModelMapper</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AbstractModelMapper QML Type</h1>
+<!-- $$$AbstractModelMapper-brief -->
+<p>Base type for all model mapper types. <a href="#details">More...</a></p>
+<!-- @@@AbstractModelMapper -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qabstractmodelmapper.html" translate="no">QAbstractModelMapper</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-bandmodelmapper.html" translate="no">BandModelMapper</a>, <a href="qml-qttimeseriescharts-ohlcmodelmapper.html" translate="no">OhlcModelMapper</a>, and <a href="qml-qttimeseriescharts-valuemodelmapper.html" translate="no">ValueModelMapper</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-abstractmodelmapper-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#dateTimeIndex-prop" translate="no">dateTimeIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#model-prop" translate="no">model</a></b> : QAbstractItemModel*</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#orientation-prop" translate="no">orientation</a></b> : Qt::Orientation</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#dateTimeIndexChanged-signal" translate="no">dateTimeIndexChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#modelChanged-signal" translate="no">modelChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractmodelmapper.html#orientationChanged-signal" translate="no">orientationChanged</a></b>()</li>
+</ul>
+<!-- $$$AbstractModelMapper-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Specific inherited classes are used instead of the base class. It is used to connect models to series. It maps model fields to corresponding vales recognisable by series to render data and connects model signals to rerender series on data updates. It also provides a universal interface to access the data rendered by series.</p>
+<!-- @@@AbstractModelMapper -->
+<h2>Property Documentation</h2>
+<!-- $$$dateTimeIndex -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="dateTimeIndex-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">dateTimeIndex</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The index of a row or a column containing time data.</p>
+<p>Specifies the index of a row or a column containing time data. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt.Vertical</a>, the value of this property sets the index of the column in the model.</p>
+</div></div><!-- @@@dateTimeIndex -->
+<br/>
+<!-- $$$model -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="model-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">model</span> : <span class="type">QAbstractItemModel</span>*</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>A model connected to the series via this mapper.</p>
+<p>Specifies the the model to connect to the series.</p>
+</div></div><!-- @@@model -->
+<br/>
+<!-- $$$orientation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="orientation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">orientation</span> : <span class="type">Qt::Orientation</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The orientation of the model data.</p>
+<p>Specifies the the orientation of the model data. If it is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt.Vertical</a>, data items are arranged in the series of rows with columns for time, value, etc.</p>
+<p>The orientation can be one of:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">Qt.Horizontal</code></td><td class="topAlign">&nbsp;</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.Vertical</code></td><td class="topAlign">The default</td></tr>
+</table></div>
+</div></div><!-- @@@orientation -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$dateTimeIndexChanged[overload1]$$$dateTimeIndexChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="dateTimeIndexChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">dateTimeIndexChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the index of time data changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDateTimeIndexChanged</code>.</p>
+</div></div></div><!-- @@@dateTimeIndexChanged -->
+<br/>
+<!-- $$$modelChanged[overload1]$$$modelChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="modelChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">modelChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when model changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onModelChanged</code>.</p>
+</div></div></div><!-- @@@modelChanged -->
+<br/>
+<!-- $$$orientationChanged[overload1]$$$orientationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="orientationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">orientationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when orientation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onOrientationChanged</code>.</p>
+</div></div></div><!-- @@@orientationChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

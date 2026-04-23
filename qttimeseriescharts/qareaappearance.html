@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- appearances.cpp -->
+  <meta name="description" content="Configures area appearance for series.">
+  <title>QAreaAppearance Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QAreaAppearance</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QAreaAppearance Class</h1>
+<!-- $$$QAreaAppearance-brief -->
+<p>Configures area appearance for series. <a href="#details">More...</a></p>
+<!-- @@@QAreaAppearance -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/series/appearances.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-areaappearance.html" translate="no">AreaAppearance</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qlineappearance.html" translate="no">QLineAppearance</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qareaappearance-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#baseColor-prop" translate="no">baseColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#bottomBaseColor-prop" translate="no">bottomBaseColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#bottomColor-prop" translate="no">bottomColor</a></b> : QColor</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#bottomStrokeColor-prop" translate="no">bottomStrokeColor</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#drawFill-prop" translate="no">drawFill</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a></b> : QColor</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseColor-prop" translate="no">baseColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomBaseColor-prop" translate="no">bottomBaseColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomColor-prop" translate="no">bottomColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomStrokeColor-prop" translate="no">bottomStrokeColor</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#drawFill-prop" translate="no">drawFill</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseColor-prop" translate="no">setBaseColor</a></b>(const QColor &amp;<i>color</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseValue-prop" translate="no">setBaseValue</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomBaseColor-prop" translate="no">setBottomBaseColor</a></b>(const QColor &amp;<i>color</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomColor-prop" translate="no">setBottomColor</a></b>(const QColor &amp;<i>color</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomStrokeColor-prop" translate="no">setBottomStrokeColor</a></b>(const QColor &amp;<i>color</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#drawFill-prop" translate="no">setDrawFill</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#topColor-prop" translate="no">setTopColor</a></b>(const QColor &amp;<i>color</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a></b>() const</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseColor-prop" translate="no">baseColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#baseValue-prop" translate="no">baseValueChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomBaseColor-prop" translate="no">bottomBaseColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomColor-prop" translate="no">bottomColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#bottomStrokeColor-prop" translate="no">bottomStrokeColorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#drawFill-prop" translate="no">drawFillChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qareaappearance.html#topColor-prop" translate="no">topColorChanged</a></b>()</td></tr>
+</table></div>
+<!-- $$$QAreaAppearance-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>It is used as a property to configure area appearance of series.</p>
+</div>
+<!-- @@@QAreaAppearance -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$baseColor-prop$$$baseColor$$$setBaseColorconstQColor&$$$baseColorChanged -->
+<h3 class="fn" translate="no" id="baseColor-prop"><span class="name">baseColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the gradient color of the area above the base line.</p>
+<p>Specifies of the gradient color of the area above the base line.</p>
+<p>The default value is <code translate="no">#65ad05bb</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>baseColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBaseColor</b></span>(const QColor &amp;<i>color</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>baseColorChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+<!-- @@@baseColor -->
+<!-- $$$baseValue-prop$$$baseValue$$$setBaseValueqreal$$$baseValueChanged -->
+<h3 class="fn" translate="no" id="baseValue-prop"><span class="name">baseValue</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the base value of the area.</p>
+<p>Specifies the base value of the chart in the logical units of the <a href="qvalueaxis.html" translate="no">QValueAxis</a>, it defines the location of the base line that splits area at the top and bottom parts. If it is not a finite value, the base line is located at the bottom of the chart.</p>
+<p>The default value is <code translate="no">qQNaN()</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>baseValue</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBaseValue</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>baseValueChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a>.</p>
+<!-- @@@baseValue -->
+<!-- $$$bottomBaseColor-prop$$$bottomBaseColor$$$setBottomBaseColorconstQColor&$$$bottomBaseColorChanged -->
+<h3 class="fn" translate="no" id="bottomBaseColor-prop"><span class="name">bottomBaseColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the gradient color of the area above the base line.</p>
+<p>Specifies of the gradient color of the area above the base line.</p>
+<p>The default value is <code translate="no">#49eb34bb</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomBaseColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBottomBaseColor</b></span>(const QColor &amp;<i>color</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomBaseColorChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+<!-- @@@bottomBaseColor -->
+<!-- $$$bottomColor-prop$$$bottomColor$$$setBottomColorconstQColor&$$$bottomColorChanged -->
+<h3 class="fn" translate="no" id="bottomColor-prop"><span class="name">bottomColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the bottom gradient color of the area.</p>
+<p>Specifies of the bottom gradient color of the area.</p>
+<p>The default value is <code translate="no">#eb345f</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBottomColor</b></span>(const QColor &amp;<i>color</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomColorChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+<!-- @@@bottomColor -->
+<!-- $$$bottomStrokeColor-prop$$$bottomStrokeColor$$$setBottomStrokeColorconstQColor&$$$bottomStrokeColorChanged -->
+<h3 class="fn" translate="no" id="bottomStrokeColor-prop"><span class="name">bottomStrokeColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the color of the stroke under the base line.</p>
+<p>Specifies of the bottom stroke color.</p>
+<p>The default value is <code translate="no">#ff0000</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomStrokeColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setBottomStrokeColor</b></span>(const QColor &amp;<i>color</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>bottomStrokeColorChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+<!-- @@@bottomStrokeColor -->
+<!-- $$$drawFill-prop$$$drawFill$$$setDrawFillbool$$$drawFillChanged -->
+<h3 class="fn" translate="no" id="drawFill-prop"><span class="name">drawFill</span> : <span class="type">bool</span></h3>
+<p>Enables or disables fill rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the fill is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> bool </td><td class="memItemRight bottomAlign"><span class="name"><b>drawFill</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setDrawFill</b></span>(bool <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>drawFillChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@drawFill -->
+<!-- $$$topColor-prop$$$topColor$$$setTopColorconstQColor&$$$topColorChanged -->
+<h3 class="fn" translate="no" id="topColor-prop"><span class="name">topColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>This property holds the top gradient color of the area.</p>
+<p>Specifies of top gradient color. The area has a base line property, the base line can be at the bottom of the chart or somewhere in the middle. If it is in the middle, the area consist of the part above the base line and the part below the base line. The color properties define the gradients and stroke colors of those parts. If <a href="qcolorseries.html" translate="no">QColorSeries</a> have their own color data, the area is rendered using the series data.</p>
+<p>The default value is <code translate="no">#504ef2</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>topColor</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setTopColor</b></span>(const QColor &amp;<i>color</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>topColorChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qareaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+<!-- @@@topColor -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

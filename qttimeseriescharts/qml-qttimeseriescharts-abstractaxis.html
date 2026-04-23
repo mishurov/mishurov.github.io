@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qabstractaxis.cpp -->
+  <meta name="description" content="Base type for all axes types.">
+  <title>AbstractAxis QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AbstractAxis</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AbstractAxis QML Type</h1>
+<!-- $$$AbstractAxis-brief -->
+<p>Base type for all axes types. <a href="#details">More...</a></p>
+<!-- @@@AbstractAxis -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qabstractaxis.html" translate="no">QAbstractAxis</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractrenderable.html" translate="no">AbstractRenderable</a></p>
+</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> and <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-abstractaxis-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderCapStyle-prop" translate="no">borderCapStyle</a></b> : Qt::PenCapStyle</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderColor-prop" translate="no">borderColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderWidth-prop" translate="no">borderWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#drawBorder-prop" translate="no">drawBorder</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#drawTicks-prop" translate="no">drawTicks</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#gridLinesColor-prop" translate="no">gridLinesColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#gridLinesWidth-prop" translate="no">gridLinesWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#localeName-prop" translate="no">localeName</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#padding-prop" translate="no">padding</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickLabelFormatter-prop" translate="no">tickLabelFormatter</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickLabelsColor-prop" translate="no">tickLabelsColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickSpacing-prop" translate="no">tickSpacing</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksAlignment-prop" translate="no">ticksAlignment</a></b> : Qt::Alignment</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksCapStyle-prop" translate="no">ticksCapStyle</a></b> : Qt::PenCapStyle</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksColor-prop" translate="no">ticksColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksLength-prop" translate="no">ticksLength</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksWidth-prop" translate="no">ticksWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMin-prop" translate="no">visibleLogicalMin</a></b> : real</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderCapStyleChanged-signal" translate="no">borderCapStyleChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderColorChanged-signal" translate="no">borderColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#borderWidthWidthChanged-signal" translate="no">borderWidthWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#drawBorderChanged-signal" translate="no">drawBorderChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#drawTicksChanged-signal" translate="no">drawTicksChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#fontChanged-signal" translate="no">fontChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#gridLinesColorChanged-signal" translate="no">gridLinesColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#gridLinesWidthChanged-signal" translate="no">gridLinesWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#localeNameChanged-signal" translate="no">localeNameChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#paddingChanged-signal" translate="no">paddingChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickLabelFormatter-signal" translate="no">tickLabelFormatter</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickLabelsColorChanged-signal" translate="no">tickLabelsColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#tickSpacingChanged-signal" translate="no">tickSpacingChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksAlignmentChanged-signal" translate="no">ticksAlignmentChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksCapStyleChanged-signal" translate="no">ticksCapStyleChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksColorChanged-signal" translate="no">ticksColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksLengthChanged-signal" translate="no">ticksLengthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#ticksWidthChanged-signal" translate="no">ticksWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMaxChanged-signal" translate="no">visibleLogicalMaxChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMinChanged-signal" translate="no">visibleLogicalMinChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">real <b><a href="qml-qttimeseriescharts-abstractaxis.html#coordinateToLogical-method" translate="no">coordinateToLogical</a></b>(real <i>coordinate</i>)</li>
+<li class="fn" translate="no">real <b><a href="qml-qttimeseriescharts-abstractaxis.html#logicalToCoordinate-method" translate="no">logicalToCoordinate</a></b>(real <i>logical</i>)</li>
+<li class="fn" translate="no">string <b><a href="qml-qttimeseriescharts-abstractaxis.html#logicalToLabel-method" translate="no">logicalToLabel</a></b>(real <i>logical</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-abstractaxis.html#pan-method" translate="no">pan</a></b>(real <i>offset</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-abstractaxis.html#setVisibleLogicalRange-method" translate="no">setVisibleLogicalRange</a></b>(real <i>min</i>, real <i>max</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-abstractaxis.html#zoom-method" translate="no">zoom</a></b>(real <i>scale</i>, real <i>position</i>)</li>
+</ul>
+<!-- $$$AbstractAxis-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly.</p>
+<!-- @@@AbstractAxis -->
+<h2>Property Documentation</h2>
+<!-- $$$borderCapStyle -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderCapStyle-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">borderCapStyle</span> : <span class="type">Qt::PenCapStyle</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Cap style of the border.</p>
+<p>Specifies cap style the border.</p>
+<p>The cap style can be one of:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">Qt.FlatCap</code></td><td class="topAlign">The default</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.SquareCap</code></td><td class="topAlign">&nbsp;</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.RoundCap</code></td><td class="topAlign">&nbsp;</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a>.</p>
+</div></div><!-- @@@borderCapStyle -->
+<br/>
+<!-- $$$borderColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">borderColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the border.</p>
+<p>Specifies the color of the border.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+</div></div><!-- @@@borderColor -->
+<br/>
+<!-- $$$borderWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">borderWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the border.</p>
+<p>Specifies the width of the border. The default value is 1.0.</p>
+</div></div><!-- @@@borderWidth -->
+<br/>
+<!-- $$$drawBorder -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawBorder-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawBorder</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables axis border rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the axis border is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+</div></div><!-- @@@drawBorder -->
+<br/>
+<!-- $$$drawTicks -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawTicks-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawTicks</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables axis ticks rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the axis ticks are not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+</div></div><!-- @@@drawTicks -->
+<br/>
+<!-- $$$font -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="font-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">font</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-font.html" translate="no">font</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The font of the axis labels.</p>
+<p>Specifies the font of the axis labels.</p>
+</div></div><!-- @@@font -->
+<br/>
+<!-- $$$gridLinesColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="gridLinesColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">gridLinesColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the grid lines.</p>
+<p>If the axis is connected to <a href="qml-qttimeseriescharts-gridlines.html" translate="no">GridLines</a>, it can specify grid lines colors specific for this particular axis, if the value is unset, the <a href="qml-qttimeseriescharts-gridlines.html" translate="no">GridLines</a> item uses its own value.</p>
+<p>The default value is unset .</p>
+</div></div><!-- @@@gridLinesColor -->
+<br/>
+<!-- $$$gridLinesWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="gridLinesWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">gridLinesWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the border.</p>
+<p>If the axis is connected to <a href="qml-qttimeseriescharts-gridlines.html" translate="no">GridLines</a>, it can specify grid lines width specific for this particular axis, if the value is <code translate="no">NaN</code> , the <a href="qml-qttimeseriescharts-gridlines.html" translate="no">GridLines</a> item uses its own value.</p>
+<p>The default value is <code translate="no">NaN</code> .</p>
+</div></div><!-- @@@gridLinesWidth -->
+<br/>
+<!-- $$$localeName -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="localeName-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">localeName</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The name of the locale for tick labels.</p>
+<p>Specifies the name of the locale.</p>
+</div></div><!-- @@@localeName -->
+<br/>
+<!-- $$$padding -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="padding-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">padding</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The padding of the axis.</p>
+<p>Specifies the empty space from labels to the axis edge opposite to the border and ticks. The default value is 4.0.</p>
+</div></div><!-- @@@padding -->
+<br/>
+<!-- $$$tickLabelFormatter -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickLabelFormatter-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">tickLabelFormatter</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-var.html" translate="no">var</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Formatter function for labels.</p>
+<p>It is intended to be specified in QML, the function should return a string containing the text of the label. The function for <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> accepts three arguments: a UTC timestamp in seconds, a tick weight type and a name of the locale. The function for <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a> accepts two arguments: a value and a name of the locale.</p>
+<p>By default the function is unset and the axis uses its own default formatting.</p>
+</div></div><!-- @@@tickLabelFormatter -->
+<br/>
+<!-- $$$tickLabelsColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickLabelsColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">tickLabelsColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the tick labels.</p>
+<p>Specifies the color of the tick labels.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+</div></div><!-- @@@tickLabelsColor -->
+<br/>
+<!-- $$$tickSpacing -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickSpacing-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">tickSpacing</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The spacing between the ticks.</p>
+<p>Specifies spacing between ticks. A theoretical height of the ticks of <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a> is computed from the font and its size. A theoretical width of the ticks of <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> is computed from the font, its size and a potential length of the longest label text.</p>
+<p>The default value is 5.0.</p>
+</div></div><!-- @@@tickSpacing -->
+<br/>
+<!-- $$$ticksAlignment -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksAlignment-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">ticksAlignment</span> : <span class="type">Qt::Alignment</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Alignment of the axis ticks.</p>
+<p>Specifies the ticks alignment of the axis. <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a> is always horizontal and the property can be either <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt.AlignTop</a> or <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt.AlignBottom</a>. Value Axis is always vertical and the property can be either <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt.AlignLeft</a> or <a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt.AlignRight</a>. If the property is unset or the property set to other value than mentioned above, the axis is not rendered.</p>
+<p>The value can be one of:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">Qt.AlignTop</code></td><td class="topAlign">Time Axis</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.AlignBottom</code></td><td class="topAlign">Time Axis</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.AlignLeft</code></td><td class="topAlign">Value Axis</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.AlignRight</code></td><td class="topAlign">Value Axis</td></tr>
+</table></div>
+<p>By default the value is unset.</p>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#AlignmentFlag-enum" translate="no">Qt::AlignmentFlag</a>.</p>
+</div></div><!-- @@@ticksAlignment -->
+<br/>
+<!-- $$$ticksCapStyle -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksCapStyle-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">ticksCapStyle</span> : <span class="type">Qt::PenCapStyle</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Cap style of the ticks.</p>
+<p>Specifies cap style the ticks.</p>
+<p>The cap style can be one of:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">Qt.FlatCap</code></td><td class="topAlign">The default</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.SquareCap</code></td><td class="topAlign">&nbsp;</td></tr>
+<tr><td class="topAlign"><code translate="no">Qt.RoundCap</code></td><td class="topAlign">&nbsp;</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a>.</p>
+</div></div><!-- @@@ticksCapStyle -->
+<br/>
+<!-- $$$ticksColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">ticksColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the ticks.</p>
+<p>Specifies the color of the ticks.</p>
+<p>The default value is <code translate="no">#787878</code> .</p>
+</div></div><!-- @@@ticksColor -->
+<br/>
+<!-- $$$ticksLength -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksLength-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">ticksLength</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The length of the ticks.</p>
+<p>Specifies the length of the ticks. The default value is 4.0.</p>
+</div></div><!-- @@@ticksLength -->
+<br/>
+<!-- $$$ticksWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">ticksWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the ticks.</p>
+<p>Specifies the width of the ticks. The default value is 1.0.</p>
+</div></div><!-- @@@ticksWidth -->
+<br/>
+<!-- $$$visibleLogicalMin -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleLogicalMin-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">visibleLogicalMin</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Visible logical minimum of the axis.</p>
+<p>Specifies the maximum logical value of the visible range of the axis.</p>
+</div></div><!-- @@@visibleLogicalMin -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$borderCapStyleChanged[overload1]$$$borderCapStyleChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderCapStyleChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">borderCapStyleChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the border cap style changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBorderCapStyleChanged</code>.</p>
+</div></div></div><!-- @@@borderCapStyleChanged -->
+<br/>
+<!-- $$$borderColorChanged[overload1]$$$borderColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">borderColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the border color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBorderColorChanged</code>.</p>
+</div></div></div><!-- @@@borderColorChanged -->
+<br/>
+<!-- $$$borderWidthWidthChanged[overload1]$$$borderWidthWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="borderWidthWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">borderWidthWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the border width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBorderWidthWidthChanged</code>.</p>
+</div></div></div><!-- @@@borderWidthWidthChanged -->
+<br/>
+<!-- $$$drawBorderChanged[overload1]$$$drawBorderChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawBorderChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawBorderChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-abstractaxis.html#drawBorder-prop" translate="no">drawBorder</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawBorderChanged</code>.</p>
+</div></div></div><!-- @@@drawBorderChanged -->
+<br/>
+<!-- $$$drawTicksChanged[overload1]$$$drawTicksChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawTicksChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawTicksChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-abstractaxis.html#drawTicks-prop" translate="no">drawTicks</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawTicksChanged</code>.</p>
+</div></div></div><!-- @@@drawTicksChanged -->
+<br/>
+<!-- $$$fontChanged[overload1]$$$fontChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="fontChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">fontChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the font changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onFontChanged</code>.</p>
+</div></div></div><!-- @@@fontChanged -->
+<br/>
+<!-- $$$gridLinesColorChanged[overload1]$$$gridLinesColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="gridLinesColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">gridLinesColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the tick grid lines color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onGridLinesColorChanged</code>.</p>
+</div></div></div><!-- @@@gridLinesColorChanged -->
+<br/>
+<!-- $$$gridLinesWidthChanged[overload1]$$$gridLinesWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="gridLinesWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">gridLinesWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the grid lines width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onGridLinesWidthChanged</code>.</p>
+</div></div></div><!-- @@@gridLinesWidthChanged -->
+<br/>
+<!-- $$$localeNameChanged[overload1]$$$localeNameChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="localeNameChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">localeNameChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when locale name changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onLocaleNameChanged</code>.</p>
+</div></div></div><!-- @@@localeNameChanged -->
+<br/>
+<!-- $$$paddingChanged[overload1]$$$paddingChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="paddingChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">paddingChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when padding changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onPaddingChanged</code>.</p>
+</div></div></div><!-- @@@paddingChanged -->
+<br/>
+<!-- $$$tickLabelFormatter[overload1]$$$tickLabelFormatter -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickLabelFormatter-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">tickLabelFormatter</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the formatter function changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTickLabelFormatter</code>.</p>
+</div></div></div><!-- @@@tickLabelFormatter -->
+<br/>
+<!-- $$$tickLabelsColorChanged[overload1]$$$tickLabelsColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickLabelsColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">tickLabelsColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the tick labels color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTickLabelsColorChanged</code>.</p>
+</div></div></div><!-- @@@tickLabelsColorChanged -->
+<br/>
+<!-- $$$tickSpacingChanged[overload1]$$$tickSpacingChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="tickSpacingChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">tickSpacingChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when tick spacing changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTickSpacingChanged</code>.</p>
+</div></div></div><!-- @@@tickSpacingChanged -->
+<br/>
+<!-- $$$ticksAlignmentChanged[overload1]$$$ticksAlignmentChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksAlignmentChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">ticksAlignmentChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-abstractaxis.html#ticksAlignment-prop" translate="no">ticksAlignment</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTicksAlignmentChanged</code>.</p>
+</div></div></div><!-- @@@ticksAlignmentChanged -->
+<br/>
+<!-- $$$ticksCapStyleChanged[overload1]$$$ticksCapStyleChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksCapStyleChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">ticksCapStyleChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the ticks cap style changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTicksCapStyleChanged</code>.</p>
+</div></div></div><!-- @@@ticksCapStyleChanged -->
+<br/>
+<!-- $$$ticksColorChanged[overload1]$$$ticksColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">ticksColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the ticks color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTicksColorChanged</code>.</p>
+</div></div></div><!-- @@@ticksColorChanged -->
+<br/>
+<!-- $$$ticksLengthChanged[overload1]$$$ticksLengthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksLengthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">ticksLengthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the ticks length changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTicksLengthChanged</code>.</p>
+</div></div></div><!-- @@@ticksLengthChanged -->
+<br/>
+<!-- $$$ticksWidthChanged[overload1]$$$ticksWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="ticksWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">ticksWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the ticks width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTicksWidthChanged</code>.</p>
+</div></div></div><!-- @@@ticksWidthChanged -->
+<br/>
+<!-- $$$visibleLogicalMaxChanged[overload1]$$$visibleLogicalMaxChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleLogicalMaxChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">visibleLogicalMaxChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when visible logical max changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVisibleLogicalMaxChanged</code>.</p>
+</div></div></div><!-- @@@visibleLogicalMaxChanged -->
+<br/>
+<!-- $$$visibleLogicalMinChanged[overload1]$$$visibleLogicalMinChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="visibleLogicalMinChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">visibleLogicalMinChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when visible logical min changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onVisibleLogicalMinChanged</code>.</p>
+</div></div></div><!-- @@@visibleLogicalMinChanged -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$coordinateToLogical[overload1]$$$coordinateToLogicalreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="coordinateToLogical-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <span class="name">coordinateToLogical</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>coordinate</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts <i translate="no">coordinate</i> in screen pixels to the logical value of the axis.</p>
+</div></div><!-- @@@coordinateToLogical -->
+<br/>
+<!-- $$$logicalToCoordinate[overload1]$$$logicalToCoordinatereal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="logicalToCoordinate-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <span class="name">logicalToCoordinate</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>logical</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts <i translate="no">logical</i> value of the axis to the coordinate in screen pixels.</p>
+</div></div><!-- @@@logicalToCoordinate -->
+<br/>
+<!-- $$$logicalToLabel[overload1]$$$logicalToLabelreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="logicalToLabel-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span> <span class="name">logicalToLabel</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>logical</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts <i translate="no">logical</i> value of the axis to the label string.</p>
+</div></div><!-- @@@logicalToLabel -->
+<br/>
+<!-- $$$pan[overload1]$$$panreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="pan-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">pan</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>offset</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Pans the visible range of the axis by <i translate="no">offset</i> in screen pixels.</p>
+</div></div><!-- @@@pan -->
+<br/>
+<!-- $$$setVisibleLogicalRange[overload1]$$$setVisibleLogicalRangerealreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="setVisibleLogicalRange-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">setVisibleLogicalRange</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>min</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>max</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Scales the visible range to the range from <i translate="no">min</i> to <i translate="no">max</i> logical values.</p>
+</div></div><!-- @@@setVisibleLogicalRange -->
+<br/>
+<!-- $$$zoom[overload1]$$$zoomrealreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="zoom-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">zoom</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>scale</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <i>position</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Zooms the visible range of the axis by <i translate="no">scale</i> multiplier at <i translate="no">position</i> .</p>
+</div></div><!-- @@@zoom -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

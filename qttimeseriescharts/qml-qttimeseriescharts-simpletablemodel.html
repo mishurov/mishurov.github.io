@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qsimpletablemodel.cpp -->
+  <meta name="description" content="Provides an editable data model for for time series data.">
+  <title>SimpleTableModel QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>SimpleTableModel</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">SimpleTableModel QML Type</h1>
+<!-- $$$SimpleTableModel-brief -->
+<p>Provides an editable data model for for time series data. <a href="#details">More...</a></p>
+<!-- @@@SimpleTableModel -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qsimpletablemodel.html" translate="no">QSimpleTableModel</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-simpletablemodel-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-simpletablemodel.html#columnCount-prop" translate="no">columnCount</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-simpletablemodel.html#columnNames-prop" translate="no">columnNames</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-simpletablemodel.html#namedRowData-prop" translate="no">namedRowData</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-simpletablemodel.html#rowCount-prop" translate="no">rowCount</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-simpletablemodel.html#rowData-prop" translate="no">rowData</a></b> : list</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a></b>(list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a></b>(list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#clear-method" translate="no">clear</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#clearRows-method" translate="no">clearRows</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#data-method" translate="no">data</a></b>(int <i>row</i>, string <i>columnName</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a></b>(int <i>row</i>, int <i>count</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a></b>(int <i>row</i>, list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a></b>(int <i>row</i>, list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a></b>(list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a></b>(list <i>rows</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-simpletablemodel.html#setData-method" translate="no">setData</a></b>(int <i>row</i>, string <i>columnName</i>, var <i>value</i>)</li>
+</ul>
+<!-- $$$SimpleTableModel-description -->
+<h2 id="details">Detailed Description</h2>
+<p>SimpleTableModel is a simple tabular model for reading and writing data points from a table of time series data.</p>
+<!-- @@@SimpleTableModel -->
+<h2>Property Documentation</h2>
+<!-- $$$columnCount -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="columnCount-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">columnCount</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The number of columns in the table.</p>
+<p>The property holds the number of columns in the table.</p>
+</div></div><!-- @@@columnCount -->
+<br/>
+<!-- $$$columnNames -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="columnNames-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">columnNames</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <code class="details extra" translate="no">[required]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The list of names for the header data.</p>
+<p>Specifies the names of the columns for the header of the table. The names can be used as a reference to read and write corresponding data.</p>
+</div></div><!-- @@@columnNames -->
+<br/>
+<!-- $$$namedRowData -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="namedRowData-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">namedRowData</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The list of names for the header data.</p>
+<p>Specifies the data of the table, it is represented as a list of JS objects who hold column names as keys and var values.</p>
+</div></div><!-- @@@namedRowData -->
+<br/>
+<!-- $$$rowCount -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rowCount-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">rowCount</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The number of rows in the table.</p>
+<p>The property holds the number of rows in the table.</p>
+</div></div><!-- @@@rowCount -->
+<br/>
+<!-- $$$rowData -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="rowData-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">rowData</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The list of names for the header data.</p>
+<p>Specifies the data of the table, it is represented as a list of lists of var values.</p>
+</div></div><!-- @@@rowData -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$appendNamedRowData[overload1]$$$appendNamedRowDatalist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="appendNamedRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">appendNamedRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Appends <i translate="no">rows</i> data to the end of the table. The rows data is represented as a list of JS objects who hold column names as keys</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@appendNamedRowData -->
+<br/>
+<!-- $$$appendRowData[overload1]$$$appendRowDatalist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="appendRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">appendRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Appends <i translate="no">rows</i> data to the end of the table. The rows data is represented as a list of lists of var values.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@appendRowData -->
+<br/>
+<!-- $$$clear[overload1]$$$clear -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="clear-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">clear</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Removes row data and header from the table.</p>
+</div></div><!-- @@@clear -->
+<br/>
+<!-- $$$clearRows[overload1]$$$clearRows -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="clearRows-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">clearRows</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Removes only row data from the table while leaving header and column names unchanged.</p>
+</div></div><!-- @@@clearRows -->
+<br/>
+<!-- $$$data[overload1]$$$dataintstring -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="data-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">data</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>row</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span> <i>columnName</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Reads a value of the data located at <i translate="no">columnName</i> and <i translate="no">row</i>.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#setData-method" translate="no">setData</a>().</p>
+</div></div><!-- @@@data -->
+<br/>
+<!-- $$$eraseRows[overload1]$$$eraseRowsintint -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="eraseRows-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">eraseRows</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>row</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>count</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Removes row data from the table starting from <i translate="no">row</i>, <i translate="no">count</i> is the number of rows to remove. Header and column names stay unchanged.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@eraseRows -->
+<br/>
+<!-- $$$insertNamedRowData[overload1]$$$insertNamedRowDataintlist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="insertNamedRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">insertNamedRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>row</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Inserts <i translate="no">rows</i> data into the table at the <i translate="no">row</i> position. The rows data is represented as a list of JS objects who hold column names as keys</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@insertNamedRowData -->
+<br/>
+<!-- $$$insertRowData[overload1]$$$insertRowDataintlist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="insertRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">insertRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>row</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Inserts <i translate="no">rows</i> data into the table at the <i translate="no">row</i> position. The rows data is represented as a list of lists of var values.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@insertRowData -->
+<br/>
+<!-- $$$prependNamedRowData[overload1]$$$prependNamedRowDatalist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="prependNamedRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">prependNamedRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Prepends <i translate="no">rows</i> data to the beginning of the table. The rows data is represented as a list of JS objects who hold column names as keys</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method" translate="no">prependRowData</a>().</p>
+</div></div><!-- @@@prependNamedRowData -->
+<br/>
+<!-- $$$prependRowData[overload1]$$$prependRowDatalist -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="prependRowData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">prependRowData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span> <i>rows</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Prepends <i translate="no">rows</i> data to the beginning of the table. The rows data is represented as a list of lists of var values.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method" translate="no">eraseRows</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method" translate="no">insertRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method" translate="no">insertNamedRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method" translate="no">appendRowData</a>(), <a href="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method" translate="no">appendNamedRowData</a>(), and <a href="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method" translate="no">prependNamedRowData</a>().</p>
+</div></div><!-- @@@prependRowData -->
+<br/>
+<!-- $$$setData[overload1]$$$setDataintstringvar -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="setData-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">setData</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>row</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span> <i>columnName</i>, <span class="type"><a href="https://doc.qt.io/qt/qml-var.html" translate="no">var</a></span> <i>value</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Sets <i translate="no">value</i> for the data located at <i translate="no">columnName</i> and <i translate="no">row</i>.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-simpletablemodel.html#data-method" translate="no">data</a>().</p>
+</div></div><!-- @@@setData -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

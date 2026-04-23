@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qvalueaxis.cpp -->
+  <meta name="description" content="Renders value axis.">
+  <title>QValueAxis Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QValueAxis</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#public-types">Public Types</a></li>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#reimplemented-public-functions">Reimplemented Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QValueAxis Class</h1>
+<!-- $$$QValueAxis-brief -->
+<p>Renders value axis. <a href="#details">More...</a></p>
+<!-- @@@QValueAxis -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/axes/qvalueaxis.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="qabstractaxis.html" translate="no">QAbstractAxis</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qvalueaxis-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="public-types">Public Types</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#ScaleMode-enum" translate="no">ScaleMode</a></b> { Normal, Logarithmic, Percentage, IndexedTo100 }</td></tr>
+</table></div>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#autoScale-prop" translate="no">autoScale</a></b> : QAutoScale* const</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#contentHeight-prop" translate="no">contentHeight</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#contentY-prop" translate="no">contentY</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#entireTextOnly-prop" translate="no">entireTextOnly</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#inverted-prop" translate="no">inverted</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#labelDecimalPlaces-prop" translate="no">labelDecimalPlaces</a></b> : int</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#maxValue-prop" translate="no">maxValue</a></b> : const qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#maximumWidth-prop" translate="no">maximumWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#minValue-prop" translate="no">minValue</a></b> : const qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#minimumWidth-prop" translate="no">minimumWidth</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qvalueaxis.html#scaleMode-prop" translate="no">scaleMode</a></b> : ScaleMode</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> QAutoScale *</td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#autoScale-prop" translate="no">autoScale</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentHeight-prop" translate="no">contentHeight</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentY-prop" translate="no">contentY</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#entireTextOnly-prop" translate="no">entireTextOnly</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#inverted-prop" translate="no">inverted</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#labelDecimalPlaces-prop" translate="no">labelDecimalPlaces</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#maxValue-prop" translate="no">maxValue</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#maximumWidth-prop" translate="no">maximumWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#minValue-prop" translate="no">minValue</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#minimumWidth-prop" translate="no">minimumWidth</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QValueAxis::ScaleMode </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#scaleMode-prop" translate="no">scaleMode</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentHeight-prop" translate="no">setContentHeight</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentY-prop" translate="no">setContentY</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#entireTextOnly-prop" translate="no">setEntireTextOnly</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#inverted-prop" translate="no">setInverted</a></b>(bool <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#labelDecimalPlaces-prop" translate="no">setLabelDecimalPlaces</a></b>(int <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#maximumWidth-prop" translate="no">setMaximumWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#minimumWidth-prop" translate="no">setMinimumWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#scaleMode-prop" translate="no">setScaleMode</a></b>(QValueAxis::ScaleMode <i>value</i>)</td></tr>
+</table></div>
+<h2 id="reimplemented-public-functions">Reimplemented Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#coordinateToLogical" translate="no">coordinateToLogical</a></b>(qreal <i>coordinate</i>) const override</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual qreal </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#logicalToCoordinate" translate="no">logicalToCoordinate</a></b>(qreal <i>logical</i>) const override</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual QString </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#logicalToLabel" translate="no">logicalToLabel</a></b>(qreal <i>logical</i>) const override</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#autoScale-prop" translate="no">autoScaleChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentHeight-prop" translate="no">contentHeightChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#contentY-prop" translate="no">contentYChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#entireTextOnly-prop" translate="no">entireTextOnlyChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#inverted-prop" translate="no">invertedChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#labelDecimalPlaces-prop" translate="no">labelDecimalPlacesChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#maxValue-prop" translate="no">maxValueChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#maximumWidth-prop" translate="no">maximumWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#minValue-prop" translate="no">minValueChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#minimumWidth-prop" translate="no">minimumWidthChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qvalueaxis.html#scaleMode-prop" translate="no">scaleModeChanged</a></b>()</td></tr>
+</table></div>
+<!-- $$$QValueAxis-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Renders value axis. Value axis is always vertical.</p>
+</div>
+<!-- @@@QValueAxis -->
+<div class="types">
+<h2>Member Type Documentation</h2>
+<!-- $$$ScaleMode$$$Normal$$$Logarithmic$$$Percentage$$$IndexedTo100 -->
+<h3 class="fn" translate="no" id="ScaleMode-enum">enum QValueAxis::<span class="name">ScaleMode</span></h3>
+<p>Specifies the scale of the value axis.</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tblval">Value</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">QValueAxis::Normal</code></td><td class="topAlign tblval"><code translate="no">0</code></td><td class="topAlign">The range changes linearly.</td></tr>
+<tr><td class="topAlign"><code translate="no">QValueAxis::Logarithmic</code></td><td class="topAlign tblval"><code translate="no">1</code></td><td class="topAlign">The range changes logarithmically.</td></tr>
+<tr><td class="topAlign"><code translate="no">QValueAxis::Percentage</code></td><td class="topAlign tblval"><code translate="no">2</code></td><td class="topAlign">Shows percentage values according the first visible value of the price scale. The first visible value is 0% in this mode. The axis is always auto scaled with animation turned off.</td></tr>
+<tr><td class="topAlign"><code translate="no">QValueAxis::IndexedTo100</code></td><td class="topAlign tblval"><code translate="no">3</code></td><td class="topAlign">The same as percentage mode, but the first value is moved to 100.</td></tr>
+</table></div>
+<!-- @@@ScaleMode -->
+</div>
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$autoScale-prop$$$autoScale$$$autoScaleChanged -->
+<h3 class="fn" translate="no" id="autoScale-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">autoScale</span> : <span class="type"><a href="qautoscale.html" translate="no">QAutoScale</a></span>* const</h3>
+<p>Configures auto scale of the series.</p>
+<p>Specifies the configuration of the axis auto scale.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QAutoScale *</td><td class="memItemRight bottomAlign"><span class="name"><b>autoScale</b></span>()</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>autoScaleChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qautoscale.html" translate="no">QAutoScale</a>.</p>
+<!-- @@@autoScale -->
+<!-- $$$contentHeight-prop$$$contentHeight$$$setContentHeightqreal$$$contentHeightChanged -->
+<h3 class="fn" translate="no" id="contentHeight-prop"><span class="name">contentHeight</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the height of all connected series.</p>
+<p>This value is transofrmed from the logical visible range, and maximum and minimum values of all the connected series. If modified it is transformed and modifes the visible logical range of the axis.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>contentHeight</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setContentHeight</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>contentHeightChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qvalueaxis.html#maxValue-prop" translate="no">maxValue</a> and <a href="qvalueaxis.html#minValue-prop" translate="no">minValue</a>.</p>
+<!-- @@@contentHeight -->
+<!-- $$$contentY-prop$$$contentY$$$setContentYqreal$$$contentYChanged -->
+<h3 class="fn" translate="no" id="contentY-prop"><span class="name">contentY</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the Y coordinate of the highest value of all connected series.</p>
+<p>This value is transofrmed from the logical visible range, and maximum and minimum values of all the connected series. If modified it is transformed and modifes the visible logical range of the axis.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>contentY</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setContentY</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>contentYChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="qvalueaxis.html#maxValue-prop" translate="no">maxValue</a> and <a href="qvalueaxis.html#minValue-prop" translate="no">minValue</a>.</p>
+<!-- @@@contentY -->
+<!-- $$$entireTextOnly-prop$$$entireTextOnly$$$setEntireTextOnlybool$$$entireTextOnlyChanged -->
+<h3 class="fn" translate="no" id="entireTextOnly-prop"><span class="name">entireTextOnly</span> : <span class="type">bool</span></h3>
+<p>Renders a label only when the entire text is visible.</p>
+<p>If this property is set to <code translate="no">true</code> , the labels with partially visible text are not rendered.</p>
+<p>The default value is <code translate="no">false</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> bool </td><td class="memItemRight bottomAlign"><span class="name"><b>entireTextOnly</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setEntireTextOnly</b></span>(bool <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>entireTextOnlyChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@entireTextOnly -->
+<!-- $$$inverted-prop$$$inverted$$$setInvertedbool$$$invertedChanged -->
+<h3 class="fn" translate="no" id="inverted-prop"><span class="name">inverted</span> : <span class="type">bool</span></h3>
+<p>Inverts the value the axis.</p>
+<p>If this property is set to <code translate="no">true</code> , the axis renders values from lowest at the top of the axis to greatest at the bottom of the axis.</p>
+<p>The default value is <code translate="no">false</code> .</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> bool </td><td class="memItemRight bottomAlign"><span class="name"><b>inverted</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setInverted</b></span>(bool <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>invertedChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@inverted -->
+<!-- $$$labelDecimalPlaces-prop$$$labelDecimalPlaces$$$setLabelDecimalPlacesint$$$labelDecimalPlacesChanged -->
+<h3 class="fn" translate="no" id="labelDecimalPlaces-prop"><span class="name">labelDecimalPlaces</span> : <span class="type">int</span></h3>
+<p>This property holds the number of digits after the decimal point.</p>
+<p>Floating point numbers can be very long it limits the number of digits after the decimal point or if the value is set 0, it removes the decimal part entirely and shows numbers as integers.</p>
+<p>The default value is 2.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> int </td><td class="memItemRight bottomAlign"><span class="name"><b>labelDecimalPlaces</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setLabelDecimalPlaces</b></span>(int <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>labelDecimalPlacesChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@labelDecimalPlaces -->
+<!-- $$$maxValue-prop$$$maxValue$$$maxValueChanged -->
+<h3 class="fn" translate="no" id="maxValue-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">maxValue</span> : const <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the maximum value of all connected series.</p>
+<p>It is computed from the all the series connected to the axis.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>maxValue</b></span>() const</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>maxValueChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@maxValue -->
+<!-- $$$maximumWidth-prop$$$maximumWidth$$$setMaximumWidthqreal$$$maximumWidthChanged -->
+<h3 class="fn" translate="no" id="maximumWidth-prop"><span class="name">maximumWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the minimum with of the axis.</p>
+<p>The property limits the maximum width of the axis. With logarithmic scaling mode labels can have a very large width and will expand the axis width, this property prevents the axis from becoming too wide.</p>
+<p>The default value is 75.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>maximumWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setMaximumWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>maximumWidthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@maximumWidth -->
+<!-- $$$minValue-prop$$$minValue$$$minValueChanged -->
+<h3 class="fn" translate="no" id="minValue-prop"><code class="details extra" translate="no">[read-only]</code> <span class="name">minValue</span> : const <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the minimum value of all connected series.</p>
+<p>It is computed from the all the series connected to the axis.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>minValue</b></span>() const</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>minValueChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@minValue -->
+<!-- $$$minimumWidth-prop$$$minimumWidth$$$setMinimumWidthqreal$$$minimumWidthChanged -->
+<h3 class="fn" translate="no" id="minimumWidth-prop"><span class="name">minimumWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>This property holds the minimum with of the axis.</p>
+<p>The value limits the minimum width of the axis.</p>
+<div class="admonition warning">
+<p><b>Warning: </b>During the interaction with the axis, labels with long text may appear, the axis updates its actual minimum width and never decreases it when those labels disappear, it prevents the visual interface from &quot;jumps&quot; while zooming the axis.</p>
+</div>
+<p>The default value is 0.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>minimumWidth</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setMinimumWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>minimumWidthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@minimumWidth -->
+<!-- $$$scaleMode-prop$$$scaleMode$$$setScaleModeQValueAxis::ScaleMode$$$scaleModeChanged -->
+<h3 class="fn" translate="no" id="scaleMode-prop"><span class="name">scaleMode</span> : <span class="type"><a href="qvalueaxis.html#ScaleMode-enum" translate="no">ScaleMode</a></span></h3>
+<p>Scale mode of the axis.</p>
+<p>Specifies the scale mode of the value axis.</p>
+<p>By default, the value is <code translate="no">QValueAxis::Normal</code>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QValueAxis::ScaleMode </td><td class="memItemRight bottomAlign"><span class="name"><b>scaleMode</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setScaleMode</b></span>(QValueAxis::ScaleMode <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>scaleModeChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@scaleMode -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$coordinateToLogical[overload1]$$$coordinateToLogicalqreal -->
+<h3 class="fn" translate="no" id="coordinateToLogical"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QValueAxis::<span class="name">coordinateToLogical</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>coordinate</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#coordinateToLogical" translate="no">QAbstractAxis::coordinateToLogical</a>(qreal coordinate) const.</p>
+<!-- @@@coordinateToLogical -->
+<!-- $$$logicalToCoordinate[overload1]$$$logicalToCoordinateqreal -->
+<h3 class="fn" translate="no" id="logicalToCoordinate"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> QValueAxis::<span class="name">logicalToCoordinate</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#logicalToCoordinate" translate="no">QAbstractAxis::logicalToCoordinate</a>(qreal logical) const.</p>
+<!-- @@@logicalToCoordinate -->
+<!-- $$$logicalToLabel[overload1]$$$logicalToLabelqreal -->
+<h3 class="fn" translate="no" id="logicalToLabel"><code class="details extra" translate="no">[override virtual]</code> <span class="type"><a href="https://doc.qt.io/qt/qstring.html" translate="no">QString</a></span> QValueAxis::<span class="name">logicalToLabel</span>(<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span> <i>logical</i>) const</h3>
+<p>Reimplements: <a href="qabstractaxis.html#logicalToLabel" translate="no">QAbstractAxis::logicalToLabel</a>(qreal logical) const.</p>
+<!-- @@@logicalToLabel -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

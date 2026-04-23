@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qabstractseries.cpp -->
+  <meta name="description" content="Base type for all series types.">
+  <title>AbstractSeries QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AbstractSeries</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AbstractSeries QML Type</h1>
+<!-- $$$AbstractSeries-brief -->
+<p>Base type for all series types. <a href="#details">More...</a></p>
+<!-- @@@AbstractSeries -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qabstractseries.html" translate="no">QAbstractSeries</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractrenderable.html" translate="no">AbstractRenderable</a></p>
+</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-bandseries.html" translate="no">BandSeries</a>, <a href="qml-qttimeseriescharts-colorseries.html" translate="no">ColorSeries</a>, <a href="qml-qttimeseriescharts-ohlcseries.html" translate="no">OhlcSeries</a>, and <a href="qml-qttimeseriescharts-valueseries.html" translate="no">ValueSeries</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-abstractseries-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#areaAppearance-prop" translate="no">areaAppearance</a></b> : AreaAppearance</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#autoScaleAnimation-prop" translate="no">autoScaleAnimation</a></b> : ChartsAnimation</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#dataResizeAnimation-prop" translate="no">dataResizeAnimation</a></b> : DataResizeAnimation</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#histogramAppearance-prop" translate="no">histogramAppearance</a></b> : HistogramAppearance</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#lastValueAnimation-prop" translate="no">lastValueAnimation</a></b> : ChartsAnimation</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#lineAppearance-prop" translate="no">lineAppearance</a></b> : LineAppearance</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#representation-prop" translate="no">representation</a></b> : QAbstractSeries::Representation</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#timeAxis-prop" translate="no">timeAxis</a></b> : TimeAxis</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#valueAxis-prop" translate="no">valueAxis</a></b> : ValueAxis</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#areaAppearanceChanged-signal" translate="no">areaAppearanceChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#autoScaleAnimationChanged-signal" translate="no">autoScaleAnimationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#dataResizeAnimationChanged-signal" translate="no">dataResizeAnimationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#historgramAppearanceChanged-signal" translate="no">historgramAppearanceChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#lastValueAnimationChanged-signal" translate="no">lastValueAnimationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#lineAppearanceChanged-signal" translate="no">lineAppearanceChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#representationChanged-signal" translate="no">representationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#timeAxisChanged-signal" translate="no">timeAxisChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-abstractseries.html#valueAxisChanged-signal" translate="no">valueAxisChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">int <b><a href="qml-qttimeseriescharts-abstractseries.html#firstVisibleIndex-method" translate="no">firstVisibleIndex</a></b>()</li>
+<li class="fn" translate="no">real <b><a href="qml-qttimeseriescharts-abstractseries.html#firstVisibleValue-method" translate="no">firstVisibleValue</a></b>()</li>
+<li class="fn" translate="no">int <b><a href="qml-qttimeseriescharts-abstractseries.html#indexToTimeIndex-method" translate="no">indexToTimeIndex</a></b>(int <i>index</i>)</li>
+<li class="fn" translate="no">int <b><a href="qml-qttimeseriescharts-abstractseries.html#lastVisibleIndex-method" translate="no">lastVisibleIndex</a></b>()</li>
+<li class="fn" translate="no">real <b><a href="qml-qttimeseriescharts-abstractseries.html#lastVisibleValue-method" translate="no">lastVisibleValue</a></b>()</li>
+<li class="fn" translate="no">int <b><a href="qml-qttimeseriescharts-abstractseries.html#timeIndexToIndex-method" translate="no">timeIndexToIndex</a></b>(int <i>timeIndex</i>)</li>
+<li class="fn" translate="no">real <b><a href="qml-qttimeseriescharts-abstractseries.html#valueToLogical-method" translate="no">valueToLogical</a></b>(qreal <i>value</i>)</li>
+</ul>
+<!-- $$$AbstractSeries-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The visual representation of the series is configurend by the representation property and configuration of the corresponding appearance properties.</p>
+<p>This type can not be instantiated directly.</p>
+<!-- @@@AbstractSeries -->
+<h2>Property Documentation</h2>
+<!-- $$$areaAppearance -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="areaAppearance-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">areaAppearance</span> : <span class="type"><a href="qml-qttimeseriescharts-areaappearance.html" translate="no">AreaAppearance</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures area appearance of the series.</p>
+<p>Specifies the configuration the series rendered as area.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html" translate="no">AreaAppearance</a>.</p>
+</div></div><!-- @@@areaAppearance -->
+<br/>
+<!-- $$$autoScaleAnimation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="autoScaleAnimation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">autoScaleAnimation</span> : <span class="type"><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures auto scale animation of the series.</p>
+<p>Specifies the configuration of the series auto scale animation. It can be used for parallax effect, when different series scale with different timing from each other and the axis auto scale.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a>.</p>
+</div></div><!-- @@@autoScaleAnimation -->
+<br/>
+<!-- $$$dataResizeAnimation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="dataResizeAnimation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">dataResizeAnimation</span> : <span class="type"><a href="qml-qttimeseriescharts-dataresizeanimation.html" translate="no">DataResizeAnimation</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures data resize animation of the series.</p>
+<p>Specifies the configuration the series data resize animation.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-dataresizeanimation.html" translate="no">DataResizeAnimation</a>.</p>
+</div></div><!-- @@@dataResizeAnimation -->
+<br/>
+<!-- $$$histogramAppearance -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="histogramAppearance-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">histogramAppearance</span> : <span class="type"><a href="qml-qttimeseriescharts-histogramappearance.html" translate="no">HistogramAppearance</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures histogram appearance of the series.</p>
+<p>Specifies the configuration the series rendered as histogram.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-histogramappearance.html" translate="no">HistogramAppearance</a>.</p>
+</div></div><!-- @@@histogramAppearance -->
+<br/>
+<!-- $$$lastValueAnimation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lastValueAnimation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">lastValueAnimation</span> : <span class="type"><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures last value animation of the series.</p>
+<p>Specifies the configuration the series last value animation.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a>.</p>
+</div></div><!-- @@@lastValueAnimation -->
+<br/>
+<!-- $$$lineAppearance -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lineAppearance-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">lineAppearance</span> : <span class="type"><a href="qml-qttimeseriescharts-lineappearance.html" translate="no">LineAppearance</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures line appearance of the series.</p>
+<p>Specifies the configuration the series rendered as line.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-lineappearance.html" translate="no">LineAppearance</a>.</p>
+</div></div><!-- @@@lineAppearance -->
+<br/>
+<!-- $$$representation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="representation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">representation</span> : <span class="type">QAbstractSeries::Representation</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Representation of the series.</p>
+<p>Specifies how series is represented.</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code translate="no">AbstractSeries.Line</code></td><td class="topAlign">Series rendered as line.</td></tr>
+<tr><td class="topAlign"><code translate="no">AbstractSeries.Area</code></td><td class="topAlign">Series rendered as area.</td></tr>
+<tr><td class="topAlign"><code translate="no">AbstractSeries.Histogram</code></td><td class="topAlign">Series rendered as histogram.</td></tr>
+<tr><td class="topAlign"><code translate="no">AbstractSeries.Candlesticks</code></td><td class="topAlign">Series rendered as candlesticks.</td></tr>
+</table></div>
+</div></div><!-- @@@representation -->
+<br/>
+<!-- $$$timeAxis -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="timeAxis-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">timeAxis</span> : <span class="type"><a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Time axis of the series.</p>
+<p>Specifies the time axis of the series</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a>.</p>
+</div></div><!-- @@@timeAxis -->
+<br/>
+<!-- $$$valueAxis -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="valueAxis-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">valueAxis</span> : <span class="type"><a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Value axis of the series.</p>
+<p>Specifies the value axis of the series</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>.</p>
+</div></div><!-- @@@valueAxis -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$areaAppearanceChanged[overload1]$$$areaAppearanceChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="areaAppearanceChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">areaAppearanceChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when area appearance changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAreaAppearanceChanged</code>.</p>
+</div></div></div><!-- @@@areaAppearanceChanged -->
+<br/>
+<!-- $$$autoScaleAnimationChanged[overload1]$$$autoScaleAnimationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="autoScaleAnimationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">autoScaleAnimationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when auto scale animation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAutoScaleAnimationChanged</code>.</p>
+</div></div></div><!-- @@@autoScaleAnimationChanged -->
+<br/>
+<!-- $$$dataResizeAnimationChanged[overload1]$$$dataResizeAnimationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="dataResizeAnimationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">dataResizeAnimationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when data resize animation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDataResizeAnimationChanged</code>.</p>
+</div></div></div><!-- @@@dataResizeAnimationChanged -->
+<br/>
+<!-- $$$historgramAppearanceChanged[overload1]$$$historgramAppearanceChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="historgramAppearanceChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">historgramAppearanceChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when histogram appearance changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHistorgramAppearanceChanged</code>.</p>
+</div></div></div><!-- @@@historgramAppearanceChanged -->
+<br/>
+<!-- $$$lastValueAnimationChanged[overload1]$$$lastValueAnimationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lastValueAnimationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">lastValueAnimationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when last value animation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onLastValueAnimationChanged</code>.</p>
+</div></div></div><!-- @@@lastValueAnimationChanged -->
+<br/>
+<!-- $$$lineAppearanceChanged[overload1]$$$lineAppearanceChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lineAppearanceChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">lineAppearanceChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when line appearance changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onLineAppearanceChanged</code>.</p>
+</div></div></div><!-- @@@lineAppearanceChanged -->
+<br/>
+<!-- $$$representationChanged[overload1]$$$representationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="representationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">representationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when representation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRepresentationChanged</code>.</p>
+</div></div></div><!-- @@@representationChanged -->
+<br/>
+<!-- $$$timeAxisChanged[overload1]$$$timeAxisChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="timeAxisChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">timeAxisChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when <a href="qml-qttimeseriescharts-abstractseries.html#timeAxis-prop" translate="no">timeAxis</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTimeAxisChanged</code>.</p>
+</div></div></div><!-- @@@timeAxisChanged -->
+<br/>
+<!-- $$$valueAxisChanged[overload1]$$$valueAxisChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="valueAxisChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">valueAxisChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when <a href="qml-qttimeseriescharts-abstractseries.html#valueAxis-prop" translate="no">valueAxis</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onValueAxisChanged</code>.</p>
+</div></div></div><!-- @@@valueAxisChanged -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$firstVisibleIndex[overload1]$$$firstVisibleIndex -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="firstVisibleIndex-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <span class="name">firstVisibleIndex</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Returns first visible index of the series.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-abstractseries.html#lastVisibleIndex-method" translate="no">lastVisibleIndex</a>().</p>
+</div></div><!-- @@@firstVisibleIndex -->
+<br/>
+<!-- $$$firstVisibleValue[overload1]$$$firstVisibleValue -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="firstVisibleValue-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <span class="name">firstVisibleValue</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Returns first visible value of the series.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-abstractseries.html#lastVisibleValue-method" translate="no">lastVisibleValue</a>().</p>
+</div></div><!-- @@@firstVisibleValue -->
+<br/>
+<!-- $$$indexToTimeIndex[overload1]$$$indexToTimeIndexint -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="indexToTimeIndex-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <span class="name">indexToTimeIndex</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>index</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts series <i translate="no">index</i> to the index of the connected <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a>, which is also its logical value.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-abstractseries.html#timeIndexToIndex-method" translate="no">timeIndexToIndex</a>().</p>
+</div></div><!-- @@@indexToTimeIndex -->
+<br/>
+<!-- $$$lastVisibleIndex[overload1]$$$lastVisibleIndex -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lastVisibleIndex-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <span class="name">lastVisibleIndex</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Returns last visible index of the series.</p>
+<p><b>See also </b>lastVisibleIndex().</p>
+</div></div><!-- @@@lastVisibleIndex -->
+<br/>
+<!-- $$$lastVisibleValue[overload1]$$$lastVisibleValue -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lastVisibleValue-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <span class="name">lastVisibleValue</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Returns last visible value of the series.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-abstractseries.html#firstVisibleValue-method" translate="no">firstVisibleValue</a>().</p>
+</div></div><!-- @@@lastVisibleValue -->
+<br/>
+<!-- $$$timeIndexToIndex[overload1]$$$timeIndexToIndexint -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="timeIndexToIndex-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <span class="name">timeIndexToIndex</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span> <i>timeIndex</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts <i translate="no">timeIndex</i> of the connected <a href="qml-qttimeseriescharts-timeaxis.html" translate="no">TimeAxis</a>, which is also its logical value, to a series index.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-abstractseries.html#indexToTimeIndex-method" translate="no">indexToTimeIndex</a>().</p>
+</div></div><!-- @@@timeIndexToIndex -->
+<br/>
+<!-- $$$valueToLogical[overload1]$$$valueToLogicalqreal -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="valueToLogical-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span> <span class="name">valueToLogical</span>(<span class="type">qreal</span> <i>value</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Converts series <i translate="no">value</i> to the logical value of the connected <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>.</p>
+</div></div><!-- @@@valueToLogical -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

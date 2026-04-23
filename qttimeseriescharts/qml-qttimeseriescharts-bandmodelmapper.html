@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- modelmappers.cpp -->
+  <meta name="description" content="Connects a model to BandSeries.">
+  <title>BandModelMapper QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>BandModelMapper</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">BandModelMapper QML Type</h1>
+<!-- $$$BandModelMapper-brief -->
+<p>Connects a model to <a href="qml-qttimeseriescharts-bandseries.html" translate="no">BandSeries</a>. <a href="#details">More...</a></p>
+<!-- @@@BandModelMapper -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qbandmodelmapper.html" translate="no">QBandModelMapper</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractmodelmapper.html" translate="no">AbstractModelMapper</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-bandmodelmapper-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-bandmodelmapper.html#lowerIndex-prop" translate="no">lowerIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-bandmodelmapper.html#upperIndex-prop" translate="no">upperIndex</a></b> : int</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-bandmodelmapper.html#lowerIndexChanged-signal" translate="no">lowerIndexChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-bandmodelmapper.html#upperIndexChanged-signal" translate="no">upperIndexChanged</a></b>()</li>
+</ul>
+<!-- $$$BandModelMapper-description -->
+<h2 id="details">Detailed Description</h2>
+<p>It connects a model to <a href="qml-qttimeseriescharts-bandseries.html" translate="no">BandSeries</a>. It expect from a model to contain items with time and two floating number values: upper and lower.</p>
+<!-- @@@BandModelMapper -->
+<h2>Property Documentation</h2>
+<!-- $$$lowerIndex -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lowerIndex-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">lowerIndex</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The index of a row or a column containing data for lower value.</p>
+<p>Specifies the index of a row or a column containing floating point number data for lower value. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt.Vertical</a>, the value of this property sets the index of the column in the model.</p>
+</div></div><!-- @@@lowerIndex -->
+<br/>
+<!-- $$$upperIndex -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="upperIndex-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">upperIndex</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The index of a row or a column containing data for upper value.</p>
+<p>Specifies the index of a row or a column containing floating point number data for upper value. If the orientation is <a href="https://doc.qt.io/qt/qt.html#Orientation-enum" translate="no">Qt.Vertical</a>, the value of this property sets the index of the column in the model.</p>
+</div></div><!-- @@@upperIndex -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$lowerIndexChanged[overload1]$$$lowerIndexChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="lowerIndexChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">lowerIndexChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the index of lower value data changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onLowerIndexChanged</code>.</p>
+</div></div></div><!-- @@@lowerIndexChanged -->
+<br/>
+<!-- $$$upperIndexChanged[overload1]$$$upperIndexChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="upperIndexChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">upperIndexChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the index of upper value data changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onUpperIndexChanged</code>.</p>
+</div></div></div><!-- @@@upperIndexChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

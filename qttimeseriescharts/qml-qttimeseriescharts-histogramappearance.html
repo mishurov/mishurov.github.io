@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- appearances.cpp -->
+  <meta name="description" content="Configures histogram appearance for series.">
+  <title>HistogramAppearance QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>HistogramAppearance</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">HistogramAppearance QML Type</h1>
+<!-- $$$HistogramAppearance-brief -->
+<p>Configures histogram appearance for series. <a href="#details">More...</a></p>
+<!-- @@@HistogramAppearance -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qhistogramappearance.html" translate="no">QHistogramAppearance</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-abstractstrokeappearance.html" translate="no">AbstractStrokeAppearance</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-histogramappearance-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#barWidth-prop" translate="no">barWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#baseValue-prop" translate="no">baseValue</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#cornerRadius-prop" translate="no">cornerRadius</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#drawFill-prop" translate="no">drawFill</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#drawStroke-prop" translate="no">drawStroke</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#fillColor-prop" translate="no">fillColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#strokeColor-prop" translate="no">strokeColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#strokeWidth-prop" translate="no">strokeWidth</a></b> : real</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#barWidthChanged-signal" translate="no">barWidthChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#baseValueChanged-signal" translate="no">baseValueChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#cornerRadiusChanged-signal" translate="no">cornerRadiusChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#drawFillChanged-signal" translate="no">drawFillChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#drawStrokeChanged-signal" translate="no">drawStrokeChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#fillColorChanged-signal" translate="no">fillColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#strokeColorChanged-signal" translate="no">strokeColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-histogramappearance.html#strokeWidthChanged-signal" translate="no">strokeWidthChanged</a></b>()</li>
+</ul>
+<!-- $$$HistogramAppearance-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly. It is used as a property to configure histogram appearance of series.</p>
+<!-- @@@HistogramAppearance -->
+<h2>Property Documentation</h2>
+<!-- $$$barWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="barWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">barWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the bars.</p>
+<p>Specifies the width of the bars, it is a proportional value to <a href="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop" translate="no">TimeAxis::barSpacing</a>, 0.8 means that the bars will fill 80% of the axis space for one time unit.</p>
+<p>The default value is 0.8.</p>
+</div></div><!-- @@@barWidth -->
+<br/>
+<!-- $$$baseValue -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseValue-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">baseValue</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The base value of the histogram.</p>
+<p>Specifies the base value of the chart in the logical units of the <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>, it defines the location of the base line that defines the base of the histogram bars. If the series values are smaller than the base value, the bars are directed downwards. If the base value is not finite, the base line is located at the bottom of the chart.</p>
+<p>The default value is <code translate="no">NaN</code> .</p>
+</div></div><!-- @@@baseValue -->
+<br/>
+<!-- $$$cornerRadius -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="cornerRadius-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">cornerRadius</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The corner radius of the bars.</p>
+<p>Specifies the corner radius of the bars.</p>
+<p>The default value is 0.0.</p>
+</div></div><!-- @@@cornerRadius -->
+<br/>
+<!-- $$$drawFill -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawFill-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawFill</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables fill rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the fill is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+</div></div><!-- @@@drawFill -->
+<br/>
+<!-- $$$drawStroke -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawStroke-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawStroke</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables stroke rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the stroke is not rendered.</p>
+<p>The default value is <code translate="no">false</code> .</p>
+</div></div><!-- @@@drawStroke -->
+<br/>
+<!-- $$$fillColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="fillColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">fillColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the fill.</p>
+<p>Specifies the color of the bars.</p>
+<p>The default value is <code translate="no">#f07713</code> .</p>
+</div></div><!-- @@@fillColor -->
+<br/>
+<!-- $$$strokeColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">strokeColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the stroke.</p>
+<p>Specifies the color of the stroke, it modifies the stroke configuration.</p>
+<p>The default value is <code translate="no">#ebe309</code> .</p>
+</div></div><!-- @@@strokeColor -->
+<br/>
+<!-- $$$strokeWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">strokeWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The width of the stroke.</p>
+<p>Specifies the width of the stroke, it modifies the stroke configuration.</p>
+<p>The default value is 1.0.</p>
+</div></div><!-- @@@strokeWidth -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$barWidthChanged[overload1]$$$barWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="barWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">barWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bar width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBarWidthChanged</code>.</p>
+</div></div></div><!-- @@@barWidthChanged -->
+<br/>
+<!-- $$$baseValueChanged[overload1]$$$baseValueChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseValueChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">baseValueChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the base value changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBaseValueChanged</code>.</p>
+</div></div></div><!-- @@@baseValueChanged -->
+<br/>
+<!-- $$$cornerRadiusChanged[overload1]$$$cornerRadiusChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="cornerRadiusChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">cornerRadiusChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the corner radius changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCornerRadiusChanged</code>.</p>
+</div></div></div><!-- @@@cornerRadiusChanged -->
+<br/>
+<!-- $$$drawFillChanged[overload1]$$$drawFillChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawFillChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawFillChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-histogramappearance.html#drawFill-prop" translate="no">drawFill</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawFillChanged</code>.</p>
+</div></div></div><!-- @@@drawFillChanged -->
+<br/>
+<!-- $$$drawStrokeChanged[overload1]$$$drawStrokeChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawStrokeChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawStrokeChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-histogramappearance.html#drawStroke-prop" translate="no">drawStroke</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawStrokeChanged</code>.</p>
+</div></div></div><!-- @@@drawStrokeChanged -->
+<br/>
+<!-- $$$fillColorChanged[overload1]$$$fillColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="fillColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">fillColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the fill color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onFillColorChanged</code>.</p>
+</div></div></div><!-- @@@fillColorChanged -->
+<br/>
+<!-- $$$strokeColorChanged[overload1]$$$strokeColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the stroke color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeColorChanged</code>.</p>
+</div></div></div><!-- @@@strokeColorChanged -->
+<br/>
+<!-- $$$strokeWidthChanged[overload1]$$$strokeWidthChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="strokeWidthChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">strokeWidthChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the stroke width changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onStrokeWidthChanged</code>.</p>
+</div></div></div><!-- @@@strokeWidthChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

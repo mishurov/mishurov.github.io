@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- animations.cpp -->
+  <meta name="description" content="Two states animation type holding properties to configure animations.">
+  <title>ChartsAnimationInOut QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>ChartsAnimationInOut</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ChartsAnimationInOut QML Type</h1>
+<!-- $$$ChartsAnimationInOut-brief -->
+<p>Two states animation type holding properties to configure animations. <a href="#details">More...</a></p>
+<!-- @@@ChartsAnimationInOut -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qchartsanimationinout.html" translate="no">QChartsAnimationInOut</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-chartsabstractanimation.html" translate="no">ChartsAbstractAnimation</a></p>
+</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherited By:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-dataresizeanimation.html" translate="no">DataResizeAnimation</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-chartsanimationinout-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#durationIn-prop" translate="no">durationIn</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveIn-prop" translate="no">easingCurveIn</a></b> : easingCurve</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveOut-prop" translate="no">easingCurveOut</a></b> : easingCurve</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#durationInChanged-signal" translate="no">durationInChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#durationOutChanged-signal" translate="no">durationOutChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveInChanged-signal" translate="no">easingCurveInChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveOutChanged-signal" translate="no">easingCurveOutChanged</a></b>()</li>
+</ul>
+<!-- $$$ChartsAnimationInOut-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly. It is used as a property of other items to configure their animation. It configures the increasing and decreasing animations.</p>
+<!-- @@@ChartsAnimationInOut -->
+<h2>Property Documentation</h2>
+<!-- $$$durationIn -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="durationIn-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">durationIn</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-int.html" translate="no">int</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Duration of the increasing animation.</p>
+<p>This property describes the duration in milliseconds of the increasing animation. The default duration is 250 milliseconds.</p>
+</div></div><!-- @@@durationIn -->
+<br/>
+<!-- $$$easingCurveIn -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurveIn-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">easingCurveIn</span> : <span class="type">easingCurve</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Easing curve of the increasing animation.</p>
+<p>By default, the value is <code translate="no">Easing.Linear</code>, the default value may be different in the types using this type as a property.</p>
+</div></div><!-- @@@easingCurveIn -->
+<br/>
+<!-- $$$easingCurveOut -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurveOut-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">easingCurveOut</span> : <span class="type">easingCurve</span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Easing curve of the decreasing animation.</p>
+<p>By default, the value is <code translate="no">Easing.Linear</code>, the default value may be different in the types using this type as a property.</p>
+</div></div><!-- @@@easingCurveOut -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$durationInChanged[overload1]$$$durationInChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="durationInChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">durationInChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when decreasing duration changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDurationInChanged</code>.</p>
+</div></div></div><!-- @@@durationInChanged -->
+<br/>
+<!-- $$$durationOutChanged[overload1]$$$durationOutChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="durationOutChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">durationOutChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when decreasing duration changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDurationOutChanged</code>.</p>
+</div></div></div><!-- @@@durationOutChanged -->
+<br/>
+<!-- $$$easingCurveInChanged[overload1]$$$easingCurveInChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurveInChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">easingCurveInChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when increasing easing curve changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onEasingCurveInChanged</code>.</p>
+</div></div></div><!-- @@@easingCurveInChanged -->
+<br/>
+<!-- $$$easingCurveOutChanged[overload1]$$$easingCurveOutChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="easingCurveOutChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">easingCurveOutChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when increasing easing curve changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onEasingCurveOutChanged</code>.</p>
+</div></div></div><!-- @@@easingCurveOutChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

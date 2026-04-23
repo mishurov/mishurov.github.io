@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qstrokeconfiguration.cpp -->
+  <meta name="description" content="Configures stroke properties.">
+  <title>QStrokeConfiguration Class | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-module.html" translate="no">C++ Classes</a></li>
+<li>QStrokeConfiguration</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">QStrokeConfiguration Class</h1>
+<!-- $$$QStrokeConfiguration-brief -->
+<p>Configures stroke properties. <a href="#details">More...</a></p>
+<!-- @@@QStrokeConfiguration -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign"> <code translate="no">#include &lt;items/qstrokeconfiguration.h&gt;</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In QML:</td><td class="memItemRight bottomAlign"> <a href="qml-qttimeseriescharts-strokeconfiguration.html" translate="no">StrokeConfiguration</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <a href="https://doc.qt.io/qt/qobject.html" translate="no">QObject</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qstrokeconfiguration-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<div class="table"><table class="propsummary" translate="no">
+<tr><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#capStyle-prop" translate="no">capStyle</a></b> : Qt::PenCapStyle</li>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#color-prop" translate="no">color</a></b> : QColor</li>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#dashPattern-prop" translate="no">dashPattern</a></b> : QList&lt;qreal&gt;</li>
+</ul></td><td class="topAlign"><ul>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#joinStyle-prop" translate="no">joinStyle</a></b> : Qt::PenJoinStyle</li>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#miterLimit-prop" translate="no">miterLimit</a></b> : qreal</li>
+<li class="fn" translate="no"><b><a href="qstrokeconfiguration.html#width-prop" translate="no">width</a></b> : qreal</li>
+</ul>
+</td></tr>
+</table></div>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#capStyle-prop" translate="no">capStyle</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QColor </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#color-prop" translate="no">color</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;qreal&gt; </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#dashPattern-prop" translate="no">dashPattern</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Qt::PenJoinStyle </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#joinStyle-prop" translate="no">joinStyle</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#miterLimit-prop" translate="no">miterLimit</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#capStyle-prop" translate="no">setCapStyle</a></b>(Qt::PenCapStyle <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#color-prop" translate="no">setColor</a></b>(const QColor &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#dashPattern-prop" translate="no">setDashPattern</a></b>(const QList&lt;qreal&gt; &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#joinStyle-prop" translate="no">setJoinStyle</a></b>(Qt::PenJoinStyle <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#miterLimit-prop" translate="no">setMiterLimit</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#width-prop" translate="no">setWidth</a></b>(qreal <i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> qreal </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#width-prop" translate="no">width</a></b>() const</td></tr>
+</table></div>
+<h2 id="signals">Signals</h2>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#capStyle-prop" translate="no">capStyleChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#color-prop" translate="no">colorChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#dashPattern-prop" translate="no">dashPatternChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#joinStyle-prop" translate="no">joinStyleChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#miterLimit-prop" translate="no">miterLimitChanged</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qstrokeconfiguration.html#width-prop" translate="no">widthChanged</a></b>()</td></tr>
+</table></div>
+<!-- $$$QStrokeConfiguration-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>The class renders a vertical or horizontal line with customisable color and stroke configuration. The class configures stroke properties for some renderable QML items. It is used as a property.</p>
+</div>
+<!-- @@@QStrokeConfiguration -->
+<div class="prop">
+<h2>Property Documentation</h2>
+<!-- $$$capStyle-prop$$$capStyle$$$setCapStyleQt::PenCapStyle$$$capStyleChanged -->
+<h3 class="fn" translate="no" id="capStyle-prop"><span class="name">capStyle</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a></span></h3>
+<p>Cap style of the stroke.</p>
+<p>Specifies cap style the stroke. Default value <a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::FlatCap</a>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::PenCapStyle </td><td class="memItemRight bottomAlign"><span class="name"><b>capStyle</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setCapStyle</b></span>(Qt::PenCapStyle <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>capStyleChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenCapStyle-enum" translate="no">Qt::PenCapStyle</a>.</p>
+<!-- @@@capStyle -->
+<!-- $$$color-prop$$$color$$$setColorconstQColor&$$$colorChanged -->
+<h3 class="fn" translate="no" id="color-prop"><span class="name">color</span> : <span class="type"><a href="https://doc.qt.io/qt/qcolor.html" translate="no">QColor</a></span></h3>
+<p>Color of the stroke. By default, the value is unset and color is transparent.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QColor </td><td class="memItemRight bottomAlign"><span class="name"><b>color</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setColor</b></span>(const QColor &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>colorChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@color -->
+<!-- $$$dashPattern-prop$$$dashPattern$$$setDashPatternconstQList<qreal>&$$$dashPatternChanged -->
+<h3 class="fn" translate="no" id="dashPattern-prop"><span class="name">dashPattern</span> : <span class="type"><a href="https://doc.qt.io/qt/qlist.html" translate="no">QList</a></span>&lt;<span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span>&gt;</h3>
+<p>Dash pattern of the stroke.</p>
+<p>The pattern must be specified as an even number of positive entries where the entries 1, 3, 5... are the dashes and 2, 4, 6... are the spaces. By default, the value is unset and the stroke is solid.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> QList&lt;qreal&gt; </td><td class="memItemRight bottomAlign"><span class="name"><b>dashPattern</b></span>()</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setDashPattern</b></span>(const QList&lt;qreal&gt; &amp;<i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>dashPatternChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qpen.html#setDashPattern" translate="no">QPen::setDashPattern</a>().</p>
+<!-- @@@dashPattern -->
+<!-- $$$joinStyle-prop$$$joinStyle$$$setJoinStyleQt::PenJoinStyle$$$joinStyleChanged -->
+<h3 class="fn" translate="no" id="joinStyle-prop"><span class="name">joinStyle</span> : <span class="type"><a href="https://doc.qt.io/qt/qt.html#PenJoinStyle-enum" translate="no">Qt::PenJoinStyle</a></span></h3>
+<p>Join style of the stroke.</p>
+<p>Specifies join style the stroke. Default value <a href="https://doc.qt.io/qt/qt.html#PenJoinStyle-enum" translate="no">Qt::BevelJoin</a>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> Qt::PenJoinStyle </td><td class="memItemRight bottomAlign"><span class="name"><b>joinStyle</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setJoinStyle</b></span>(Qt::PenJoinStyle <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>joinStyleChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenJoinStyle-enum" translate="no">Qt::PenJoinStyle</a>.</p>
+<!-- @@@joinStyle -->
+<!-- $$$miterLimit-prop$$$miterLimit$$$setMiterLimitqreal$$$miterLimitChanged -->
+<h3 class="fn" translate="no" id="miterLimit-prop"><span class="name">miterLimit</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>Miter limit of the stroke.</p>
+<p>The miter limit is only relevant when the join style is set to <a href="https://doc.qt.io/qt/qt.html#PenJoinStyle-enum" translate="no">Qt::MiterJoin</a>.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>miterLimit</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setMiterLimit</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>miterLimitChanged</b></span>()</td></tr>
+</table></div>
+<p><b>See also </b><a href="https://doc.qt.io/qt/qt.html#PenJoinStyle-enum" translate="no">Qt::PenJoinStyle</a>.</p>
+<!-- @@@miterLimit -->
+<!-- $$$width-prop$$$width$$$setWidthqreal$$$widthChanged -->
+<h3 class="fn" translate="no" id="width-prop"><span class="name">width</span> : <span class="type"><a href="https://doc.qt.io/qt/qttypes.html#qreal-typedef" translate="no">qreal</a></span></h3>
+<p>Width of the stroke. By default, the value is 2.0.</p>
+<p><b>Access functions:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> qreal </td><td class="memItemRight bottomAlign"><span class="name"><b>width</b></span>() const</td></tr>
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>setWidth</b></span>(qreal <i>value</i>)</td></tr>
+</table></div>
+<p><b>Notifier signal:</b></p>
+<div class="table"><table class="alignedsummary" translate="no">
+<tr><td class="memItemLeft topAlign rightAlign"> void </td><td class="memItemRight bottomAlign"><span class="name"><b>widthChanged</b></span>()</td></tr>
+</table></div>
+<!-- @@@width -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QtHelpProject version="1.0">
+    <namespace>org.qt-project.qttimeseriescharts.6.10.3</namespace>
+    <virtualFolder>qttimeseriescharts</virtualFolder>
+    <metaData name="version" value="6.10.3"/>
+    <filterSection>
+        <toc>
+            <section ref="index.html" title="Qt Time Series Charts">
+                <section ref="" title="">
+                    <section ref="qttimeseriescharts-qmlmodule.html" title="Qt Time Series Charts QML Types"/>
+                    <section ref="qttimeseriescharts-examples.html" title="Qt Time Series Charts Examples"/>
+                </section>
+            </section>
+        </toc>
+        <keywords>
+            <keyword name="AbstractAxis" id="QML.AbstractAxis" ref="qml-qttimeseriescharts-abstractaxis.html"/>
+            <keyword name="AbstractAxis" id="QML.QtTimeSeriesCharts.AbstractAxis" ref="qml-qttimeseriescharts-abstractaxis.html"/>
+            <keyword name="AbstractModelMapper" id="QML.AbstractModelMapper" ref="qml-qttimeseriescharts-abstractmodelmapper.html"/>
+            <keyword name="AbstractModelMapper" id="QML.QtTimeSeriesCharts.AbstractModelMapper" ref="qml-qttimeseriescharts-abstractmodelmapper.html"/>
+            <keyword name="AbstractRenderable" id="QML.AbstractRenderable" ref="qml-qttimeseriescharts-abstractrenderable.html"/>
+            <keyword name="AbstractRenderable" id="QML.QtTimeSeriesCharts.AbstractRenderable" ref="qml-qttimeseriescharts-abstractrenderable.html"/>
+            <keyword name="AbstractSeries" id="QML.AbstractSeries" ref="qml-qttimeseriescharts-abstractseries.html"/>
+            <keyword name="AbstractSeries" id="QML.QtTimeSeriesCharts.AbstractSeries" ref="qml-qttimeseriescharts-abstractseries.html"/>
+            <keyword name="AbstractStrokeAppearance" id="QML.AbstractStrokeAppearance" ref="qml-qttimeseriescharts-abstractstrokeappearance.html"/>
+            <keyword name="AbstractStrokeAppearance" id="QML.QtTimeSeriesCharts.AbstractStrokeAppearance" ref="qml-qttimeseriescharts-abstractstrokeappearance.html"/>
+            <keyword name="AreaAppearance" id="QML.AreaAppearance" ref="qml-qttimeseriescharts-areaappearance.html"/>
+            <keyword name="AreaAppearance" id="QML.QtTimeSeriesCharts.AreaAppearance" ref="qml-qttimeseriescharts-areaappearance.html"/>
+            <keyword name="AutoScale" id="QML.AutoScale" ref="qml-qttimeseriescharts-autoscale.html"/>
+            <keyword name="AutoScale" id="QML.QtTimeSeriesCharts.AutoScale" ref="qml-qttimeseriescharts-autoscale.html"/>
+            <keyword name="BandModelMapper" id="QML.BandModelMapper" ref="qml-qttimeseriescharts-bandmodelmapper.html"/>
+            <keyword name="BandModelMapper" id="QML.QtTimeSeriesCharts.BandModelMapper" ref="qml-qttimeseriescharts-bandmodelmapper.html"/>
+            <keyword name="BandSeries" id="QML.BandSeries" ref="qml-qttimeseriescharts-bandseries.html"/>
+            <keyword name="BandSeries" id="QML.QtTimeSeriesCharts.BandSeries" ref="qml-qttimeseriescharts-bandseries.html"/>
+            <keyword name="CMake Documentation" id="CMake Documentation" ref="cmake.html"/>
+            <keyword name="CandlestickAppearance" id="QML.CandlestickAppearance" ref="qml-qttimeseriescharts-candlestickappearance.html"/>
+            <keyword name="CandlestickAppearance" id="QML.QtTimeSeriesCharts.CandlestickAppearance" ref="qml-qttimeseriescharts-candlestickappearance.html"/>
+            <keyword name="ChartsAbstractAnimation" id="QML.ChartsAbstractAnimation" ref="qml-qttimeseriescharts-chartsabstractanimation.html"/>
+            <keyword name="ChartsAbstractAnimation" id="QML.QtTimeSeriesCharts.ChartsAbstractAnimation" ref="qml-qttimeseriescharts-chartsabstractanimation.html"/>
+            <keyword name="ChartsAnimation" id="QML.ChartsAnimation" ref="qml-qttimeseriescharts-chartsanimation.html"/>
+            <keyword name="ChartsAnimation" id="QML.QtTimeSeriesCharts.ChartsAnimation" ref="qml-qttimeseriescharts-chartsanimation.html"/>
+            <keyword name="ChartsAnimationInOut" id="QML.ChartsAnimationInOut" ref="qml-qttimeseriescharts-chartsanimationinout.html"/>
+            <keyword name="ChartsAnimationInOut" id="QML.QtTimeSeriesCharts.ChartsAnimationInOut" ref="qml-qttimeseriescharts-chartsanimationinout.html"/>
+            <keyword name="ColorModelMapper" id="QML.ColorModelMapper" ref="qml-qttimeseriescharts-colormodelmapper.html"/>
+            <keyword name="ColorModelMapper" id="QML.QtTimeSeriesCharts.ColorModelMapper" ref="qml-qttimeseriescharts-colormodelmapper.html"/>
+            <keyword name="ColorSeries" id="QML.ColorSeries" ref="qml-qttimeseriescharts-colorseries.html"/>
+            <keyword name="ColorSeries" id="QML.QtTimeSeriesCharts.ColorSeries" ref="qml-qttimeseriescharts-colorseries.html"/>
+            <keyword name="ConstantLine" id="QML.ConstantLine" ref="qml-qttimeseriescharts-constantline.html"/>
+            <keyword name="ConstantLine" id="QML.QtTimeSeriesCharts.ConstantLine" ref="qml-qttimeseriescharts-constantline.html"/>
+            <keyword name="DataResizeAnimation" id="QML.DataResizeAnimation" ref="qml-qttimeseriescharts-dataresizeanimation.html"/>
+            <keyword name="DataResizeAnimation" id="QML.QtTimeSeriesCharts.DataResizeAnimation" ref="qml-qttimeseriescharts-dataresizeanimation.html"/>
+            <keyword name="GridLines" id="QML.GridLines" ref="qml-qttimeseriescharts-gridlines.html"/>
+            <keyword name="GridLines" id="QML.QtTimeSeriesCharts.GridLines" ref="qml-qttimeseriescharts-gridlines.html"/>
+            <keyword name="HistogramAppearance" id="QML.HistogramAppearance" ref="qml-qttimeseriescharts-histogramappearance.html"/>
+            <keyword name="HistogramAppearance" id="QML.QtTimeSeriesCharts.HistogramAppearance" ref="qml-qttimeseriescharts-histogramappearance.html"/>
+            <keyword name="LineAppearance" id="QML.LineAppearance" ref="qml-qttimeseriescharts-lineappearance.html"/>
+            <keyword name="LineAppearance" id="QML.QtTimeSeriesCharts.LineAppearance" ref="qml-qttimeseriescharts-lineappearance.html"/>
+            <keyword name="NGons" id="QML.NGons" ref="qml-qttimeseriescharts-ngons.html"/>
+            <keyword name="NGons" id="QML.QtTimeSeriesCharts.NGons" ref="qml-qttimeseriescharts-ngons.html"/>
+            <keyword name="OhlcModelMapper" id="QML.OhlcModelMapper" ref="qml-qttimeseriescharts-ohlcmodelmapper.html"/>
+            <keyword name="OhlcModelMapper" id="QML.QtTimeSeriesCharts.OhlcModelMapper" ref="qml-qttimeseriescharts-ohlcmodelmapper.html"/>
+            <keyword name="OhlcSeries" id="QML.OhlcSeries" ref="qml-qttimeseriescharts-ohlcseries.html"/>
+            <keyword name="OhlcSeries" id="QML.QtTimeSeriesCharts.OhlcSeries" ref="qml-qttimeseriescharts-ohlcseries.html"/>
+            <keyword name="QAbstractAxis" id="QAbstractAxis" ref="qabstractaxis.html"/>
+            <keyword name="QAbstractModelMapper" id="QAbstractModelMapper" ref="qabstractmodelmapper.html"/>
+            <keyword name="QAbstractRenderable" id="QAbstractRenderable" ref="qabstractrenderable.html"/>
+            <keyword name="QAbstractSeries" id="QAbstractSeries" ref="qabstractseries.html"/>
+            <keyword name="QAbstractSeries::Area" id="QAbstractSeries::Area" ref="qabstractseries.html#Representation-enum"/>
+            <keyword name="QAbstractSeries::Candlesticks" id="QAbstractSeries::Candlesticks" ref="qabstractseries.html#Representation-enum"/>
+            <keyword name="QAbstractSeries::Histogram" id="QAbstractSeries::Histogram" ref="qabstractseries.html#Representation-enum"/>
+            <keyword name="QAbstractSeries::Line" id="QAbstractSeries::Line" ref="qabstractseries.html#Representation-enum"/>
+            <keyword name="QAbstractSeries::Representation" id="QAbstractSeries::Representation" ref="qabstractseries.html#Representation-enum"/>
+            <keyword name="QAbstractStrokeAppearance" id="QAbstractStrokeAppearance" ref="qabstractstrokeappearance.html"/>
+            <keyword name="QAreaAppearance" id="QAreaAppearance" ref="qareaappearance.html"/>
+            <keyword name="QAutoScale" id="QAutoScale" ref="qautoscale.html"/>
+            <keyword name="QBandModelMapper" id="QBandModelMapper" ref="qbandmodelmapper.html"/>
+            <keyword name="QBandSeries" id="QBandSeries" ref="qbandseries.html"/>
+            <keyword name="QCandlestickAppearance" id="QCandlestickAppearance" ref="qcandlestickappearance.html"/>
+            <keyword name="QChartsAbstractAnimation" id="QChartsAbstractAnimation" ref="qchartsabstractanimation.html"/>
+            <keyword name="QChartsAnimation" id="QChartsAnimation" ref="qchartsanimation.html"/>
+            <keyword name="QChartsAnimationInOut" id="QChartsAnimationInOut" ref="qchartsanimationinout.html"/>
+            <keyword name="QColorModelMapper" id="QColorModelMapper" ref="qcolormodelmapper.html"/>
+            <keyword name="QColorSeries" id="QColorSeries" ref="qcolorseries.html"/>
+            <keyword name="QConstantLine" id="QConstantLine" ref="qconstantline.html"/>
+            <keyword name="QDataResizeAnimation" id="QDataResizeAnimation" ref="qdataresizeanimation.html"/>
+            <keyword name="QDataResizeAnimation::Fade" id="QDataResizeAnimation::Fade" ref="qdataresizeanimation.html#Type-enum"/>
+            <keyword name="QDataResizeAnimation::FadeAndScale" id="QDataResizeAnimation::FadeAndScale" ref="qdataresizeanimation.html#Type-enum"/>
+            <keyword name="QDataResizeAnimation::Scale" id="QDataResizeAnimation::Scale" ref="qdataresizeanimation.html#Type-enum"/>
+            <keyword name="QDataResizeAnimation::Type" id="QDataResizeAnimation::Type" ref="qdataresizeanimation.html#Type-enum"/>
+            <keyword name="QGridLines" id="QGridLines" ref="qgridlines.html"/>
+            <keyword name="QHistogramAppearance" id="QHistogramAppearance" ref="qhistogramappearance.html"/>
+            <keyword name="QLineAppearance" id="QLineAppearance" ref="qlineappearance.html"/>
+            <keyword name="QNGons" id="QNGons" ref="qngons.html"/>
+            <keyword name="QOhlcModelMapper" id="QOhlcModelMapper" ref="qohlcmodelmapper.html"/>
+            <keyword name="QOhlcSeries" id="QOhlcSeries" ref="qohlcseries.html"/>
+            <keyword name="QSimpleTableModel" id="QSimpleTableModel" ref="qsimpletablemodel.html"/>
+            <keyword name="QStrokeConfiguration" id="QStrokeConfiguration" ref="qstrokeconfiguration.html"/>
+            <keyword name="QTimeAxis" id="QTimeAxis" ref="qtimeaxis.html"/>
+            <keyword name="QValueAxis" id="QValueAxis" ref="qvalueaxis.html"/>
+            <keyword name="QValueAxis::IndexedTo100" id="QValueAxis::IndexedTo100" ref="qvalueaxis.html#ScaleMode-enum"/>
+            <keyword name="QValueAxis::Logarithmic" id="QValueAxis::Logarithmic" ref="qvalueaxis.html#ScaleMode-enum"/>
+            <keyword name="QValueAxis::Normal" id="QValueAxis::Normal" ref="qvalueaxis.html#ScaleMode-enum"/>
+            <keyword name="QValueAxis::Percentage" id="QValueAxis::Percentage" ref="qvalueaxis.html#ScaleMode-enum"/>
+            <keyword name="QValueAxis::ScaleMode" id="QValueAxis::ScaleMode" ref="qvalueaxis.html#ScaleMode-enum"/>
+            <keyword name="QValueModelMapper" id="QValueModelMapper" ref="qvaluemodelmapper.html"/>
+            <keyword name="QValueSeries" id="QValueSeries" ref="qvalueseries.html"/>
+            <keyword name="Qt Time Series Charts" id="Qt Time Series Charts" ref="index.html"/>
+            <keyword name="Qt Time Series Charts C++ Classes" id="Qt Time Series Charts C++ Classes" ref="qttimeseriescharts-module.html"/>
+            <keyword name="Qt Time Series Charts Examples" id="Qt Time Series Charts Examples" ref="qttimeseriescharts-examples.html"/>
+            <keyword name="Qt Time Series Charts module topics" id="Qt Time Series Charts module topics" ref="qttimeseriescharts-toc.html"/>
+            <keyword name="QtTimeSeriesCharts" id="QML.QtTimeSeriesCharts" ref="qttimeseriescharts-qmlmodule.html"/>
+            <keyword name="SimpleTableModel" id="QML.SimpleTableModel" ref="qml-qttimeseriescharts-simpletablemodel.html"/>
+            <keyword name="SimpleTableModel" id="QML.QtTimeSeriesCharts.SimpleTableModel" ref="qml-qttimeseriescharts-simpletablemodel.html"/>
+            <keyword name="StrokeConfiguration" id="QML.StrokeConfiguration" ref="qml-qttimeseriescharts-strokeconfiguration.html"/>
+            <keyword name="StrokeConfiguration" id="QML.QtTimeSeriesCharts.StrokeConfiguration" ref="qml-qttimeseriescharts-strokeconfiguration.html"/>
+            <keyword name="TimeAxis" id="QML.TimeAxis" ref="qml-qttimeseriescharts-timeaxis.html"/>
+            <keyword name="TimeAxis" id="QML.QtTimeSeriesCharts.TimeAxis" ref="qml-qttimeseriescharts-timeaxis.html"/>
+            <keyword name="ValueAxis" id="QML.ValueAxis" ref="qml-qttimeseriescharts-valueaxis.html"/>
+            <keyword name="ValueAxis" id="QML.QtTimeSeriesCharts.ValueAxis" ref="qml-qttimeseriescharts-valueaxis.html"/>
+            <keyword name="ValueModelMapper" id="QML.ValueModelMapper" ref="qml-qttimeseriescharts-valuemodelmapper.html"/>
+            <keyword name="ValueModelMapper" id="QML.QtTimeSeriesCharts.ValueModelMapper" ref="qml-qttimeseriescharts-valuemodelmapper.html"/>
+            <keyword name="ValueSeries" id="QML.ValueSeries" ref="qml-qttimeseriescharts-valueseries.html"/>
+            <keyword name="ValueSeries" id="QML.QtTimeSeriesCharts.ValueSeries" ref="qml-qttimeseriescharts-valueseries.html"/>
+            <keyword name="addAxis" id="QGridLines::addAxis" ref="qgridlines.html#addAxis"/>
+            <keyword name="addAxis" id="GridLines::addAxis" ref="qml-qttimeseriescharts-gridlines.html#addAxis-method"/>
+            <keyword name="animation" id="QAutoScale::animation" ref="qautoscale.html#animation-prop"/>
+            <keyword name="animation" id="QAutoScale::animation" ref="qautoscale.html#animation-prop"/>
+            <keyword name="animation" id="AutoScale::animation" ref="qml-qttimeseriescharts-autoscale.html#animation-prop"/>
+            <keyword name="animationChanged" id="QAutoScale::animationChanged" ref="qautoscale.html#animation-prop"/>
+            <keyword name="animationChanged" id="AutoScale::animationChanged" ref="qml-qttimeseriescharts-autoscale.html#animationChanged-signal"/>
+            <keyword name="appendNamedRowData" id="SimpleTableModel::appendNamedRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#appendNamedRowData-method"/>
+            <keyword name="appendNamedRowData" id="QSimpleTableModel::appendNamedRowData" ref="qsimpletablemodel.html#appendNamedRowData"/>
+            <keyword name="appendRowData" id="SimpleTableModel::appendRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#appendRowData-method"/>
+            <keyword name="appendRowData" id="QSimpleTableModel::appendRowData" ref="qsimpletablemodel.html#appendRowData"/>
+            <keyword name="areaAppearance" id="QAbstractSeries::areaAppearance" ref="qabstractseries.html#areaAppearance-prop"/>
+            <keyword name="areaAppearance" id="QAbstractSeries::areaAppearance" ref="qabstractseries.html#areaAppearance-prop"/>
+            <keyword name="areaAppearance" id="AbstractSeries::areaAppearance" ref="qml-qttimeseriescharts-abstractseries.html#areaAppearance-prop"/>
+            <keyword name="areaAppearanceChanged" id="QAbstractSeries::areaAppearanceChanged" ref="qabstractseries.html#areaAppearance-prop"/>
+            <keyword name="areaAppearanceChanged" id="AbstractSeries::areaAppearanceChanged" ref="qml-qttimeseriescharts-abstractseries.html#areaAppearanceChanged-signal"/>
+            <keyword name="autoScale" id="ValueAxis::autoScale" ref="qml-qttimeseriescharts-valueaxis.html#autoScale-prop"/>
+            <keyword name="autoScale" id="QValueAxis::autoScale" ref="qvalueaxis.html#autoScale-prop"/>
+            <keyword name="autoScale" id="QValueAxis::autoScale" ref="qvalueaxis.html#autoScale-prop"/>
+            <keyword name="autoScaleAnimation" id="QAbstractSeries::autoScaleAnimation" ref="qabstractseries.html#autoScaleAnimation-prop"/>
+            <keyword name="autoScaleAnimation" id="QAbstractSeries::autoScaleAnimation" ref="qabstractseries.html#autoScaleAnimation-prop"/>
+            <keyword name="autoScaleAnimation" id="AbstractSeries::autoScaleAnimation" ref="qml-qttimeseriescharts-abstractseries.html#autoScaleAnimation-prop"/>
+            <keyword name="autoScaleAnimationChanged" id="QAbstractSeries::autoScaleAnimationChanged" ref="qabstractseries.html#autoScaleAnimation-prop"/>
+            <keyword name="autoScaleAnimationChanged" id="AbstractSeries::autoScaleAnimationChanged" ref="qml-qttimeseriescharts-abstractseries.html#autoScaleAnimationChanged-signal"/>
+            <keyword name="autoScaleChanged" id="ValueAxis::autoScaleChanged" ref="qml-qttimeseriescharts-valueaxis.html#autoScaleChanged-signal"/>
+            <keyword name="autoScaleChanged" id="QValueAxis::autoScaleChanged" ref="qvalueaxis.html#autoScale-prop"/>
+            <keyword name="axes" id="QGridLines::axes" ref="qgridlines.html#axes-prop"/>
+            <keyword name="axes" id="QGridLines::axes" ref="qgridlines.html#axes-prop"/>
+            <keyword name="axes" id="GridLines::axes" ref="qml-qttimeseriescharts-gridlines.html#axes-prop"/>
+            <keyword name="axesChanged" id="QGridLines::axesChanged" ref="qgridlines.html#axes-prop"/>
+            <keyword name="axesChanged" id="ChartsAnimation::axesChanged" ref="qml-qttimeseriescharts-chartsanimation.html#axesChanged-signal"/>
+            <keyword name="backgroundColor" id="QAbstractRenderable::backgroundColor" ref="qabstractrenderable.html#backgroundColor-prop"/>
+            <keyword name="backgroundColor" id="QAbstractRenderable::backgroundColor" ref="qabstractrenderable.html#backgroundColor-prop"/>
+            <keyword name="backgroundColor" id="AbstractRenderable::backgroundColor" ref="qml-qttimeseriescharts-abstractrenderable.html#backgroundColor-prop"/>
+            <keyword name="backgroundColorChanged" id="QAbstractRenderable::backgroundColorChanged" ref="qabstractrenderable.html#backgroundColor-prop"/>
+            <keyword name="backgroundColorChanged" id="AbstractRenderable::backgroundColorChanged" ref="qml-qttimeseriescharts-abstractrenderable.html#backgroundColorChanged-signal"/>
+            <keyword name="bandModelMapper" id="QBandSeries::bandModelMapper" ref="qbandseries.html#modelMapper-prop"/>
+            <keyword name="barSpacing" id="TimeAxis::barSpacing" ref="qml-qttimeseriescharts-timeaxis.html#barSpacing-prop"/>
+            <keyword name="barSpacing" id="QTimeAxis::barSpacing" ref="qtimeaxis.html#barSpacing-prop"/>
+            <keyword name="barSpacing" id="QTimeAxis::barSpacing" ref="qtimeaxis.html#barSpacing-prop"/>
+            <keyword name="barSpacingChanged" id="TimeAxis::barSpacingChanged" ref="qml-qttimeseriescharts-timeaxis.html#barSpacingChanged-signal"/>
+            <keyword name="barSpacingChanged" id="QTimeAxis::barSpacingChanged" ref="qtimeaxis.html#barSpacing-prop"/>
+            <keyword name="barWidth" id="QHistogramAppearance::barWidth" ref="qhistogramappearance.html#barWidth-prop"/>
+            <keyword name="barWidth" id="QHistogramAppearance::barWidth" ref="qhistogramappearance.html#barWidth-prop"/>
+            <keyword name="barWidth" id="HistogramAppearance::barWidth" ref="qml-qttimeseriescharts-histogramappearance.html#barWidth-prop"/>
+            <keyword name="barWidthChanged" id="QHistogramAppearance::barWidthChanged" ref="qhistogramappearance.html#barWidth-prop"/>
+            <keyword name="barWidthChanged" id="HistogramAppearance::barWidthChanged" ref="qml-qttimeseriescharts-histogramappearance.html#barWidthChanged-signal"/>
+            <keyword name="baseColor" id="QAreaAppearance::baseColor" ref="qareaappearance.html#baseColor-prop"/>
+            <keyword name="baseColor" id="QAreaAppearance::baseColor" ref="qareaappearance.html#baseColor-prop"/>
+            <keyword name="baseColor" id="AreaAppearance::baseColor" ref="qml-qttimeseriescharts-areaappearance.html#baseColor-prop"/>
+            <keyword name="baseColorChanged" id="QAreaAppearance::baseColorChanged" ref="qareaappearance.html#baseColor-prop"/>
+            <keyword name="baseColorChanged" id="AreaAppearance::baseColorChanged" ref="qml-qttimeseriescharts-areaappearance.html#baseColorChanged-signal"/>
+            <keyword name="baseValue" id="QAreaAppearance::baseValue" ref="qareaappearance.html#baseValue-prop"/>
+            <keyword name="baseValue" id="QAreaAppearance::baseValue" ref="qareaappearance.html#baseValue-prop"/>
+            <keyword name="baseValue" id="QHistogramAppearance::baseValue" ref="qhistogramappearance.html#baseValue-prop"/>
+            <keyword name="baseValue" id="QHistogramAppearance::baseValue" ref="qhistogramappearance.html#baseValue-prop"/>
+            <keyword name="baseValue" id="AreaAppearance::baseValue" ref="qml-qttimeseriescharts-areaappearance.html#baseValue-prop"/>
+            <keyword name="baseValue" id="HistogramAppearance::baseValue" ref="qml-qttimeseriescharts-histogramappearance.html#baseValue-prop"/>
+            <keyword name="baseValueChanged" id="QAreaAppearance::baseValueChanged" ref="qareaappearance.html#baseValue-prop"/>
+            <keyword name="baseValueChanged" id="QHistogramAppearance::baseValueChanged" ref="qhistogramappearance.html#baseValue-prop"/>
+            <keyword name="baseValueChanged" id="AreaAppearance::baseValueChanged" ref="qml-qttimeseriescharts-areaappearance.html#baseValueChanged-signal"/>
+            <keyword name="baseValueChanged" id="HistogramAppearance::baseValueChanged" ref="qml-qttimeseriescharts-histogramappearance.html#baseValueChanged-signal"/>
+            <keyword name="bodyDownColor" id="QCandlestickAppearance::bodyDownColor" ref="qcandlestickappearance.html#bodyDownColor-prop"/>
+            <keyword name="bodyDownColor" id="QCandlestickAppearance::bodyDownColor" ref="qcandlestickappearance.html#bodyDownColor-prop"/>
+            <keyword name="bodyDownColor" id="CandlestickAppearance::bodyDownColor" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyDownColor-prop"/>
+            <keyword name="bodyDownColorChanged" id="QCandlestickAppearance::bodyDownColorChanged" ref="qcandlestickappearance.html#bodyDownColor-prop"/>
+            <keyword name="bodyDownColorChanged" id="CandlestickAppearance::bodyDownColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyDownColorChanged-signal"/>
+            <keyword name="bodyUpColor" id="QCandlestickAppearance::bodyUpColor" ref="qcandlestickappearance.html#bodyUpColor-prop"/>
+            <keyword name="bodyUpColor" id="QCandlestickAppearance::bodyUpColor" ref="qcandlestickappearance.html#bodyUpColor-prop"/>
+            <keyword name="bodyUpColor" id="CandlestickAppearance::bodyUpColor" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyUpColor-prop"/>
+            <keyword name="bodyUpColorChanged" id="QCandlestickAppearance::bodyUpColorChanged" ref="qcandlestickappearance.html#bodyUpColor-prop"/>
+            <keyword name="bodyUpColorChanged" id="CandlestickAppearance::bodyUpColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyUpColorChanged-signal"/>
+            <keyword name="bodyWidth" id="QCandlestickAppearance::bodyWidth" ref="qcandlestickappearance.html#bodyWidth-prop"/>
+            <keyword name="bodyWidth" id="QCandlestickAppearance::bodyWidth" ref="qcandlestickappearance.html#bodyWidth-prop"/>
+            <keyword name="bodyWidth" id="CandlestickAppearance::bodyWidth" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyWidth-prop"/>
+            <keyword name="bodyWidthChanged" id="QCandlestickAppearance::bodyWidthChanged" ref="qcandlestickappearance.html#bodyWidth-prop"/>
+            <keyword name="bodyWidthChanged" id="CandlestickAppearance::bodyWidthChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#bodyWidthChanged-signal"/>
+            <keyword name="borderCapStyle" id="QAbstractAxis::borderCapStyle" ref="qabstractaxis.html#borderCapStyle-prop"/>
+            <keyword name="borderCapStyle" id="QAbstractAxis::borderCapStyle" ref="qabstractaxis.html#borderCapStyle-prop"/>
+            <keyword name="borderCapStyle" id="AbstractAxis::borderCapStyle" ref="qml-qttimeseriescharts-abstractaxis.html#borderCapStyle-prop"/>
+            <keyword name="borderCapStyleChanged" id="AbstractAxis::borderCapStyleChanged" ref="qml-qttimeseriescharts-abstractaxis.html#borderCapStyleChanged-signal"/>
+            <keyword name="borderColor" id="QAbstractAxis::borderColor" ref="qabstractaxis.html#borderColor-prop"/>
+            <keyword name="borderColor" id="QAbstractAxis::borderColor" ref="qabstractaxis.html#borderColor-prop"/>
+            <keyword name="borderColor" id="AbstractAxis::borderColor" ref="qml-qttimeseriescharts-abstractaxis.html#borderColor-prop"/>
+            <keyword name="borderColorChanged" id="QAbstractAxis::borderColorChanged" ref="qabstractaxis.html#borderColor-prop"/>
+            <keyword name="borderColorChanged" id="AbstractAxis::borderColorChanged" ref="qml-qttimeseriescharts-abstractaxis.html#borderColorChanged-signal"/>
+            <keyword name="borderWidth" id="QAbstractAxis::borderWidth" ref="qabstractaxis.html#borderWidth-prop"/>
+            <keyword name="borderWidth" id="QAbstractAxis::borderWidth" ref="qabstractaxis.html#borderWidth-prop"/>
+            <keyword name="borderWidth" id="AbstractAxis::borderWidth" ref="qml-qttimeseriescharts-abstractaxis.html#borderWidth-prop"/>
+            <keyword name="borderWidthChanged" id="QAbstractAxis::borderWidthChanged" ref="qabstractaxis.html#borderWidth-prop"/>
+            <keyword name="borderWidthWidthChanged" id="AbstractAxis::borderWidthWidthChanged" ref="qml-qttimeseriescharts-abstractaxis.html#borderWidthWidthChanged-signal"/>
+            <keyword name="bottomBaseColor" id="QAreaAppearance::bottomBaseColor" ref="qareaappearance.html#bottomBaseColor-prop"/>
+            <keyword name="bottomBaseColor" id="QAreaAppearance::bottomBaseColor" ref="qareaappearance.html#bottomBaseColor-prop"/>
+            <keyword name="bottomBaseColor" id="AreaAppearance::bottomBaseColor" ref="qml-qttimeseriescharts-areaappearance.html#bottomBaseColor-prop"/>
+            <keyword name="bottomBaseColorChanged" id="QAreaAppearance::bottomBaseColorChanged" ref="qareaappearance.html#bottomBaseColor-prop"/>
+            <keyword name="bottomBaseColorChanged" id="AreaAppearance::bottomBaseColorChanged" ref="qml-qttimeseriescharts-areaappearance.html#bottomBaseColorChanged-signal"/>
+            <keyword name="bottomColor" id="QAreaAppearance::bottomColor" ref="qareaappearance.html#bottomColor-prop"/>
+            <keyword name="bottomColor" id="QAreaAppearance::bottomColor" ref="qareaappearance.html#bottomColor-prop"/>
+            <keyword name="bottomColor" id="AreaAppearance::bottomColor" ref="qml-qttimeseriescharts-areaappearance.html#bottomColor-prop"/>
+            <keyword name="bottomColorChanged" id="QAreaAppearance::bottomColorChanged" ref="qareaappearance.html#bottomColor-prop"/>
+            <keyword name="bottomColorChanged" id="AreaAppearance::bottomColorChanged" ref="qml-qttimeseriescharts-areaappearance.html#bottomColorChanged-signal"/>
+            <keyword name="bottomStrokeColor" id="QAreaAppearance::bottomStrokeColor" ref="qareaappearance.html#bottomStrokeColor-prop"/>
+            <keyword name="bottomStrokeColor" id="QAreaAppearance::bottomStrokeColor" ref="qareaappearance.html#bottomStrokeColor-prop"/>
+            <keyword name="bottomStrokeColor" id="AreaAppearance::bottomStrokeColor" ref="qml-qttimeseriescharts-areaappearance.html#bottomStrokeColor-prop"/>
+            <keyword name="bottomStrokeColorChanged" id="QAreaAppearance::bottomStrokeColorChanged" ref="qareaappearance.html#bottomStrokeColor-prop"/>
+            <keyword name="bottomStrokeColorChanged" id="AreaAppearance::bottomStrokeColorChanged" ref="qml-qttimeseriescharts-areaappearance.html#bottomStrokeColorChanged-signal"/>
+            <keyword name="candlestickAppearance" id="OhlcSeries::candlestickAppearance" ref="qml-qttimeseriescharts-ohlcseries.html#candlestickAppearance-prop"/>
+            <keyword name="candlestickAppearance" id="QOhlcSeries::candlestickAppearance" ref="qohlcseries.html#candlestickAppearance-prop"/>
+            <keyword name="candlestickAppearance" id="QOhlcSeries::candlestickAppearance" ref="qohlcseries.html#candlestickAppearance-prop"/>
+            <keyword name="candlestickAppearanceChanged" id="OhlcSeries::candlestickAppearanceChanged" ref="qml-qttimeseriescharts-ohlcseries.html#candlestickAppearanceChanged-signal"/>
+            <keyword name="candlestickAppearanceChanged" id="QOhlcSeries::candlestickAppearanceChanged" ref="qohlcseries.html#candlestickAppearance-prop"/>
+            <keyword name="capStyle" id="QConstantLine::capStyle" ref="qconstantline.html#capStyle-prop"/>
+            <keyword name="capStyle" id="QConstantLine::capStyle" ref="qconstantline.html#capStyle-prop"/>
+            <keyword name="capStyle" id="ConstantLine::capStyle" ref="qml-qttimeseriescharts-constantline.html#capStyle-prop"/>
+            <keyword name="capStyle" id="StrokeConfiguration::capStyle" ref="qml-qttimeseriescharts-strokeconfiguration.html#capStyle-prop"/>
+            <keyword name="capStyle" id="QStrokeConfiguration::capStyle" ref="qstrokeconfiguration.html#capStyle-prop"/>
+            <keyword name="capStyle" id="QStrokeConfiguration::capStyle" ref="qstrokeconfiguration.html#capStyle-prop"/>
+            <keyword name="capStyleChanged" id="QConstantLine::capStyleChanged" ref="qconstantline.html#capStyle-prop"/>
+            <keyword name="capStyleChanged" id="ChartsAnimation::capStyleChanged" ref="qml-qttimeseriescharts-chartsanimation.html#capStyleChanged-signal"/>
+            <keyword name="capStyleChanged" id="StrokeConfiguration::capStyleChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#capStyleChanged-signal"/>
+            <keyword name="capStyleChanged" id="QStrokeConfiguration::capStyleChanged" ref="qstrokeconfiguration.html#capStyle-prop"/>
+            <keyword name="clear" id="SimpleTableModel::clear" ref="qml-qttimeseriescharts-simpletablemodel.html#clear-method"/>
+            <keyword name="clear" id="QSimpleTableModel::clear" ref="qsimpletablemodel.html#clear"/>
+            <keyword name="clearGhostData" id="QAbstractModelMapper::clearGhostData" ref="qabstractmodelmapper.html#clearGhostData"/>
+            <keyword name="clearRows" id="SimpleTableModel::clearRows" ref="qml-qttimeseriescharts-simpletablemodel.html#clearRows-method"/>
+            <keyword name="clearRows" id="QSimpleTableModel::clearRows" ref="qsimpletablemodel.html#clearRows"/>
+            <keyword name="close" id="QOhlcModelMapper::close" ref="qohlcmodelmapper.html#close"/>
+            <keyword name="closeIndex" id="OhlcModelMapper::closeIndex" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#closeIndex-prop"/>
+            <keyword name="closeIndex" id="QOhlcModelMapper::closeIndex" ref="qohlcmodelmapper.html#closeIndex-prop"/>
+            <keyword name="closeIndex" id="QOhlcModelMapper::closeIndex" ref="qohlcmodelmapper.html#closeIndex-prop"/>
+            <keyword name="closeIndexChanged" id="OhlcModelMapper::closeIndexChanged" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#closeIndexChanged-signal"/>
+            <keyword name="closeIndexChanged" id="QOhlcModelMapper::closeIndexChanged" ref="qohlcmodelmapper.html#closeIndex-prop"/>
+            <keyword name="color" id="QColorModelMapper::color" ref="qcolormodelmapper.html#color"/>
+            <keyword name="color" id="QConstantLine::color" ref="qconstantline.html#color-prop"/>
+            <keyword name="color" id="QConstantLine::color" ref="qconstantline.html#color-prop"/>
+            <keyword name="color" id="ConstantLine::color" ref="qml-qttimeseriescharts-constantline.html#color-prop"/>
+            <keyword name="color" id="StrokeConfiguration::color" ref="qml-qttimeseriescharts-strokeconfiguration.html#color-prop"/>
+            <keyword name="color" id="QStrokeConfiguration::color" ref="qstrokeconfiguration.html#color-prop"/>
+            <keyword name="color" id="QStrokeConfiguration::color" ref="qstrokeconfiguration.html#color-prop"/>
+            <keyword name="colorChanged" id="QConstantLine::colorChanged" ref="qconstantline.html#color-prop"/>
+            <keyword name="colorChanged" id="ChartsAnimation::colorChanged" ref="qml-qttimeseriescharts-chartsanimation.html#colorChanged-signal"/>
+            <keyword name="colorChanged" id="StrokeConfiguration::colorChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#colorChanged-signal"/>
+            <keyword name="colorChanged" id="QStrokeConfiguration::colorChanged" ref="qstrokeconfiguration.html#color-prop"/>
+            <keyword name="colorIndex" id="QColorModelMapper::colorIndex" ref="qcolormodelmapper.html#colorIndex-prop"/>
+            <keyword name="colorIndex" id="QColorModelMapper::colorIndex" ref="qcolormodelmapper.html#colorIndex-prop"/>
+            <keyword name="colorIndex" id="ColorModelMapper::colorIndex" ref="qml-qttimeseriescharts-colormodelmapper.html#colorIndex-prop"/>
+            <keyword name="colorIndexChanged" id="QColorModelMapper::colorIndexChanged" ref="qcolormodelmapper.html#colorIndex-prop"/>
+            <keyword name="colorIndexChanged" id="ColorModelMapper::colorIndexChanged" ref="qml-qttimeseriescharts-colormodelmapper.html#colorIndexChanged-signal"/>
+            <keyword name="colorModelMapper" id="QColorSeries::colorModelMapper" ref="qcolorseries.html#modelMapper-prop"/>
+            <keyword name="columnCount" id="SimpleTableModel::columnCount" ref="qml-qttimeseriescharts-simpletablemodel.html#columnCount-prop"/>
+            <keyword name="columnCount" id="QSimpleTableModel::columnCount" ref="qsimpletablemodel.html#columnCount-prop"/>
+            <keyword name="columnCount" id="QSimpleTableModel::columnCount" ref="qsimpletablemodel.html#columnCount-prop"/>
+            <keyword name="columnCountChanged" id="ChartsAnimation::columnCountChanged" ref="qml-qttimeseriescharts-chartsanimation.html#columnCountChanged-signal"/>
+            <keyword name="columnCountChanged" id="QSimpleTableModel::columnCountChanged" ref="qsimpletablemodel.html#columnCount-prop"/>
+            <keyword name="columnNames" id="SimpleTableModel::columnNames" ref="qml-qttimeseriescharts-simpletablemodel.html#columnNames-prop"/>
+            <keyword name="columnNames" id="QSimpleTableModel::columnNames" ref="qsimpletablemodel.html#columnNames-prop"/>
+            <keyword name="columnNames" id="QSimpleTableModel::columnNames" ref="qsimpletablemodel.html#columnNames-prop"/>
+            <keyword name="columnNamesChanged" id="ChartsAnimation::columnNamesChanged" ref="qml-qttimeseriescharts-chartsanimation.html#columnNamesChanged-signal"/>
+            <keyword name="columnNamesChanged" id="QSimpleTableModel::columnNamesChanged" ref="qsimpletablemodel.html#columnNames-prop"/>
+            <keyword name="connectModelMapper" id="QAbstractSeries::connectModelMapper" ref="qabstractseries.html#connectModelMapper"/>
+            <keyword name="contentHeight" id="ValueAxis::contentHeight" ref="qml-qttimeseriescharts-valueaxis.html#contentHeight-prop"/>
+            <keyword name="contentHeight" id="QValueAxis::contentHeight" ref="qvalueaxis.html#contentHeight-prop"/>
+            <keyword name="contentHeight" id="QValueAxis::contentHeight" ref="qvalueaxis.html#contentHeight-prop"/>
+            <keyword name="contentHeightChanged" id="ValueAxis::contentHeightChanged" ref="qml-qttimeseriescharts-valueaxis.html#contentHeightChanged-signal"/>
+            <keyword name="contentHeightChanged" id="QValueAxis::contentHeightChanged" ref="qvalueaxis.html#contentHeight-prop"/>
+            <keyword name="contentWidth" id="TimeAxis::contentWidth" ref="qml-qttimeseriescharts-timeaxis.html#contentWidth-prop"/>
+            <keyword name="contentWidth" id="QTimeAxis::contentWidth" ref="qtimeaxis.html#contentWidth-prop"/>
+            <keyword name="contentWidth" id="QTimeAxis::contentWidth" ref="qtimeaxis.html#contentWidth-prop"/>
+            <keyword name="contentWidthChanged" id="TimeAxis::contentWidthChanged" ref="qml-qttimeseriescharts-timeaxis.html#contentWidthChanged-signal"/>
+            <keyword name="contentWidthChanged" id="QTimeAxis::contentWidthChanged" ref="qtimeaxis.html#contentWidth-prop"/>
+            <keyword name="contentX" id="TimeAxis::contentX" ref="qml-qttimeseriescharts-timeaxis.html#contentX-prop"/>
+            <keyword name="contentX" id="QTimeAxis::contentX" ref="qtimeaxis.html#contentX-prop"/>
+            <keyword name="contentX" id="QTimeAxis::contentX" ref="qtimeaxis.html#contentX-prop"/>
+            <keyword name="contentXChanged" id="TimeAxis::contentXChanged" ref="qml-qttimeseriescharts-timeaxis.html#contentXChanged-signal"/>
+            <keyword name="contentXChanged" id="QTimeAxis::contentXChanged" ref="qtimeaxis.html#contentX-prop"/>
+            <keyword name="contentY" id="ValueAxis::contentY" ref="qml-qttimeseriescharts-valueaxis.html#contentY-prop"/>
+            <keyword name="contentY" id="QValueAxis::contentY" ref="qvalueaxis.html#contentY-prop"/>
+            <keyword name="contentY" id="QValueAxis::contentY" ref="qvalueaxis.html#contentY-prop"/>
+            <keyword name="contentYChanged" id="ValueAxis::contentYChanged" ref="qml-qttimeseriescharts-valueaxis.html#contentYChanged-signal"/>
+            <keyword name="contentYChanged" id="QValueAxis::contentYChanged" ref="qvalueaxis.html#contentY-prop"/>
+            <keyword name="coordinateToLogical" id="QAbstractAxis::coordinateToLogical" ref="qabstractaxis.html#coordinateToLogical"/>
+            <keyword name="coordinateToLogical" id="AbstractAxis::coordinateToLogical" ref="qml-qttimeseriescharts-abstractaxis.html#coordinateToLogical-method"/>
+            <keyword name="coordinateToLogical" id="QTimeAxis::coordinateToLogical" ref="qtimeaxis.html#coordinateToLogical"/>
+            <keyword name="coordinateToLogical" id="QValueAxis::coordinateToLogical" ref="qvalueaxis.html#coordinateToLogical"/>
+            <keyword name="coordinates" id="NGons::coordinates" ref="qml-qttimeseriescharts-ngons.html#coordinates-prop"/>
+            <keyword name="coordinates" id="QNGons::coordinates" ref="qngons.html#coordinates-prop"/>
+            <keyword name="coordinates" id="QNGons::coordinates" ref="qngons.html#coordinates-prop"/>
+            <keyword name="coordinatesChanged" id="ChartsAnimation::coordinatesChanged" ref="qml-qttimeseriescharts-chartsanimation.html#coordinatesChanged-signal"/>
+            <keyword name="coordinatesChanged" id="QNGons::coordinatesChanged" ref="qngons.html#coordinates-prop"/>
+            <keyword name="cornerRadius" id="QCandlestickAppearance::cornerRadius" ref="qcandlestickappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="QCandlestickAppearance::cornerRadius" ref="qcandlestickappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="QHistogramAppearance::cornerRadius" ref="qhistogramappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="QHistogramAppearance::cornerRadius" ref="qhistogramappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="CandlestickAppearance::cornerRadius" ref="qml-qttimeseriescharts-candlestickappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="HistogramAppearance::cornerRadius" ref="qml-qttimeseriescharts-histogramappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="NGons::cornerRadius" ref="qml-qttimeseriescharts-ngons.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="QNGons::cornerRadius" ref="qngons.html#cornerRadius-prop"/>
+            <keyword name="cornerRadius" id="QNGons::cornerRadius" ref="qngons.html#cornerRadius-prop"/>
+            <keyword name="cornerRadiusChanged" id="QCandlestickAppearance::cornerRadiusChanged" ref="qcandlestickappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadiusChanged" id="QHistogramAppearance::cornerRadiusChanged" ref="qhistogramappearance.html#cornerRadius-prop"/>
+            <keyword name="cornerRadiusChanged" id="CandlestickAppearance::cornerRadiusChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#cornerRadiusChanged-signal"/>
+            <keyword name="cornerRadiusChanged" id="ChartsAnimation::cornerRadiusChanged" ref="qml-qttimeseriescharts-chartsanimation.html#cornerRadiusChanged-signal"/>
+            <keyword name="cornerRadiusChanged" id="HistogramAppearance::cornerRadiusChanged" ref="qml-qttimeseriescharts-histogramappearance.html#cornerRadiusChanged-signal"/>
+            <keyword name="cornerRadiusChanged" id="QNGons::cornerRadiusChanged" ref="qngons.html#cornerRadius-prop"/>
+            <keyword name="currentValue" id="QChartsAbstractAnimation::currentValue" ref="qchartsabstractanimation.html#currentValue"/>
+            <keyword name="currentValue" id="ChartsAbstractAnimation::currentValue" ref="qml-qttimeseriescharts-chartsabstractanimation.html#currentValue-method"/>
+            <keyword name="currentValueAsReal" id="QChartsAbstractAnimation::currentValueAsReal" ref="qchartsabstractanimation.html#currentValueAsReal"/>
+            <keyword name="dashPattern" id="QConstantLine::dashPattern" ref="qconstantline.html#dashPattern-prop"/>
+            <keyword name="dashPattern" id="QConstantLine::dashPattern" ref="qconstantline.html#dashPattern-prop"/>
+            <keyword name="dashPattern" id="ConstantLine::dashPattern" ref="qml-qttimeseriescharts-constantline.html#dashPattern-prop"/>
+            <keyword name="dashPattern" id="StrokeConfiguration::dashPattern" ref="qml-qttimeseriescharts-strokeconfiguration.html#dashPattern-prop"/>
+            <keyword name="dashPattern" id="QStrokeConfiguration::dashPattern" ref="qstrokeconfiguration.html#dashPattern-prop"/>
+            <keyword name="dashPattern" id="QStrokeConfiguration::dashPattern" ref="qstrokeconfiguration.html#dashPattern-prop"/>
+            <keyword name="dashPatternChanged" id="QConstantLine::dashPatternChanged" ref="qconstantline.html#dashPattern-prop"/>
+            <keyword name="dashPatternChanged" id="ChartsAnimation::dashPatternChanged" ref="qml-qttimeseriescharts-chartsanimation.html#dashPatternChanged-signal"/>
+            <keyword name="dashPatternChanged" id="StrokeConfiguration::dashPatternChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#dashPatternChanged-signal"/>
+            <keyword name="dashPatternChanged" id="QStrokeConfiguration::dashPatternChanged" ref="qstrokeconfiguration.html#dashPattern-prop"/>
+            <keyword name="data" id="SimpleTableModel::data" ref="qml-qttimeseriescharts-simpletablemodel.html#data-method"/>
+            <keyword name="data" id="QSimpleTableModel::data" ref="qsimpletablemodel.html#data"/>
+            <keyword name="dataGhosting" id="QAbstractModelMapper::dataGhosting" ref="qabstractmodelmapper.html#dataGhosting"/>
+            <keyword name="dataResizeAnimation" id="QAbstractSeries::dataResizeAnimation" ref="qabstractseries.html#dataResizeAnimation-prop"/>
+            <keyword name="dataResizeAnimation" id="QAbstractSeries::dataResizeAnimation" ref="qabstractseries.html#dataResizeAnimation-prop"/>
+            <keyword name="dataResizeAnimation" id="AbstractSeries::dataResizeAnimation" ref="qml-qttimeseriescharts-abstractseries.html#dataResizeAnimation-prop"/>
+            <keyword name="dataResizeAnimationChanged" id="QAbstractSeries::dataResizeAnimationChanged" ref="qabstractseries.html#dataResizeAnimation-prop"/>
+            <keyword name="dataResizeAnimationChanged" id="AbstractSeries::dataResizeAnimationChanged" ref="qml-qttimeseriescharts-abstractseries.html#dataResizeAnimationChanged-signal"/>
+            <keyword name="dateTime" id="QAbstractModelMapper::dateTime" ref="qabstractmodelmapper.html#dateTime"/>
+            <keyword name="dateTimeIndex" id="QAbstractModelMapper::dateTimeIndex" ref="qabstractmodelmapper.html#dateTimeIndex-prop"/>
+            <keyword name="dateTimeIndex" id="QAbstractModelMapper::dateTimeIndex" ref="qabstractmodelmapper.html#dateTimeIndex-prop"/>
+            <keyword name="dateTimeIndex" id="AbstractModelMapper::dateTimeIndex" ref="qml-qttimeseriescharts-abstractmodelmapper.html#dateTimeIndex-prop"/>
+            <keyword name="dateTimeIndexChanged" id="QAbstractModelMapper::dateTimeIndexChanged" ref="qabstractmodelmapper.html#dateTimeIndex-prop"/>
+            <keyword name="dateTimeIndexChanged" id="AbstractModelMapper::dateTimeIndexChanged" ref="qml-qttimeseriescharts-abstractmodelmapper.html#dateTimeIndexChanged-signal"/>
+            <keyword name="drawBodies" id="QCandlestickAppearance::drawBodies" ref="qcandlestickappearance.html#drawBodies-prop"/>
+            <keyword name="drawBodies" id="QCandlestickAppearance::drawBodies" ref="qcandlestickappearance.html#drawBodies-prop"/>
+            <keyword name="drawBodies" id="CandlestickAppearance::drawBodies" ref="qml-qttimeseriescharts-candlestickappearance.html#drawBodies-prop"/>
+            <keyword name="drawBodiesChanged" id="QCandlestickAppearance::drawBodiesChanged" ref="qcandlestickappearance.html#drawBodies-prop"/>
+            <keyword name="drawBodiesChanged" id="CandlestickAppearance::drawBodiesChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#drawBodiesChanged-signal"/>
+            <keyword name="drawBorder" id="QAbstractAxis::drawBorder" ref="qabstractaxis.html#drawBorder-prop"/>
+            <keyword name="drawBorder" id="QAbstractAxis::drawBorder" ref="qabstractaxis.html#drawBorder-prop"/>
+            <keyword name="drawBorder" id="AbstractAxis::drawBorder" ref="qml-qttimeseriescharts-abstractaxis.html#drawBorder-prop"/>
+            <keyword name="drawBorderChanged" id="QAbstractAxis::drawBorderChanged" ref="qabstractaxis.html#drawBorder-prop"/>
+            <keyword name="drawBorderChanged" id="AbstractAxis::drawBorderChanged" ref="qml-qttimeseriescharts-abstractaxis.html#drawBorderChanged-signal"/>
+            <keyword name="drawFill" id="QAreaAppearance::drawFill" ref="qareaappearance.html#drawFill-prop"/>
+            <keyword name="drawFill" id="QAreaAppearance::drawFill" ref="qareaappearance.html#drawFill-prop"/>
+            <keyword name="drawFill" id="QHistogramAppearance::drawFill" ref="qhistogramappearance.html#drawFill-prop"/>
+            <keyword name="drawFill" id="QHistogramAppearance::drawFill" ref="qhistogramappearance.html#drawFill-prop"/>
+            <keyword name="drawFill" id="AreaAppearance::drawFill" ref="qml-qttimeseriescharts-areaappearance.html#drawFill-prop"/>
+            <keyword name="drawFill" id="HistogramAppearance::drawFill" ref="qml-qttimeseriescharts-histogramappearance.html#drawFill-prop"/>
+            <keyword name="drawFillChanged" id="QAreaAppearance::drawFillChanged" ref="qareaappearance.html#drawFill-prop"/>
+            <keyword name="drawFillChanged" id="QHistogramAppearance::drawFillChanged" ref="qhistogramappearance.html#drawFill-prop"/>
+            <keyword name="drawFillChanged" id="AreaAppearance::drawFillChanged" ref="qml-qttimeseriescharts-areaappearance.html#drawFillChanged-signal"/>
+            <keyword name="drawFillChanged" id="HistogramAppearance::drawFillChanged" ref="qml-qttimeseriescharts-histogramappearance.html#drawFillChanged-signal"/>
+            <keyword name="drawStroke" id="QCandlestickAppearance::drawStroke" ref="qcandlestickappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="QCandlestickAppearance::drawStroke" ref="qcandlestickappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="QHistogramAppearance::drawStroke" ref="qhistogramappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="QHistogramAppearance::drawStroke" ref="qhistogramappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="QLineAppearance::drawStroke" ref="qlineappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="QLineAppearance::drawStroke" ref="qlineappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="CandlestickAppearance::drawStroke" ref="qml-qttimeseriescharts-candlestickappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="HistogramAppearance::drawStroke" ref="qml-qttimeseriescharts-histogramappearance.html#drawStroke-prop"/>
+            <keyword name="drawStroke" id="LineAppearance::drawStroke" ref="qml-qttimeseriescharts-lineappearance.html#drawStroke-prop"/>
+            <keyword name="drawStrokeChanged" id="QCandlestickAppearance::drawStrokeChanged" ref="qcandlestickappearance.html#drawStroke-prop"/>
+            <keyword name="drawStrokeChanged" id="QHistogramAppearance::drawStrokeChanged" ref="qhistogramappearance.html#drawStroke-prop"/>
+            <keyword name="drawStrokeChanged" id="QLineAppearance::drawStrokeChanged" ref="qlineappearance.html#drawStroke-prop"/>
+            <keyword name="drawStrokeChanged" id="CandlestickAppearance::drawStrokeChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#drawStrokeChanged-signal"/>
+            <keyword name="drawStrokeChanged" id="HistogramAppearance::drawStrokeChanged" ref="qml-qttimeseriescharts-histogramappearance.html#drawStrokeChanged-signal"/>
+            <keyword name="drawStrokeChanged" id="LineAppearance::drawStrokeChanged" ref="qml-qttimeseriescharts-lineappearance.html#drawStrokeChanged-signal"/>
+            <keyword name="drawTicks" id="QAbstractAxis::drawTicks" ref="qabstractaxis.html#drawTicks-prop"/>
+            <keyword name="drawTicks" id="QAbstractAxis::drawTicks" ref="qabstractaxis.html#drawTicks-prop"/>
+            <keyword name="drawTicks" id="AbstractAxis::drawTicks" ref="qml-qttimeseriescharts-abstractaxis.html#drawTicks-prop"/>
+            <keyword name="drawTicksChanged" id="QAbstractAxis::drawTicksChanged" ref="qabstractaxis.html#drawTicks-prop"/>
+            <keyword name="drawTicksChanged" id="AbstractAxis::drawTicksChanged" ref="qml-qttimeseriescharts-abstractaxis.html#drawTicksChanged-signal"/>
+            <keyword name="duration" id="QChartsAnimation::duration" ref="qchartsanimation.html#duration-prop"/>
+            <keyword name="duration" id="QChartsAnimation::duration" ref="qchartsanimation.html#duration-prop"/>
+            <keyword name="duration" id="ChartsAnimation::duration" ref="qml-qttimeseriescharts-chartsanimation.html#duration-prop"/>
+            <keyword name="durationChanged" id="QChartsAnimation::durationChanged" ref="qchartsanimation.html#duration-prop"/>
+            <keyword name="durationChanged" id="ChartsAnimation::durationChanged" ref="qml-qttimeseriescharts-chartsanimation.html#durationChanged-signal"/>
+            <keyword name="durationIn" id="QChartsAnimationInOut::durationIn" ref="qchartsanimationinout.html#durationIn-prop"/>
+            <keyword name="durationIn" id="QChartsAnimationInOut::durationIn" ref="qchartsanimationinout.html#durationIn-prop"/>
+            <keyword name="durationIn" id="ChartsAnimationInOut::durationIn" ref="qml-qttimeseriescharts-chartsanimationinout.html#durationIn-prop"/>
+            <keyword name="durationInChanged" id="QChartsAnimationInOut::durationInChanged" ref="qchartsanimationinout.html#durationIn-prop"/>
+            <keyword name="durationInChanged" id="ChartsAnimationInOut::durationInChanged" ref="qml-qttimeseriescharts-chartsanimationinout.html#durationInChanged-signal"/>
+            <keyword name="durationOut" id="QChartsAnimationInOut::durationOut" ref="qchartsanimationinout.html#durationOut-prop"/>
+            <keyword name="durationOutChanged" id="QChartsAnimationInOut::durationOutChanged" ref="qchartsanimationinout.html#durationOut-prop"/>
+            <keyword name="durationOutChanged" id="ChartsAnimationInOut::durationOutChanged" ref="qml-qttimeseriescharts-chartsanimationinout.html#durationOutChanged-signal"/>
+            <keyword name="easingCurve" id="QChartsAnimation::easingCurve" ref="qchartsanimation.html#easingCurve-prop"/>
+            <keyword name="easingCurve" id="QChartsAnimation::easingCurve" ref="qchartsanimation.html#easingCurve-prop"/>
+            <keyword name="easingCurve" id="ChartsAnimation::easingCurve" ref="qml-qttimeseriescharts-chartsanimation.html#easingCurve-prop"/>
+            <keyword name="easingCurveChanged" id="QChartsAnimation::easingCurveChanged" ref="qchartsanimation.html#easingCurve-prop"/>
+            <keyword name="easingCurveChanged" id="ChartsAnimation::easingCurveChanged" ref="qml-qttimeseriescharts-chartsanimation.html#easingCurveChanged-signal"/>
+            <keyword name="easingCurveIn" id="QChartsAnimationInOut::easingCurveIn" ref="qchartsanimationinout.html#easingCurveIn-prop"/>
+            <keyword name="easingCurveIn" id="QChartsAnimationInOut::easingCurveIn" ref="qchartsanimationinout.html#easingCurveIn-prop"/>
+            <keyword name="easingCurveIn" id="ChartsAnimationInOut::easingCurveIn" ref="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveIn-prop"/>
+            <keyword name="easingCurveInChanged" id="QChartsAnimationInOut::easingCurveInChanged" ref="qchartsanimationinout.html#easingCurveIn-prop"/>
+            <keyword name="easingCurveInChanged" id="ChartsAnimationInOut::easingCurveInChanged" ref="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveInChanged-signal"/>
+            <keyword name="easingCurveOut" id="QChartsAnimationInOut::easingCurveOut" ref="qchartsanimationinout.html#easingCurveOut-prop"/>
+            <keyword name="easingCurveOut" id="QChartsAnimationInOut::easingCurveOut" ref="qchartsanimationinout.html#easingCurveOut-prop"/>
+            <keyword name="easingCurveOut" id="ChartsAnimationInOut::easingCurveOut" ref="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveOut-prop"/>
+            <keyword name="easingCurveOutChanged" id="QChartsAnimationInOut::easingCurveOutChanged" ref="qchartsanimationinout.html#easingCurveOut-prop"/>
+            <keyword name="easingCurveOutChanged" id="ChartsAnimationInOut::easingCurveOutChanged" ref="qml-qttimeseriescharts-chartsanimationinout.html#easingCurveOutChanged-signal"/>
+            <keyword name="empty" id="QAbstractModelMapper::empty" ref="qabstractmodelmapper.html#empty"/>
+            <keyword name="enabled" id="QAutoScale::enabled" ref="qautoscale.html#enabled-prop"/>
+            <keyword name="enabled" id="QAutoScale::enabled" ref="qautoscale.html#enabled-prop"/>
+            <keyword name="enabled" id="QChartsAbstractAnimation::enabled" ref="qchartsabstractanimation.html#enabled-prop"/>
+            <keyword name="enabled" id="QChartsAbstractAnimation::enabled" ref="qchartsabstractanimation.html#enabled-prop"/>
+            <keyword name="enabled" id="AutoScale::enabled" ref="qml-qttimeseriescharts-autoscale.html#enabled-prop"/>
+            <keyword name="enabled" id="ChartsAbstractAnimation::enabled" ref="qml-qttimeseriescharts-chartsabstractanimation.html#enabled-prop"/>
+            <keyword name="enabledChanged" id="QAutoScale::enabledChanged" ref="qautoscale.html#enabled-prop"/>
+            <keyword name="enabledChanged" id="QChartsAbstractAnimation::enabledChanged" ref="qchartsabstractanimation.html#enabled-prop"/>
+            <keyword name="enabledChanged" id="AutoScale::enabledChanged" ref="qml-qttimeseriescharts-autoscale.html#enabledChanged-signal"/>
+            <keyword name="enabledChanged" id="ChartsAbstractAnimation::enabledChanged" ref="qml-qttimeseriescharts-chartsabstractanimation.html#enabledChanged-signal"/>
+            <keyword name="entireTextOnly" id="ValueAxis::entireTextOnly" ref="qml-qttimeseriescharts-valueaxis.html#entireTextOnly-prop"/>
+            <keyword name="entireTextOnly" id="QValueAxis::entireTextOnly" ref="qvalueaxis.html#entireTextOnly-prop"/>
+            <keyword name="entireTextOnly" id="QValueAxis::entireTextOnly" ref="qvalueaxis.html#entireTextOnly-prop"/>
+            <keyword name="entireTextOnlyChanged" id="ValueAxis::entireTextOnlyChanged" ref="qml-qttimeseriescharts-valueaxis.html#entireTextOnlyChanged-signal"/>
+            <keyword name="entireTextOnlyChanged" id="QValueAxis::entireTextOnlyChanged" ref="qvalueaxis.html#entireTextOnly-prop"/>
+            <keyword name="eraseRows" id="SimpleTableModel::eraseRows" ref="qml-qttimeseriescharts-simpletablemodel.html#eraseRows-method"/>
+            <keyword name="eraseRows" id="QSimpleTableModel::eraseRows" ref="qsimpletablemodel.html#eraseRows"/>
+            <keyword name="fillColor" id="QHistogramAppearance::fillColor" ref="qhistogramappearance.html#fillColor-prop"/>
+            <keyword name="fillColor" id="QHistogramAppearance::fillColor" ref="qhistogramappearance.html#fillColor-prop"/>
+            <keyword name="fillColor" id="HistogramAppearance::fillColor" ref="qml-qttimeseriescharts-histogramappearance.html#fillColor-prop"/>
+            <keyword name="fillColorChanged" id="QHistogramAppearance::fillColorChanged" ref="qhistogramappearance.html#fillColor-prop"/>
+            <keyword name="fillColorChanged" id="HistogramAppearance::fillColorChanged" ref="qml-qttimeseriescharts-histogramappearance.html#fillColorChanged-signal"/>
+            <keyword name="fillColors" id="NGons::fillColors" ref="qml-qttimeseriescharts-ngons.html#fillColors-prop"/>
+            <keyword name="fillColors" id="QNGons::fillColors" ref="qngons.html#fillColors-prop"/>
+            <keyword name="fillColors" id="QNGons::fillColors" ref="qngons.html#fillColors-prop"/>
+            <keyword name="fillColorsChanged" id="ChartsAnimation::fillColorsChanged" ref="qml-qttimeseriescharts-chartsanimation.html#fillColorsChanged-signal"/>
+            <keyword name="fillColorsChanged" id="QNGons::fillColorsChanged" ref="qngons.html#fillColors-prop"/>
+            <keyword name="fillGhostData" id="QAbstractModelMapper::fillGhostData" ref="qabstractmodelmapper.html#fillGhostData"/>
+            <keyword name="firstVisibleIndex" id="QAbstractSeries::firstVisibleIndex" ref="qabstractseries.html#firstVisibleIndex"/>
+            <keyword name="firstVisibleIndex" id="AbstractSeries::firstVisibleIndex" ref="qml-qttimeseriescharts-abstractseries.html#firstVisibleIndex-method"/>
+            <keyword name="firstVisibleValue" id="QAbstractSeries::firstVisibleValue" ref="qabstractseries.html#firstVisibleValue"/>
+            <keyword name="firstVisibleValue" id="AbstractSeries::firstVisibleValue" ref="qml-qttimeseriescharts-abstractseries.html#firstVisibleValue-method"/>
+            <keyword name="font" id="QAbstractAxis::font" ref="qabstractaxis.html#font-prop"/>
+            <keyword name="font" id="QAbstractAxis::font" ref="qabstractaxis.html#font-prop"/>
+            <keyword name="font" id="AbstractAxis::font" ref="qml-qttimeseriescharts-abstractaxis.html#font-prop"/>
+            <keyword name="fontChanged" id="QAbstractAxis::fontChanged" ref="qabstractaxis.html#font-prop"/>
+            <keyword name="fontChanged" id="AbstractAxis::fontChanged" ref="qml-qttimeseriescharts-abstractaxis.html#fontChanged-signal"/>
+            <keyword name="getData" id="QAbstractModelMapper::getData" ref="qabstractmodelmapper.html#getData"/>
+            <keyword name="gridLinesColor" id="QAbstractAxis::gridLinesColor" ref="qabstractaxis.html#gridLinesColor-prop"/>
+            <keyword name="gridLinesColor" id="QAbstractAxis::gridLinesColor" ref="qabstractaxis.html#gridLinesColor-prop"/>
+            <keyword name="gridLinesColor" id="AbstractAxis::gridLinesColor" ref="qml-qttimeseriescharts-abstractaxis.html#gridLinesColor-prop"/>
+            <keyword name="gridLinesColorChanged" id="QAbstractAxis::gridLinesColorChanged" ref="qabstractaxis.html#gridLinesColor-prop"/>
+            <keyword name="gridLinesColorChanged" id="AbstractAxis::gridLinesColorChanged" ref="qml-qttimeseriescharts-abstractaxis.html#gridLinesColorChanged-signal"/>
+            <keyword name="gridLinesWidth" id="QAbstractAxis::gridLinesWidth" ref="qabstractaxis.html#gridLinesWidth-prop"/>
+            <keyword name="gridLinesWidth" id="QAbstractAxis::gridLinesWidth" ref="qabstractaxis.html#gridLinesWidth-prop"/>
+            <keyword name="gridLinesWidth" id="AbstractAxis::gridLinesWidth" ref="qml-qttimeseriescharts-abstractaxis.html#gridLinesWidth-prop"/>
+            <keyword name="gridLinesWidthChanged" id="QAbstractAxis::gridLinesWidthChanged" ref="qabstractaxis.html#gridLinesWidth-prop"/>
+            <keyword name="gridLinesWidthChanged" id="AbstractAxis::gridLinesWidthChanged" ref="qml-qttimeseriescharts-abstractaxis.html#gridLinesWidthChanged-signal"/>
+            <keyword name="headerData" id="QSimpleTableModel::headerData" ref="qsimpletablemodel.html#headerData"/>
+            <keyword name="high" id="QOhlcModelMapper::high" ref="qohlcmodelmapper.html#high"/>
+            <keyword name="highIndex" id="OhlcModelMapper::highIndex" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#highIndex-prop"/>
+            <keyword name="highIndex" id="QOhlcModelMapper::highIndex" ref="qohlcmodelmapper.html#highIndex-prop"/>
+            <keyword name="highIndex" id="QOhlcModelMapper::highIndex" ref="qohlcmodelmapper.html#highIndex-prop"/>
+            <keyword name="highIndexChanged" id="OhlcModelMapper::highIndexChanged" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#highIndexChanged-signal"/>
+            <keyword name="highIndexChanged" id="QOhlcModelMapper::highIndexChanged" ref="qohlcmodelmapper.html#highIndex-prop"/>
+            <keyword name="histogramAppearance" id="QAbstractSeries::histogramAppearance" ref="qabstractseries.html#histogramAppearance-prop"/>
+            <keyword name="histogramAppearance" id="QAbstractSeries::histogramAppearance" ref="qabstractseries.html#histogramAppearance-prop"/>
+            <keyword name="histogramAppearance" id="AbstractSeries::histogramAppearance" ref="qml-qttimeseriescharts-abstractseries.html#histogramAppearance-prop"/>
+            <keyword name="histogramAppearanceChanged" id="QAbstractSeries::histogramAppearanceChanged" ref="qabstractseries.html#histogramAppearance-prop"/>
+            <keyword name="historgramAppearanceChanged" id="AbstractSeries::historgramAppearanceChanged" ref="qml-qttimeseriescharts-abstractseries.html#historgramAppearanceChanged-signal"/>
+            <keyword name="horizontalLinesColor" id="QGridLines::horizontalLinesColor" ref="qgridlines.html#horizontalLinesColor-prop"/>
+            <keyword name="horizontalLinesColor" id="QGridLines::horizontalLinesColor" ref="qgridlines.html#horizontalLinesColor-prop"/>
+            <keyword name="horizontalLinesColor" id="GridLines::horizontalLinesColor" ref="qml-qttimeseriescharts-gridlines.html#horizontalLinesColor-prop"/>
+            <keyword name="horizontalLinesColorChanged" id="QGridLines::horizontalLinesColorChanged" ref="qgridlines.html#horizontalLinesColor-prop"/>
+            <keyword name="horizontalLinesColorChanged" id="ChartsAnimation::horizontalLinesColorChanged" ref="qml-qttimeseriescharts-chartsanimation.html#horizontalLinesColorChanged-signal"/>
+            <keyword name="horizontalLinesWidth" id="QGridLines::horizontalLinesWidth" ref="qgridlines.html#horizontalLinesWidth-prop"/>
+            <keyword name="horizontalLinesWidth" id="QGridLines::horizontalLinesWidth" ref="qgridlines.html#horizontalLinesWidth-prop"/>
+            <keyword name="horizontalLinesWidth" id="GridLines::horizontalLinesWidth" ref="qml-qttimeseriescharts-gridlines.html#horizontalLinesWidth-prop"/>
+            <keyword name="horizontalLinesWidthChanged" id="QGridLines::horizontalLinesWidthChanged" ref="qgridlines.html#horizontalLinesWidth-prop"/>
+            <keyword name="horizontalLinesWidthChanged" id="ChartsAnimation::horizontalLinesWidthChanged" ref="qml-qttimeseriescharts-chartsanimation.html#horizontalLinesWidthChanged-signal"/>
+            <keyword name="indexToTimeIndex" id="QAbstractSeries::indexToTimeIndex" ref="qabstractseries.html#indexToTimeIndex"/>
+            <keyword name="indexToTimeIndex" id="AbstractSeries::indexToTimeIndex" ref="qml-qttimeseriescharts-abstractseries.html#indexToTimeIndex-method"/>
+            <keyword name="insertColumns" id="QSimpleTableModel::insertColumns" ref="qsimpletablemodel.html#insertColumns"/>
+            <keyword name="insertNamedRowData" id="SimpleTableModel::insertNamedRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#insertNamedRowData-method"/>
+            <keyword name="insertNamedRowData" id="QSimpleTableModel::insertNamedRowData" ref="qsimpletablemodel.html#insertNamedRowData"/>
+            <keyword name="insertRowData" id="SimpleTableModel::insertRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#insertRowData-method"/>
+            <keyword name="insertRowData" id="QSimpleTableModel::insertRowData" ref="qsimpletablemodel.html#insertRowData"/>
+            <keyword name="insertRows" id="QSimpleTableModel::insertRows" ref="qsimpletablemodel.html#insertRows"/>
+            <keyword name="inverted" id="ValueAxis::inverted" ref="qml-qttimeseriescharts-valueaxis.html#inverted-prop"/>
+            <keyword name="inverted" id="QValueAxis::inverted" ref="qvalueaxis.html#inverted-prop"/>
+            <keyword name="inverted" id="QValueAxis::inverted" ref="qvalueaxis.html#inverted-prop"/>
+            <keyword name="invertedChanged" id="ValueAxis::invertedChanged" ref="qml-qttimeseriescharts-valueaxis.html#invertedChanged-signal"/>
+            <keyword name="invertedChanged" id="QValueAxis::invertedChanged" ref="qvalueaxis.html#inverted-prop"/>
+            <keyword name="isItemEmpty" id="QAbstractModelMapper::isItemEmpty" ref="qabstractmodelmapper.html#isItemEmpty"/>
+            <keyword name="isItemEmpty" id="QBandModelMapper::isItemEmpty" ref="qbandmodelmapper.html#isItemEmpty"/>
+            <keyword name="isItemEmpty" id="QOhlcModelMapper::isItemEmpty" ref="qohlcmodelmapper.html#isItemEmpty"/>
+            <keyword name="isRunning" id="QChartsAbstractAnimation::isRunning" ref="qchartsabstractanimation.html#isRunning"/>
+            <keyword name="isRunning" id="ChartsAbstractAnimation::isRunning" ref="qml-qttimeseriescharts-chartsabstractanimation.html#isRunning-method"/>
+            <keyword name="joinStyle" id="StrokeConfiguration::joinStyle" ref="qml-qttimeseriescharts-strokeconfiguration.html#joinStyle-prop"/>
+            <keyword name="joinStyle" id="QStrokeConfiguration::joinStyle" ref="qstrokeconfiguration.html#joinStyle-prop"/>
+            <keyword name="joinStyle" id="QStrokeConfiguration::joinStyle" ref="qstrokeconfiguration.html#joinStyle-prop"/>
+            <keyword name="joinStyleChanged" id="StrokeConfiguration::joinStyleChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#joinStyleChanged-signal"/>
+            <keyword name="joinStyleChanged" id="QStrokeConfiguration::joinStyleChanged" ref="qstrokeconfiguration.html#joinStyle-prop"/>
+            <keyword name="labelDecimalPlaces" id="ValueAxis::labelDecimalPlaces" ref="qml-qttimeseriescharts-valueaxis.html#labelDecimalPlaces-prop"/>
+            <keyword name="labelDecimalPlaces" id="QValueAxis::labelDecimalPlaces" ref="qvalueaxis.html#labelDecimalPlaces-prop"/>
+            <keyword name="labelDecimalPlaces" id="QValueAxis::labelDecimalPlaces" ref="qvalueaxis.html#labelDecimalPlaces-prop"/>
+            <keyword name="labelDecimalPlacesChanged" id="ValueAxis::labelDecimalPlacesChanged" ref="qml-qttimeseriescharts-valueaxis.html#labelDecimalPlacesChanged-signal"/>
+            <keyword name="labelDecimalPlacesChanged" id="QValueAxis::labelDecimalPlacesChanged" ref="qvalueaxis.html#labelDecimalPlaces-prop"/>
+            <keyword name="lastValueAnimation" id="QAbstractSeries::lastValueAnimation" ref="qabstractseries.html#lastValueAnimation-prop"/>
+            <keyword name="lastValueAnimation" id="QAbstractSeries::lastValueAnimation" ref="qabstractseries.html#lastValueAnimation-prop"/>
+            <keyword name="lastValueAnimation" id="AbstractSeries::lastValueAnimation" ref="qml-qttimeseriescharts-abstractseries.html#lastValueAnimation-prop"/>
+            <keyword name="lastValueAnimationChanged" id="QAbstractSeries::lastValueAnimationChanged" ref="qabstractseries.html#lastValueAnimation-prop"/>
+            <keyword name="lastValueAnimationChanged" id="AbstractSeries::lastValueAnimationChanged" ref="qml-qttimeseriescharts-abstractseries.html#lastValueAnimationChanged-signal"/>
+            <keyword name="lastVisibleIndex" id="QAbstractSeries::lastVisibleIndex" ref="qabstractseries.html#lastVisibleIndex"/>
+            <keyword name="lastVisibleIndex" id="AbstractSeries::lastVisibleIndex" ref="qml-qttimeseriescharts-abstractseries.html#lastVisibleIndex-method"/>
+            <keyword name="lastVisibleValue" id="QAbstractSeries::lastVisibleValue" ref="qabstractseries.html#lastVisibleValue"/>
+            <keyword name="lastVisibleValue" id="AbstractSeries::lastVisibleValue" ref="qml-qttimeseriescharts-abstractseries.html#lastVisibleValue-method"/>
+            <keyword name="lineAppearance" id="QAbstractSeries::lineAppearance" ref="qabstractseries.html#lineAppearance-prop"/>
+            <keyword name="lineAppearance" id="QAbstractSeries::lineAppearance" ref="qabstractseries.html#lineAppearance-prop"/>
+            <keyword name="lineAppearance" id="AbstractSeries::lineAppearance" ref="qml-qttimeseriescharts-abstractseries.html#lineAppearance-prop"/>
+            <keyword name="lineAppearanceChanged" id="QAbstractSeries::lineAppearanceChanged" ref="qabstractseries.html#lineAppearance-prop"/>
+            <keyword name="lineAppearanceChanged" id="AbstractSeries::lineAppearanceChanged" ref="qml-qttimeseriescharts-abstractseries.html#lineAppearanceChanged-signal"/>
+            <keyword name="localeName" id="QAbstractAxis::localeName" ref="qabstractaxis.html#localeName-prop"/>
+            <keyword name="localeName" id="QAbstractAxis::localeName" ref="qabstractaxis.html#localeName-prop"/>
+            <keyword name="localeName" id="AbstractAxis::localeName" ref="qml-qttimeseriescharts-abstractaxis.html#localeName-prop"/>
+            <keyword name="localeNameChanged" id="QAbstractAxis::localeNameChanged" ref="qabstractaxis.html#localeName-prop"/>
+            <keyword name="localeNameChanged" id="AbstractAxis::localeNameChanged" ref="qml-qttimeseriescharts-abstractaxis.html#localeNameChanged-signal"/>
+            <keyword name="logicalToCoordinate" id="QAbstractAxis::logicalToCoordinate" ref="qabstractaxis.html#logicalToCoordinate"/>
+            <keyword name="logicalToCoordinate" id="AbstractAxis::logicalToCoordinate" ref="qml-qttimeseriescharts-abstractaxis.html#logicalToCoordinate-method"/>
+            <keyword name="logicalToCoordinate" id="QTimeAxis::logicalToCoordinate" ref="qtimeaxis.html#logicalToCoordinate"/>
+            <keyword name="logicalToCoordinate" id="QValueAxis::logicalToCoordinate" ref="qvalueaxis.html#logicalToCoordinate"/>
+            <keyword name="logicalToLabel" id="QAbstractAxis::logicalToLabel" ref="qabstractaxis.html#logicalToLabel"/>
+            <keyword name="logicalToLabel" id="AbstractAxis::logicalToLabel" ref="qml-qttimeseriescharts-abstractaxis.html#logicalToLabel-method"/>
+            <keyword name="logicalToLabel" id="QTimeAxis::logicalToLabel" ref="qtimeaxis.html#logicalToLabel"/>
+            <keyword name="logicalToLabel" id="QValueAxis::logicalToLabel" ref="qvalueaxis.html#logicalToLabel"/>
+            <keyword name="low" id="QOhlcModelMapper::low" ref="qohlcmodelmapper.html#low"/>
+            <keyword name="lowIndex" id="OhlcModelMapper::lowIndex" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#lowIndex-prop"/>
+            <keyword name="lowIndex" id="QOhlcModelMapper::lowIndex" ref="qohlcmodelmapper.html#lowIndex-prop"/>
+            <keyword name="lowIndex" id="QOhlcModelMapper::lowIndex" ref="qohlcmodelmapper.html#lowIndex-prop"/>
+            <keyword name="lowIndexChanged" id="OhlcModelMapper::lowIndexChanged" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#lowIndexChanged-signal"/>
+            <keyword name="lowIndexChanged" id="QOhlcModelMapper::lowIndexChanged" ref="qohlcmodelmapper.html#lowIndex-prop"/>
+            <keyword name="lower" id="QBandModelMapper::lower" ref="qbandmodelmapper.html#lower"/>
+            <keyword name="lowerIndex" id="QBandModelMapper::lowerIndex" ref="qbandmodelmapper.html#lowerIndex-prop"/>
+            <keyword name="lowerIndex" id="QBandModelMapper::lowerIndex" ref="qbandmodelmapper.html#lowerIndex-prop"/>
+            <keyword name="lowerIndex" id="BandModelMapper::lowerIndex" ref="qml-qttimeseriescharts-bandmodelmapper.html#lowerIndex-prop"/>
+            <keyword name="lowerIndexChanged" id="BandModelMapper::lowerIndexChanged" ref="qml-qttimeseriescharts-bandmodelmapper.html#lowerIndexChanged-signal"/>
+            <keyword name="marginBottom" id="QAutoScale::marginBottom" ref="qautoscale.html#marginBottom-prop"/>
+            <keyword name="marginBottom" id="QAutoScale::marginBottom" ref="qautoscale.html#marginBottom-prop"/>
+            <keyword name="marginBottom" id="AutoScale::marginBottom" ref="qml-qttimeseriescharts-autoscale.html#marginBottom-prop"/>
+            <keyword name="marginBottomChanged" id="QAutoScale::marginBottomChanged" ref="qautoscale.html#marginBottom-prop"/>
+            <keyword name="marginBottomChanged" id="AutoScale::marginBottomChanged" ref="qml-qttimeseriescharts-autoscale.html#marginBottomChanged-signal"/>
+            <keyword name="marginTop" id="QAutoScale::marginTop" ref="qautoscale.html#marginTop-prop"/>
+            <keyword name="marginTop" id="QAutoScale::marginTop" ref="qautoscale.html#marginTop-prop"/>
+            <keyword name="marginTop" id="AutoScale::marginTop" ref="qml-qttimeseriescharts-autoscale.html#marginTop-prop"/>
+            <keyword name="marginTopChanged" id="QAutoScale::marginTopChanged" ref="qautoscale.html#marginTop-prop"/>
+            <keyword name="marginTopChanged" id="AutoScale::marginTopChanged" ref="qml-qttimeseriescharts-autoscale.html#marginTopChanged-signal"/>
+            <keyword name="markRenderersDirty" id="QAbstractSeries::markRenderersDirty" ref="qabstractseries.html#markRenderersDirty"/>
+            <keyword name="maxValue" id="ValueAxis::maxValue" ref="qml-qttimeseriescharts-valueaxis.html#maxValue-prop"/>
+            <keyword name="maxValue" id="QValueAxis::maxValue" ref="qvalueaxis.html#maxValue-prop"/>
+            <keyword name="maxValue" id="QValueAxis::maxValue" ref="qvalueaxis.html#maxValue-prop"/>
+            <keyword name="maxValueChanged" id="ValueAxis::maxValueChanged" ref="qml-qttimeseriescharts-valueaxis.html#maxValueChanged-signal"/>
+            <keyword name="maxValueChanged" id="QValueAxis::maxValueChanged" ref="qvalueaxis.html#maxValue-prop"/>
+            <keyword name="maximumWidth" id="ValueAxis::maximumWidth" ref="qml-qttimeseriescharts-valueaxis.html#maximumWidth-prop"/>
+            <keyword name="maximumWidth" id="QValueAxis::maximumWidth" ref="qvalueaxis.html#maximumWidth-prop"/>
+            <keyword name="maximumWidth" id="QValueAxis::maximumWidth" ref="qvalueaxis.html#maximumWidth-prop"/>
+            <keyword name="maximumWidthChanged" id="ValueAxis::maximumWidthChanged" ref="qml-qttimeseriescharts-valueaxis.html#maximumWidthChanged-signal"/>
+            <keyword name="maximumWidthChanged" id="QValueAxis::maximumWidthChanged" ref="qvalueaxis.html#maximumWidth-prop"/>
+            <keyword name="minBarSpacing" id="TimeAxis::minBarSpacing" ref="qml-qttimeseriescharts-timeaxis.html#minBarSpacing-prop"/>
+            <keyword name="minBarSpacing" id="QTimeAxis::minBarSpacing" ref="qtimeaxis.html#minBarSpacing-prop"/>
+            <keyword name="minBarSpacing" id="QTimeAxis::minBarSpacing" ref="qtimeaxis.html#minBarSpacing-prop"/>
+            <keyword name="minBarSpacingChanged" id="TimeAxis::minBarSpacingChanged" ref="qml-qttimeseriescharts-timeaxis.html#minBarSpacingChanged-signal"/>
+            <keyword name="minBarSpacingChanged" id="QTimeAxis::minBarSpacingChanged" ref="qtimeaxis.html#minBarSpacing-prop"/>
+            <keyword name="minValue" id="ValueAxis::minValue" ref="qml-qttimeseriescharts-valueaxis.html#minValue-prop"/>
+            <keyword name="minValue" id="QValueAxis::minValue" ref="qvalueaxis.html#minValue-prop"/>
+            <keyword name="minValue" id="QValueAxis::minValue" ref="qvalueaxis.html#minValue-prop"/>
+            <keyword name="minValueChanged" id="ValueAxis::minValueChanged" ref="qml-qttimeseriescharts-valueaxis.html#minValueChanged-signal"/>
+            <keyword name="minValueChanged" id="QValueAxis::minValueChanged" ref="qvalueaxis.html#minValue-prop"/>
+            <keyword name="minimumWidth" id="ValueAxis::minimumWidth" ref="qml-qttimeseriescharts-valueaxis.html#minimumWidth-prop"/>
+            <keyword name="minimumWidth" id="QValueAxis::minimumWidth" ref="qvalueaxis.html#minimumWidth-prop"/>
+            <keyword name="minimumWidth" id="QValueAxis::minimumWidth" ref="qvalueaxis.html#minimumWidth-prop"/>
+            <keyword name="minimumWidthChanged" id="ValueAxis::minimumWidthChanged" ref="qml-qttimeseriescharts-valueaxis.html#minimumWidthChanged-signal"/>
+            <keyword name="minimumWidthChanged" id="QValueAxis::minimumWidthChanged" ref="qvalueaxis.html#minimumWidth-prop"/>
+            <keyword name="miterLimit" id="StrokeConfiguration::miterLimit" ref="qml-qttimeseriescharts-strokeconfiguration.html#miterLimit-prop"/>
+            <keyword name="miterLimit" id="QStrokeConfiguration::miterLimit" ref="qstrokeconfiguration.html#miterLimit-prop"/>
+            <keyword name="miterLimit" id="QStrokeConfiguration::miterLimit" ref="qstrokeconfiguration.html#miterLimit-prop"/>
+            <keyword name="miterLimitChanged" id="StrokeConfiguration::miterLimitChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#miterLimitChanged-signal"/>
+            <keyword name="miterLimitChanged" id="QStrokeConfiguration::miterLimitChanged" ref="qstrokeconfiguration.html#miterLimit-prop"/>
+            <keyword name="model" id="QAbstractModelMapper::model" ref="qabstractmodelmapper.html#model-prop"/>
+            <keyword name="model" id="QAbstractModelMapper::model" ref="qabstractmodelmapper.html#model-prop"/>
+            <keyword name="model" id="AbstractModelMapper::model" ref="qml-qttimeseriescharts-abstractmodelmapper.html#model-prop"/>
+            <keyword name="modelChanged" id="QAbstractModelMapper::modelChanged" ref="qabstractmodelmapper.html#model-prop"/>
+            <keyword name="modelChanged" id="AbstractModelMapper::modelChanged" ref="qml-qttimeseriescharts-abstractmodelmapper.html#modelChanged-signal"/>
+            <keyword name="modelIndex" id="QAbstractModelMapper::modelIndex" ref="qabstractmodelmapper.html#modelIndex"/>
+            <keyword name="modelMapper" id="QBandSeries::modelMapper" ref="qbandseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="QColorSeries::modelMapper" ref="qcolorseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="BandSeries::modelMapper" ref="qml-qttimeseriescharts-bandseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="ColorSeries::modelMapper" ref="qml-qttimeseriescharts-colorseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="OhlcSeries::modelMapper" ref="qml-qttimeseriescharts-ohlcseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="ValueSeries::modelMapper" ref="qml-qttimeseriescharts-valueseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="QOhlcSeries::modelMapper" ref="qohlcseries.html#modelMapper-prop"/>
+            <keyword name="modelMapper" id="QValueSeries::modelMapper" ref="qvalueseries.html#modelMapper-prop"/>
+            <keyword name="modelValue" id="QAbstractModelMapper::modelValue" ref="qabstractmodelmapper.html#modelValue"/>
+            <keyword name="namedRowData" id="SimpleTableModel::namedRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#namedRowData-prop"/>
+            <keyword name="namedRowData" id="QSimpleTableModel::namedRowData" ref="qsimpletablemodel.html#namedRowData-prop"/>
+            <keyword name="namedRowData" id="QSimpleTableModel::namedRowData" ref="qsimpletablemodel.html#namedRowData-prop"/>
+            <keyword name="namedRowDataChanged" id="ChartsAnimation::namedRowDataChanged" ref="qml-qttimeseriescharts-chartsanimation.html#namedRowDataChanged-signal"/>
+            <keyword name="namedRowDataChanged" id="QSimpleTableModel::namedRowDataChanged" ref="qsimpletablemodel.html#namedRowData-prop"/>
+            <keyword name="ohlcModelMapper" id="QOhlcSeries::ohlcModelMapper" ref="qohlcseries.html#modelMapper-prop"/>
+            <keyword name="onColumnsAboutToBeRemoved" id="QAbstractModelMapper::onColumnsAboutToBeRemoved" ref="qabstractmodelmapper.html#onColumnsAboutToBeRemoved"/>
+            <keyword name="onColumnsInserted" id="QAbstractModelMapper::onColumnsInserted" ref="qabstractmodelmapper.html#onColumnsInserted"/>
+            <keyword name="onColumnsRemoved" id="QAbstractModelMapper::onColumnsRemoved" ref="qabstractmodelmapper.html#onColumnsRemoved"/>
+            <keyword name="onDataChanged" id="QAbstractModelMapper::onDataChanged" ref="qabstractmodelmapper.html#onDataChanged"/>
+            <keyword name="onModelAmended" id="QAbstractModelMapper::onModelAmended" ref="qabstractmodelmapper.html#onModelAmended"/>
+            <keyword name="onModelDataAboutToBeRemoved" id="QAbstractSeries::onModelDataAboutToBeRemoved" ref="qabstractseries.html#onModelDataAboutToBeRemoved"/>
+            <keyword name="onModelDataChanged" id="QAbstractSeries::onModelDataChanged" ref="qabstractseries.html#onModelDataChanged"/>
+            <keyword name="onModelDestroyed" id="QAbstractModelMapper::onModelDestroyed" ref="qabstractmodelmapper.html#onModelDestroyed"/>
+            <keyword name="onRowsAboutToBeRemoved" id="QAbstractModelMapper::onRowsAboutToBeRemoved" ref="qabstractmodelmapper.html#onRowsAboutToBeRemoved"/>
+            <keyword name="onRowsInserted" id="QAbstractModelMapper::onRowsInserted" ref="qabstractmodelmapper.html#onRowsInserted"/>
+            <keyword name="onRowsRemoved" id="QAbstractModelMapper::onRowsRemoved" ref="qabstractmodelmapper.html#onRowsRemoved"/>
+            <keyword name="onSeriesDataChanged" id="QAbstractAxis::onSeriesDataChanged" ref="qabstractaxis.html#onSeriesDataChanged"/>
+            <keyword name="onStateChanged" id="QChartsAnimationInOut::onStateChanged" ref="qchartsanimationinout.html#onStateChanged"/>
+            <keyword name="onStrokeConfigurationDirty" id="QLineAppearance::onStrokeConfigurationDirty" ref="qlineappearance.html#onStrokeConfigurationDirty"/>
+            <keyword name="onValueChanged" id="QChartsAbstractAnimation::onValueChanged" ref="qchartsabstractanimation.html#onValueChanged"/>
+            <keyword name="open" id="QOhlcModelMapper::open" ref="qohlcmodelmapper.html#open"/>
+            <keyword name="openIndex" id="OhlcModelMapper::openIndex" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#openIndex-prop"/>
+            <keyword name="openIndex" id="QOhlcModelMapper::openIndex" ref="qohlcmodelmapper.html#openIndex-prop"/>
+            <keyword name="openIndex" id="QOhlcModelMapper::openIndex" ref="qohlcmodelmapper.html#openIndex-prop"/>
+            <keyword name="openIndexChanged" id="OhlcModelMapper::openIndexChanged" ref="qml-qttimeseriescharts-ohlcmodelmapper.html#openIndexChanged-signal"/>
+            <keyword name="openIndexChanged" id="QOhlcModelMapper::openIndexChanged" ref="qohlcmodelmapper.html#openIndex-prop"/>
+            <keyword name="orientation" id="QAbstractModelMapper::orientation" ref="qabstractmodelmapper.html#orientation-prop"/>
+            <keyword name="orientation" id="QAbstractModelMapper::orientation" ref="qabstractmodelmapper.html#orientation-prop"/>
+            <keyword name="orientation" id="QConstantLine::orientation" ref="qconstantline.html#orientation-prop"/>
+            <keyword name="orientation" id="QConstantLine::orientation" ref="qconstantline.html#orientation-prop"/>
+            <keyword name="orientation" id="AbstractModelMapper::orientation" ref="qml-qttimeseriescharts-abstractmodelmapper.html#orientation-prop"/>
+            <keyword name="orientation" id="ConstantLine::orientation" ref="qml-qttimeseriescharts-constantline.html#orientation-prop"/>
+            <keyword name="orientationChanged" id="QAbstractModelMapper::orientationChanged" ref="qabstractmodelmapper.html#orientation-prop"/>
+            <keyword name="orientationChanged" id="QConstantLine::orientationChanged" ref="qconstantline.html#orientation-prop"/>
+            <keyword name="orientationChanged" id="AbstractModelMapper::orientationChanged" ref="qml-qttimeseriescharts-abstractmodelmapper.html#orientationChanged-signal"/>
+            <keyword name="orientationChanged" id="ChartsAnimation::orientationChanged" ref="qml-qttimeseriescharts-chartsanimation.html#orientationChanged-signal"/>
+            <keyword name="padding" id="QAbstractAxis::padding" ref="qabstractaxis.html#padding-prop"/>
+            <keyword name="padding" id="QAbstractAxis::padding" ref="qabstractaxis.html#padding-prop"/>
+            <keyword name="padding" id="AbstractAxis::padding" ref="qml-qttimeseriescharts-abstractaxis.html#padding-prop"/>
+            <keyword name="paddingChanged" id="QAbstractAxis::paddingChanged" ref="qabstractaxis.html#padding-prop"/>
+            <keyword name="paddingChanged" id="AbstractAxis::paddingChanged" ref="qml-qttimeseriescharts-abstractaxis.html#paddingChanged-signal"/>
+            <keyword name="pan" id="QAbstractAxis::pan" ref="qabstractaxis.html#pan"/>
+            <keyword name="pan" id="AbstractAxis::pan" ref="qml-qttimeseriescharts-abstractaxis.html#pan-method"/>
+            <keyword name="prependNamedRowData" id="SimpleTableModel::prependNamedRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#prependNamedRowData-method"/>
+            <keyword name="prependNamedRowData" id="QSimpleTableModel::prependNamedRowData" ref="qsimpletablemodel.html#prependNamedRowData"/>
+            <keyword name="prependRowData" id="SimpleTableModel::prependRowData" ref="qml-qttimeseriescharts-simpletablemodel.html#prependRowData-method"/>
+            <keyword name="prependRowData" id="QSimpleTableModel::prependRowData" ref="qsimpletablemodel.html#prependRowData"/>
+            <keyword name="radiuses" id="NGons::radiuses" ref="qml-qttimeseriescharts-ngons.html#radiuses-prop"/>
+            <keyword name="radiuses" id="QNGons::radiuses" ref="qngons.html#radiuses-prop"/>
+            <keyword name="radiuses" id="QNGons::radiuses" ref="qngons.html#radiuses-prop"/>
+            <keyword name="radiusesChanged" id="ChartsAnimation::radiusesChanged" ref="qml-qttimeseriescharts-chartsanimation.html#radiusesChanged-signal"/>
+            <keyword name="radiusesChanged" id="QNGons::radiusesChanged" ref="qngons.html#radiuses-prop"/>
+            <keyword name="range" id="QDataResizeAnimation::range" ref="qdataresizeanimation.html#range"/>
+            <keyword name="removeAxis" id="QGridLines::removeAxis" ref="qgridlines.html#removeAxis"/>
+            <keyword name="removeAxis" id="GridLines::removeAxis" ref="qml-qttimeseriescharts-gridlines.html#removeAxis-method"/>
+            <keyword name="removeColumns" id="QSimpleTableModel::removeColumns" ref="qsimpletablemodel.html#removeColumns"/>
+            <keyword name="removeRows" id="QSimpleTableModel::removeRows" ref="qsimpletablemodel.html#removeRows"/>
+            <keyword name="representation" id="QAbstractSeries::representation" ref="qabstractseries.html#representation-prop"/>
+            <keyword name="representation" id="QAbstractSeries::representation" ref="qabstractseries.html#representation-prop"/>
+            <keyword name="representation" id="AbstractSeries::representation" ref="qml-qttimeseriescharts-abstractseries.html#representation-prop"/>
+            <keyword name="representationChanged" id="QAbstractSeries::representationChanged" ref="qabstractseries.html#representation-prop"/>
+            <keyword name="representationChanged" id="AbstractSeries::representationChanged" ref="qml-qttimeseriescharts-abstractseries.html#representationChanged-signal"/>
+            <keyword name="rightOffset" id="TimeAxis::rightOffset" ref="qml-qttimeseriescharts-timeaxis.html#rightOffset-prop"/>
+            <keyword name="rightOffset" id="QTimeAxis::rightOffset" ref="qtimeaxis.html#rightOffset-prop"/>
+            <keyword name="rightOffset" id="QTimeAxis::rightOffset" ref="qtimeaxis.html#rightOffset-prop"/>
+            <keyword name="rightOffsetChanged" id="TimeAxis::rightOffsetChanged" ref="qml-qttimeseriescharts-timeaxis.html#rightOffsetChanged-signal"/>
+            <keyword name="rightOffsetChanged" id="QTimeAxis::rightOffsetChanged" ref="qtimeaxis.html#rightOffset-prop"/>
+            <keyword name="rowCount" id="SimpleTableModel::rowCount" ref="qml-qttimeseriescharts-simpletablemodel.html#rowCount-prop"/>
+            <keyword name="rowCount" id="QSimpleTableModel::rowCount" ref="qsimpletablemodel.html#rowCount-prop"/>
+            <keyword name="rowCount" id="QSimpleTableModel::rowCount" ref="qsimpletablemodel.html#rowCount-prop"/>
+            <keyword name="rowCountChanged" id="ChartsAnimation::rowCountChanged" ref="qml-qttimeseriescharts-chartsanimation.html#rowCountChanged-signal"/>
+            <keyword name="rowCountChanged" id="QSimpleTableModel::rowCountChanged" ref="qsimpletablemodel.html#rowCount-prop"/>
+            <keyword name="rowData" id="SimpleTableModel::rowData" ref="qml-qttimeseriescharts-simpletablemodel.html#rowData-prop"/>
+            <keyword name="rowData" id="QSimpleTableModel::rowData" ref="qsimpletablemodel.html#rowData-prop"/>
+            <keyword name="rowData" id="QSimpleTableModel::rowData" ref="qsimpletablemodel.html#rowData-prop"/>
+            <keyword name="rowDataChanged" id="ChartsAnimation::rowDataChanged" ref="qml-qttimeseriescharts-chartsanimation.html#rowDataChanged-signal"/>
+            <keyword name="rowDataChanged" id="QSimpleTableModel::rowDataChanged" ref="qsimpletablemodel.html#rowData-prop"/>
+            <keyword name="scale" id="QAutoScale::scale" ref="qautoscale.html#scale"/>
+            <keyword name="scale" id="AutoScale::scale" ref="qml-qttimeseriescharts-autoscale.html#scale-method"/>
+            <keyword name="scaleMode" id="ValueAxis::scaleMode" ref="qml-qttimeseriescharts-valueaxis.html#scaleMode-prop"/>
+            <keyword name="scaleMode" id="QValueAxis::scaleMode" ref="qvalueaxis.html#scaleMode-prop"/>
+            <keyword name="scaleMode" id="QValueAxis::scaleMode" ref="qvalueaxis.html#scaleMode-prop"/>
+            <keyword name="scaleModeChanged" id="ValueAxis::scaleModeChanged" ref="qml-qttimeseriescharts-valueaxis.html#scaleModeChanged-signal"/>
+            <keyword name="scaleModeChanged" id="QValueAxis::scaleModeChanged" ref="qvalueaxis.html#scaleMode-prop"/>
+            <keyword name="setAxes" id="QGridLines::setAxes" ref="qgridlines.html#axes-prop"/>
+            <keyword name="setBackgroundColor" id="QAbstractRenderable::setBackgroundColor" ref="qabstractrenderable.html#backgroundColor-prop"/>
+            <keyword name="setBarSpacing" id="QTimeAxis::setBarSpacing" ref="qtimeaxis.html#barSpacing-prop"/>
+            <keyword name="setBarWidth" id="QHistogramAppearance::setBarWidth" ref="qhistogramappearance.html#barWidth-prop"/>
+            <keyword name="setBaseColor" id="QAreaAppearance::setBaseColor" ref="qareaappearance.html#baseColor-prop"/>
+            <keyword name="setBaseValue" id="QAreaAppearance::setBaseValue" ref="qareaappearance.html#baseValue-prop"/>
+            <keyword name="setBaseValue" id="QHistogramAppearance::setBaseValue" ref="qhistogramappearance.html#baseValue-prop"/>
+            <keyword name="setBodyDownColor" id="QCandlestickAppearance::setBodyDownColor" ref="qcandlestickappearance.html#bodyDownColor-prop"/>
+            <keyword name="setBodyUpColor" id="QCandlestickAppearance::setBodyUpColor" ref="qcandlestickappearance.html#bodyUpColor-prop"/>
+            <keyword name="setBodyWidth" id="QCandlestickAppearance::setBodyWidth" ref="qcandlestickappearance.html#bodyWidth-prop"/>
+            <keyword name="setBorderCapStyle" id="QAbstractAxis::setBorderCapStyle" ref="qabstractaxis.html#borderCapStyle-prop"/>
+            <keyword name="setBorderColor" id="QAbstractAxis::setBorderColor" ref="qabstractaxis.html#borderColor-prop"/>
+            <keyword name="setBorderWidth" id="QAbstractAxis::setBorderWidth" ref="qabstractaxis.html#borderWidth-prop"/>
+            <keyword name="setBottomBaseColor" id="QAreaAppearance::setBottomBaseColor" ref="qareaappearance.html#bottomBaseColor-prop"/>
+            <keyword name="setBottomColor" id="QAreaAppearance::setBottomColor" ref="qareaappearance.html#bottomColor-prop"/>
+            <keyword name="setBottomStrokeColor" id="QAreaAppearance::setBottomStrokeColor" ref="qareaappearance.html#bottomStrokeColor-prop"/>
+            <keyword name="setCapStyle" id="QConstantLine::setCapStyle" ref="qconstantline.html#capStyle-prop"/>
+            <keyword name="setCapStyle" id="QStrokeConfiguration::setCapStyle" ref="qstrokeconfiguration.html#capStyle-prop"/>
+            <keyword name="setCloseIndex" id="QOhlcModelMapper::setCloseIndex" ref="qohlcmodelmapper.html#closeIndex-prop"/>
+            <keyword name="setColor" id="QConstantLine::setColor" ref="qconstantline.html#color-prop"/>
+            <keyword name="setColor" id="QStrokeConfiguration::setColor" ref="qstrokeconfiguration.html#color-prop"/>
+            <keyword name="setColorIndex" id="QColorModelMapper::setColorIndex" ref="qcolormodelmapper.html#colorIndex-prop"/>
+            <keyword name="setColumnNames" id="QSimpleTableModel::setColumnNames" ref="qsimpletablemodel.html#columnNames-prop"/>
+            <keyword name="setContentHeight" id="QValueAxis::setContentHeight" ref="qvalueaxis.html#contentHeight-prop"/>
+            <keyword name="setContentWidth" id="QTimeAxis::setContentWidth" ref="qtimeaxis.html#contentWidth-prop"/>
+            <keyword name="setContentX" id="QTimeAxis::setContentX" ref="qtimeaxis.html#contentX-prop"/>
+            <keyword name="setContentY" id="QValueAxis::setContentY" ref="qvalueaxis.html#contentY-prop"/>
+            <keyword name="setCoordinates" id="QNGons::setCoordinates" ref="qngons.html#coordinates-prop"/>
+            <keyword name="setCornerRadius" id="QCandlestickAppearance::setCornerRadius" ref="qcandlestickappearance.html#cornerRadius-prop"/>
+            <keyword name="setCornerRadius" id="QHistogramAppearance::setCornerRadius" ref="qhistogramappearance.html#cornerRadius-prop"/>
+            <keyword name="setCornerRadius" id="QNGons::setCornerRadius" ref="qngons.html#cornerRadius-prop"/>
+            <keyword name="setDashPattern" id="QConstantLine::setDashPattern" ref="qconstantline.html#dashPattern-prop"/>
+            <keyword name="setDashPattern" id="QStrokeConfiguration::setDashPattern" ref="qstrokeconfiguration.html#dashPattern-prop"/>
+            <keyword name="setData" id="SimpleTableModel::setData" ref="qml-qttimeseriescharts-simpletablemodel.html#setData-method"/>
+            <keyword name="setData" id="QSimpleTableModel::setData" ref="qsimpletablemodel.html#setData"/>
+            <keyword name="setDataGhosting" id="QAbstractModelMapper::setDataGhosting" ref="qabstractmodelmapper.html#setDataGhosting"/>
+            <keyword name="setDateTimeIndex" id="QAbstractModelMapper::setDateTimeIndex" ref="qabstractmodelmapper.html#dateTimeIndex-prop"/>
+            <keyword name="setDrawBodies" id="QCandlestickAppearance::setDrawBodies" ref="qcandlestickappearance.html#drawBodies-prop"/>
+            <keyword name="setDrawBorder" id="QAbstractAxis::setDrawBorder" ref="qabstractaxis.html#drawBorder-prop"/>
+            <keyword name="setDrawFill" id="QAreaAppearance::setDrawFill" ref="qareaappearance.html#drawFill-prop"/>
+            <keyword name="setDrawFill" id="QHistogramAppearance::setDrawFill" ref="qhistogramappearance.html#drawFill-prop"/>
+            <keyword name="setDrawStroke" id="QCandlestickAppearance::setDrawStroke" ref="qcandlestickappearance.html#drawStroke-prop"/>
+            <keyword name="setDrawStroke" id="QHistogramAppearance::setDrawStroke" ref="qhistogramappearance.html#drawStroke-prop"/>
+            <keyword name="setDrawStroke" id="QLineAppearance::setDrawStroke" ref="qlineappearance.html#drawStroke-prop"/>
+            <keyword name="setDrawTicks" id="QAbstractAxis::setDrawTicks" ref="qabstractaxis.html#drawTicks-prop"/>
+            <keyword name="setDuration" id="QChartsAnimation::setDuration" ref="qchartsanimation.html#duration-prop"/>
+            <keyword name="setDurationIn" id="QChartsAnimationInOut::setDurationIn" ref="qchartsanimationinout.html#durationIn-prop"/>
+            <keyword name="setDurationOut" id="QChartsAnimationInOut::setDurationOut" ref="qchartsanimationinout.html#durationOut-prop"/>
+            <keyword name="setEasingCurve" id="QChartsAnimation::setEasingCurve" ref="qchartsanimation.html#easingCurve-prop"/>
+            <keyword name="setEasingCurveIn" id="QChartsAnimationInOut::setEasingCurveIn" ref="qchartsanimationinout.html#easingCurveIn-prop"/>
+            <keyword name="setEasingCurveOut" id="QChartsAnimationInOut::setEasingCurveOut" ref="qchartsanimationinout.html#easingCurveOut-prop"/>
+            <keyword name="setEnabled" id="QAutoScale::setEnabled" ref="qautoscale.html#enabled-prop"/>
+            <keyword name="setEnabled" id="QChartsAbstractAnimation::setEnabled" ref="qchartsabstractanimation.html#enabled-prop"/>
+            <keyword name="setEntireTextOnly" id="QValueAxis::setEntireTextOnly" ref="qvalueaxis.html#entireTextOnly-prop"/>
+            <keyword name="setFillColor" id="QHistogramAppearance::setFillColor" ref="qhistogramappearance.html#fillColor-prop"/>
+            <keyword name="setFillColors" id="QNGons::setFillColors" ref="qngons.html#fillColors-prop"/>
+            <keyword name="setFont" id="QAbstractAxis::setFont" ref="qabstractaxis.html#font-prop"/>
+            <keyword name="setGridLinesColor" id="QAbstractAxis::setGridLinesColor" ref="qabstractaxis.html#gridLinesColor-prop"/>
+            <keyword name="setGridLinesWidth" id="QAbstractAxis::setGridLinesWidth" ref="qabstractaxis.html#gridLinesWidth-prop"/>
+            <keyword name="setHeaderData" id="QSimpleTableModel::setHeaderData" ref="qsimpletablemodel.html#setHeaderData"/>
+            <keyword name="setHighIndex" id="QOhlcModelMapper::setHighIndex" ref="qohlcmodelmapper.html#highIndex-prop"/>
+            <keyword name="setHorizontalLinesColor" id="QGridLines::setHorizontalLinesColor" ref="qgridlines.html#horizontalLinesColor-prop"/>
+            <keyword name="setHorizontalLinesWidth" id="QGridLines::setHorizontalLinesWidth" ref="qgridlines.html#horizontalLinesWidth-prop"/>
+            <keyword name="setInverted" id="QValueAxis::setInverted" ref="qvalueaxis.html#inverted-prop"/>
+            <keyword name="setJoinStyle" id="QStrokeConfiguration::setJoinStyle" ref="qstrokeconfiguration.html#joinStyle-prop"/>
+            <keyword name="setLabelDecimalPlaces" id="QValueAxis::setLabelDecimalPlaces" ref="qvalueaxis.html#labelDecimalPlaces-prop"/>
+            <keyword name="setLocaleName" id="QAbstractAxis::setLocaleName" ref="qabstractaxis.html#localeName-prop"/>
+            <keyword name="setLowIndex" id="QOhlcModelMapper::setLowIndex" ref="qohlcmodelmapper.html#lowIndex-prop"/>
+            <keyword name="setLowerIndex" id="QBandModelMapper::setLowerIndex" ref="qbandmodelmapper.html#lowerIndex-prop"/>
+            <keyword name="setMarginBottom" id="QAutoScale::setMarginBottom" ref="qautoscale.html#marginBottom-prop"/>
+            <keyword name="setMarginTop" id="QAutoScale::setMarginTop" ref="qautoscale.html#marginTop-prop"/>
+            <keyword name="setMaximumWidth" id="QValueAxis::setMaximumWidth" ref="qvalueaxis.html#maximumWidth-prop"/>
+            <keyword name="setMinBarSpacing" id="QTimeAxis::setMinBarSpacing" ref="qtimeaxis.html#minBarSpacing-prop"/>
+            <keyword name="setMinimumWidth" id="QValueAxis::setMinimumWidth" ref="qvalueaxis.html#minimumWidth-prop"/>
+            <keyword name="setMiterLimit" id="QStrokeConfiguration::setMiterLimit" ref="qstrokeconfiguration.html#miterLimit-prop"/>
+            <keyword name="setModel" id="QAbstractModelMapper::setModel" ref="qabstractmodelmapper.html#model-prop"/>
+            <keyword name="setNamedRowData" id="QSimpleTableModel::setNamedRowData" ref="qsimpletablemodel.html#namedRowData-prop"/>
+            <keyword name="setOpenIndex" id="QOhlcModelMapper::setOpenIndex" ref="qohlcmodelmapper.html#openIndex-prop"/>
+            <keyword name="setOrientation" id="QAbstractModelMapper::setOrientation" ref="qabstractmodelmapper.html#orientation-prop"/>
+            <keyword name="setOrientation" id="QConstantLine::setOrientation" ref="qconstantline.html#orientation-prop"/>
+            <keyword name="setPadding" id="QAbstractAxis::setPadding" ref="qabstractaxis.html#padding-prop"/>
+            <keyword name="setRadiuses" id="QNGons::setRadiuses" ref="qngons.html#radiuses-prop"/>
+            <keyword name="setRange" id="QDataResizeAnimation::setRange" ref="qdataresizeanimation.html#setRange"/>
+            <keyword name="setRepresentation" id="QAbstractSeries::setRepresentation" ref="qabstractseries.html#representation-prop"/>
+            <keyword name="setRightOffset" id="QTimeAxis::setRightOffset" ref="qtimeaxis.html#rightOffset-prop"/>
+            <keyword name="setRowData" id="QSimpleTableModel::setRowData" ref="qsimpletablemodel.html#rowData-prop"/>
+            <keyword name="setScaleMode" id="QValueAxis::setScaleMode" ref="qvalueaxis.html#scaleMode-prop"/>
+            <keyword name="setSeries" id="QAbstractModelMapper::setSeries" ref="qabstractmodelmapper.html#setSeries"/>
+            <keyword name="setSideCount" id="QNGons::setSideCount" ref="qngons.html#sideCount-prop"/>
+            <keyword name="setSmoothColors" id="QLineAppearance::setSmoothColors" ref="qlineappearance.html#smoothColors-prop"/>
+            <keyword name="setStepped" id="QLineAppearance::setStepped" ref="qlineappearance.html#stepped-prop"/>
+            <keyword name="setStrokeColor" id="QHistogramAppearance::setStrokeColor" ref="qhistogramappearance.html#strokeColor-prop"/>
+            <keyword name="setStrokeColor" id="QLineAppearance::setStrokeColor" ref="qlineappearance.html#strokeColor-prop"/>
+            <keyword name="setStrokeColor" id="QNGons::setStrokeColor" ref="qngons.html#strokeColor-prop"/>
+            <keyword name="setStrokeDownColor" id="QCandlestickAppearance::setStrokeDownColor" ref="qcandlestickappearance.html#strokeDownColor-prop"/>
+            <keyword name="setStrokeUpColor" id="QCandlestickAppearance::setStrokeUpColor" ref="qcandlestickappearance.html#strokeUpColor-prop"/>
+            <keyword name="setStrokeWidth" id="QHistogramAppearance::setStrokeWidth" ref="qhistogramappearance.html#strokeWidth-prop"/>
+            <keyword name="setStrokeWidth" id="QLineAppearance::setStrokeWidth" ref="qlineappearance.html#strokeWidth-prop"/>
+            <keyword name="setStrokeWidth" id="QNGons::setStrokeWidth" ref="qngons.html#strokeWidth-prop"/>
+            <keyword name="setTickLabelFormatter" id="QAbstractAxis::setTickLabelFormatter" ref="qabstractaxis.html#tickLabelFormatter-prop"/>
+            <keyword name="setTickLabelsColor" id="QAbstractAxis::setTickLabelsColor" ref="qabstractaxis.html#tickLabelsColor-prop"/>
+            <keyword name="setTickSpacing" id="QAbstractAxis::setTickSpacing" ref="qabstractaxis.html#tickSpacing-prop"/>
+            <keyword name="setTicksAlignment" id="QAbstractAxis::setTicksAlignment" ref="qabstractaxis.html#ticksAlignment-prop"/>
+            <keyword name="setTicksCapStyle" id="QAbstractAxis::setTicksCapStyle" ref="qabstractaxis.html#ticksCapStyle-prop"/>
+            <keyword name="setTicksColor" id="QAbstractAxis::setTicksColor" ref="qabstractaxis.html#ticksColor-prop"/>
+            <keyword name="setTicksLength" id="QAbstractAxis::setTicksLength" ref="qabstractaxis.html#ticksLength-prop"/>
+            <keyword name="setTicksWidth" id="QAbstractAxis::setTicksWidth" ref="qabstractaxis.html#ticksWidth-prop"/>
+            <keyword name="setTimeAxis" id="QAbstractSeries::setTimeAxis" ref="qabstractseries.html#timeAxis-prop"/>
+            <keyword name="setTimeZoneIANA" id="QTimeAxis::setTimeZoneIANA" ref="qtimeaxis.html#timeZoneIANA-prop"/>
+            <keyword name="setTopColor" id="QAreaAppearance::setTopColor" ref="qareaappearance.html#topColor-prop"/>
+            <keyword name="setType" id="QDataResizeAnimation::setType" ref="qdataresizeanimation.html#type-prop"/>
+            <keyword name="setUpperIndex" id="QBandModelMapper::setUpperIndex" ref="qbandmodelmapper.html#upperIndex-prop"/>
+            <keyword name="setValueAxis" id="QAbstractSeries::setValueAxis" ref="qabstractseries.html#valueAxis-prop"/>
+            <keyword name="setValueIndex" id="QValueModelMapper::setValueIndex" ref="qvaluemodelmapper.html#valueIndex-prop"/>
+            <keyword name="setVerticalLinesColor" id="QGridLines::setVerticalLinesColor" ref="qgridlines.html#verticalLinesColor-prop"/>
+            <keyword name="setVerticalLinesWidth" id="QGridLines::setVerticalLinesWidth" ref="qgridlines.html#verticalLinesWidth-prop"/>
+            <keyword name="setVisibleDateTimeMax" id="QTimeAxis::setVisibleDateTimeMax" ref="qtimeaxis.html#visibleDateTimeMax-prop"/>
+            <keyword name="setVisibleDateTimeMin" id="QTimeAxis::setVisibleDateTimeMin" ref="qtimeaxis.html#visibleDateTimeMin-prop"/>
+            <keyword name="setVisibleDateTimeRange" id="TimeAxis::setVisibleDateTimeRange" ref="qml-qttimeseriescharts-timeaxis.html#setVisibleDateTimeRange-method"/>
+            <keyword name="setVisibleDateTimeRange" id="QTimeAxis::setVisibleDateTimeRange" ref="qtimeaxis.html#setVisibleDateTimeRange"/>
+            <keyword name="setVisibleLogicalMax" id="QAbstractAxis::setVisibleLogicalMax" ref="qabstractaxis.html#visibleLogicalMax-prop"/>
+            <keyword name="setVisibleLogicalMin" id="QAbstractAxis::setVisibleLogicalMin" ref="qabstractaxis.html#visibleLogicalMin-prop"/>
+            <keyword name="setVisibleLogicalRange" id="QAbstractAxis::setVisibleLogicalRange" ref="qabstractaxis.html#setVisibleLogicalRange"/>
+            <keyword name="setVisibleLogicalRange" id="AbstractAxis::setVisibleLogicalRange" ref="qml-qttimeseriescharts-abstractaxis.html#setVisibleLogicalRange-method"/>
+            <keyword name="setWickDownColor" id="QCandlestickAppearance::setWickDownColor" ref="qcandlestickappearance.html#wickDownColor-prop"/>
+            <keyword name="setWickUpColor" id="QCandlestickAppearance::setWickUpColor" ref="qcandlestickappearance.html#wickUpColor-prop"/>
+            <keyword name="setWidth" id="QStrokeConfiguration::setWidth" ref="qstrokeconfiguration.html#width-prop"/>
+            <keyword name="sideCount" id="NGons::sideCount" ref="qml-qttimeseriescharts-ngons.html#sideCount-prop"/>
+            <keyword name="sideCount" id="QNGons::sideCount" ref="qngons.html#sideCount-prop"/>
+            <keyword name="sideCount" id="QNGons::sideCount" ref="qngons.html#sideCount-prop"/>
+            <keyword name="sideCountChanged" id="ChartsAnimation::sideCountChanged" ref="qml-qttimeseriescharts-chartsanimation.html#sideCountChanged-signal"/>
+            <keyword name="sideCountChanged" id="QNGons::sideCountChanged" ref="qngons.html#sideCount-prop"/>
+            <keyword name="size" id="QAbstractModelMapper::size" ref="qabstractmodelmapper.html#size"/>
+            <keyword name="smoothColors" id="QLineAppearance::smoothColors" ref="qlineappearance.html#smoothColors-prop"/>
+            <keyword name="smoothColors" id="QLineAppearance::smoothColors" ref="qlineappearance.html#smoothColors-prop"/>
+            <keyword name="smoothColors" id="LineAppearance::smoothColors" ref="qml-qttimeseriescharts-lineappearance.html#smoothColors-prop"/>
+            <keyword name="smoothColorsChanged" id="QLineAppearance::smoothColorsChanged" ref="qlineappearance.html#smoothColors-prop"/>
+            <keyword name="smoothColorsChanged" id="LineAppearance::smoothColorsChanged" ref="qml-qttimeseriescharts-lineappearance.html#smoothColorsChanged-signal"/>
+            <keyword name="stepped" id="QLineAppearance::stepped" ref="qlineappearance.html#stepped-prop"/>
+            <keyword name="stepped" id="QLineAppearance::stepped" ref="qlineappearance.html#stepped-prop"/>
+            <keyword name="stepped" id="LineAppearance::stepped" ref="qml-qttimeseriescharts-lineappearance.html#stepped-prop"/>
+            <keyword name="steppedChanged" id="QLineAppearance::steppedChanged" ref="qlineappearance.html#stepped-prop"/>
+            <keyword name="steppedChanged" id="LineAppearance::steppedChanged" ref="qml-qttimeseriescharts-lineappearance.html#steppedChanged-signal"/>
+            <keyword name="strokeColor" id="QHistogramAppearance::strokeColor" ref="qhistogramappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="QHistogramAppearance::strokeColor" ref="qhistogramappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="QLineAppearance::strokeColor" ref="qlineappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="QLineAppearance::strokeColor" ref="qlineappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="HistogramAppearance::strokeColor" ref="qml-qttimeseriescharts-histogramappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="LineAppearance::strokeColor" ref="qml-qttimeseriescharts-lineappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="NGons::strokeColor" ref="qml-qttimeseriescharts-ngons.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="QNGons::strokeColor" ref="qngons.html#strokeColor-prop"/>
+            <keyword name="strokeColor" id="QNGons::strokeColor" ref="qngons.html#strokeColor-prop"/>
+            <keyword name="strokeColorChanged" id="QHistogramAppearance::strokeColorChanged" ref="qhistogramappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColorChanged" id="QLineAppearance::strokeColorChanged" ref="qlineappearance.html#strokeColor-prop"/>
+            <keyword name="strokeColorChanged" id="ChartsAnimation::strokeColorChanged" ref="qml-qttimeseriescharts-chartsanimation.html#strokeColorChanged-signal"/>
+            <keyword name="strokeColorChanged" id="HistogramAppearance::strokeColorChanged" ref="qml-qttimeseriescharts-histogramappearance.html#strokeColorChanged-signal"/>
+            <keyword name="strokeColorChanged" id="LineAppearance::strokeColorChanged" ref="qml-qttimeseriescharts-lineappearance.html#strokeColorChanged-signal"/>
+            <keyword name="strokeColorChanged" id="QNGons::strokeColorChanged" ref="qngons.html#strokeColor-prop"/>
+            <keyword name="strokeConfiguration" id="QAbstractStrokeAppearance::strokeConfiguration" ref="qabstractstrokeappearance.html#strokeConfiguration-prop"/>
+            <keyword name="strokeConfiguration" id="QAbstractStrokeAppearance::strokeConfiguration" ref="qabstractstrokeappearance.html#strokeConfiguration-prop"/>
+            <keyword name="strokeConfiguration" id="AbstractStrokeAppearance::strokeConfiguration" ref="qml-qttimeseriescharts-abstractstrokeappearance.html#strokeConfiguration-prop"/>
+            <keyword name="strokeConfiguration" id="NGons::strokeConfiguration" ref="qml-qttimeseriescharts-ngons.html#strokeConfiguration-prop"/>
+            <keyword name="strokeConfiguration" id="QNGons::strokeConfiguration" ref="qngons.html#strokeConfiguration-prop"/>
+            <keyword name="strokeConfiguration" id="QNGons::strokeConfiguration" ref="qngons.html#strokeConfiguration-prop"/>
+            <keyword name="strokeDownColor" id="QCandlestickAppearance::strokeDownColor" ref="qcandlestickappearance.html#strokeDownColor-prop"/>
+            <keyword name="strokeDownColor" id="QCandlestickAppearance::strokeDownColor" ref="qcandlestickappearance.html#strokeDownColor-prop"/>
+            <keyword name="strokeDownColor" id="CandlestickAppearance::strokeDownColor" ref="qml-qttimeseriescharts-candlestickappearance.html#strokeDownColor-prop"/>
+            <keyword name="strokeDownColorChanged" id="QCandlestickAppearance::strokeDownColorChanged" ref="qcandlestickappearance.html#strokeDownColor-prop"/>
+            <keyword name="strokeDownColorChanged" id="CandlestickAppearance::strokeDownColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#strokeDownColorChanged-signal"/>
+            <keyword name="strokeUpColor" id="QCandlestickAppearance::strokeUpColor" ref="qcandlestickappearance.html#strokeUpColor-prop"/>
+            <keyword name="strokeUpColor" id="QCandlestickAppearance::strokeUpColor" ref="qcandlestickappearance.html#strokeUpColor-prop"/>
+            <keyword name="strokeUpColor" id="CandlestickAppearance::strokeUpColor" ref="qml-qttimeseriescharts-candlestickappearance.html#strokeUpColor-prop"/>
+            <keyword name="strokeUpColorChanged" id="QCandlestickAppearance::strokeUpColorChanged" ref="qcandlestickappearance.html#strokeUpColor-prop"/>
+            <keyword name="strokeUpColorChanged" id="CandlestickAppearance::strokeUpColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#strokeUpColorChanged-signal"/>
+            <keyword name="strokeWidth" id="QHistogramAppearance::strokeWidth" ref="qhistogramappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="QHistogramAppearance::strokeWidth" ref="qhistogramappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="QLineAppearance::strokeWidth" ref="qlineappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="QLineAppearance::strokeWidth" ref="qlineappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="HistogramAppearance::strokeWidth" ref="qml-qttimeseriescharts-histogramappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="LineAppearance::strokeWidth" ref="qml-qttimeseriescharts-lineappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="NGons::strokeWidth" ref="qml-qttimeseriescharts-ngons.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="QNGons::strokeWidth" ref="qngons.html#strokeWidth-prop"/>
+            <keyword name="strokeWidth" id="QNGons::strokeWidth" ref="qngons.html#strokeWidth-prop"/>
+            <keyword name="strokeWidthChanged" id="QHistogramAppearance::strokeWidthChanged" ref="qhistogramappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidthChanged" id="QLineAppearance::strokeWidthChanged" ref="qlineappearance.html#strokeWidth-prop"/>
+            <keyword name="strokeWidthChanged" id="ChartsAnimation::strokeWidthChanged" ref="qml-qttimeseriescharts-chartsanimation.html#strokeWidthChanged-signal"/>
+            <keyword name="strokeWidthChanged" id="HistogramAppearance::strokeWidthChanged" ref="qml-qttimeseriescharts-histogramappearance.html#strokeWidthChanged-signal"/>
+            <keyword name="strokeWidthChanged" id="LineAppearance::strokeWidthChanged" ref="qml-qttimeseriescharts-lineappearance.html#strokeWidthChanged-signal"/>
+            <keyword name="strokeWidthChanged" id="QNGons::strokeWidthChanged" ref="qngons.html#strokeWidth-prop"/>
+            <keyword name="tickLabelFormatter" id="QAbstractAxis::tickLabelFormatter" ref="qabstractaxis.html#tickLabelFormatter-prop"/>
+            <keyword name="tickLabelFormatter" id="QAbstractAxis::tickLabelFormatter" ref="qabstractaxis.html#tickLabelFormatter-prop"/>
+            <keyword name="tickLabelFormatter" id="AbstractAxis::tickLabelFormatter" ref="qml-qttimeseriescharts-abstractaxis.html#tickLabelFormatter-prop"/>
+            <keyword name="tickLabelFormatter" id="AbstractAxis::tickLabelFormatter" ref="qml-qttimeseriescharts-abstractaxis.html#tickLabelFormatter-signal"/>
+            <keyword name="tickLabelFormatterChanged" id="QAbstractAxis::tickLabelFormatterChanged" ref="qabstractaxis.html#tickLabelFormatter-prop"/>
+            <keyword name="tickLabelsColor" id="QAbstractAxis::tickLabelsColor" ref="qabstractaxis.html#tickLabelsColor-prop"/>
+            <keyword name="tickLabelsColor" id="QAbstractAxis::tickLabelsColor" ref="qabstractaxis.html#tickLabelsColor-prop"/>
+            <keyword name="tickLabelsColor" id="AbstractAxis::tickLabelsColor" ref="qml-qttimeseriescharts-abstractaxis.html#tickLabelsColor-prop"/>
+            <keyword name="tickLabelsColorChanged" id="QAbstractAxis::tickLabelsColorChanged" ref="qabstractaxis.html#tickLabelsColor-prop"/>
+            <keyword name="tickLabelsColorChanged" id="AbstractAxis::tickLabelsColorChanged" ref="qml-qttimeseriescharts-abstractaxis.html#tickLabelsColorChanged-signal"/>
+            <keyword name="tickSpacing" id="QAbstractAxis::tickSpacing" ref="qabstractaxis.html#tickSpacing-prop"/>
+            <keyword name="tickSpacing" id="QAbstractAxis::tickSpacing" ref="qabstractaxis.html#tickSpacing-prop"/>
+            <keyword name="tickSpacing" id="AbstractAxis::tickSpacing" ref="qml-qttimeseriescharts-abstractaxis.html#tickSpacing-prop"/>
+            <keyword name="tickSpacingChanged" id="QAbstractAxis::tickSpacingChanged" ref="qabstractaxis.html#tickSpacing-prop"/>
+            <keyword name="tickSpacingChanged" id="AbstractAxis::tickSpacingChanged" ref="qml-qttimeseriescharts-abstractaxis.html#tickSpacingChanged-signal"/>
+            <keyword name="ticksAlignment" id="QAbstractAxis::ticksAlignment" ref="qabstractaxis.html#ticksAlignment-prop"/>
+            <keyword name="ticksAlignment" id="QAbstractAxis::ticksAlignment" ref="qabstractaxis.html#ticksAlignment-prop"/>
+            <keyword name="ticksAlignment" id="AbstractAxis::ticksAlignment" ref="qml-qttimeseriescharts-abstractaxis.html#ticksAlignment-prop"/>
+            <keyword name="ticksAlignmentChanged" id="QAbstractAxis::ticksAlignmentChanged" ref="qabstractaxis.html#ticksAlignment-prop"/>
+            <keyword name="ticksAlignmentChanged" id="AbstractAxis::ticksAlignmentChanged" ref="qml-qttimeseriescharts-abstractaxis.html#ticksAlignmentChanged-signal"/>
+            <keyword name="ticksCapStyle" id="QAbstractAxis::ticksCapStyle" ref="qabstractaxis.html#ticksCapStyle-prop"/>
+            <keyword name="ticksCapStyle" id="QAbstractAxis::ticksCapStyle" ref="qabstractaxis.html#ticksCapStyle-prop"/>
+            <keyword name="ticksCapStyle" id="AbstractAxis::ticksCapStyle" ref="qml-qttimeseriescharts-abstractaxis.html#ticksCapStyle-prop"/>
+            <keyword name="ticksCapStyleChanged" id="AbstractAxis::ticksCapStyleChanged" ref="qml-qttimeseriescharts-abstractaxis.html#ticksCapStyleChanged-signal"/>
+            <keyword name="ticksColor" id="QAbstractAxis::ticksColor" ref="qabstractaxis.html#ticksColor-prop"/>
+            <keyword name="ticksColor" id="QAbstractAxis::ticksColor" ref="qabstractaxis.html#ticksColor-prop"/>
+            <keyword name="ticksColor" id="AbstractAxis::ticksColor" ref="qml-qttimeseriescharts-abstractaxis.html#ticksColor-prop"/>
+            <keyword name="ticksColorChanged" id="QAbstractAxis::ticksColorChanged" ref="qabstractaxis.html#ticksColor-prop"/>
+            <keyword name="ticksColorChanged" id="AbstractAxis::ticksColorChanged" ref="qml-qttimeseriescharts-abstractaxis.html#ticksColorChanged-signal"/>
+            <keyword name="ticksLength" id="QAbstractAxis::ticksLength" ref="qabstractaxis.html#ticksLength-prop"/>
+            <keyword name="ticksLength" id="QAbstractAxis::ticksLength" ref="qabstractaxis.html#ticksLength-prop"/>
+            <keyword name="ticksLength" id="AbstractAxis::ticksLength" ref="qml-qttimeseriescharts-abstractaxis.html#ticksLength-prop"/>
+            <keyword name="ticksLengthChanged" id="QAbstractAxis::ticksLengthChanged" ref="qabstractaxis.html#ticksLength-prop"/>
+            <keyword name="ticksLengthChanged" id="AbstractAxis::ticksLengthChanged" ref="qml-qttimeseriescharts-abstractaxis.html#ticksLengthChanged-signal"/>
+            <keyword name="ticksWidth" id="QAbstractAxis::ticksWidth" ref="qabstractaxis.html#ticksWidth-prop"/>
+            <keyword name="ticksWidth" id="QAbstractAxis::ticksWidth" ref="qabstractaxis.html#ticksWidth-prop"/>
+            <keyword name="ticksWidth" id="AbstractAxis::ticksWidth" ref="qml-qttimeseriescharts-abstractaxis.html#ticksWidth-prop"/>
+            <keyword name="ticksWidthChanged" id="QAbstractAxis::ticksWidthChanged" ref="qabstractaxis.html#ticksWidth-prop"/>
+            <keyword name="ticksWidthChanged" id="AbstractAxis::ticksWidthChanged" ref="qml-qttimeseriescharts-abstractaxis.html#ticksWidthChanged-signal"/>
+            <keyword name="timeAxis" id="QAbstractSeries::timeAxis" ref="qabstractseries.html#timeAxis-prop"/>
+            <keyword name="timeAxis" id="QAbstractSeries::timeAxis" ref="qabstractseries.html#timeAxis-prop"/>
+            <keyword name="timeAxis" id="AbstractSeries::timeAxis" ref="qml-qttimeseriescharts-abstractseries.html#timeAxis-prop"/>
+            <keyword name="timeAxisChanged" id="QAbstractSeries::timeAxisChanged" ref="qabstractseries.html#timeAxis-prop"/>
+            <keyword name="timeAxisChanged" id="AbstractSeries::timeAxisChanged" ref="qml-qttimeseriescharts-abstractseries.html#timeAxisChanged-signal"/>
+            <keyword name="timeIndexToIndex" id="QAbstractSeries::timeIndexToIndex" ref="qabstractseries.html#timeIndexToIndex"/>
+            <keyword name="timeIndexToIndex" id="AbstractSeries::timeIndexToIndex" ref="qml-qttimeseriescharts-abstractseries.html#timeIndexToIndex-method"/>
+            <keyword name="timeZoneIANA" id="TimeAxis::timeZoneIANA" ref="qml-qttimeseriescharts-timeaxis.html#timeZoneIANA-prop"/>
+            <keyword name="timeZoneIANA" id="QTimeAxis::timeZoneIANA" ref="qtimeaxis.html#timeZoneIANA-prop"/>
+            <keyword name="timeZoneIANA" id="QTimeAxis::timeZoneIANA" ref="qtimeaxis.html#timeZoneIANA-prop"/>
+            <keyword name="timeZoneIANAChanged" id="TimeAxis::timeZoneIANAChanged" ref="qml-qttimeseriescharts-timeaxis.html#timeZoneIANAChanged-signal"/>
+            <keyword name="timeZoneIANAChanged" id="QTimeAxis::timeZoneIANAChanged" ref="qtimeaxis.html#timeZoneIANA-prop"/>
+            <keyword name="topColor" id="QAreaAppearance::topColor" ref="qareaappearance.html#topColor-prop"/>
+            <keyword name="topColor" id="QAreaAppearance::topColor" ref="qareaappearance.html#topColor-prop"/>
+            <keyword name="topColor" id="AreaAppearance::topColor" ref="qml-qttimeseriescharts-areaappearance.html#topColor-prop"/>
+            <keyword name="topColorChanged" id="QAreaAppearance::topColorChanged" ref="qareaappearance.html#topColor-prop"/>
+            <keyword name="topColorChanged" id="AreaAppearance::topColorChanged" ref="qml-qttimeseriescharts-areaappearance.html#topColorChanged-signal"/>
+            <keyword name="type" id="QDataResizeAnimation::type" ref="qdataresizeanimation.html#type-prop"/>
+            <keyword name="type" id="QDataResizeAnimation::type" ref="qdataresizeanimation.html#type-prop"/>
+            <keyword name="type" id="DataResizeAnimation::type" ref="qml-qttimeseriescharts-dataresizeanimation.html#type-prop"/>
+            <keyword name="typeChanged" id="QDataResizeAnimation::typeChanged" ref="qdataresizeanimation.html#type-prop"/>
+            <keyword name="upper" id="QBandModelMapper::upper" ref="qbandmodelmapper.html#upper"/>
+            <keyword name="upperIndex" id="QBandModelMapper::upperIndex" ref="qbandmodelmapper.html#upperIndex-prop"/>
+            <keyword name="upperIndex" id="QBandModelMapper::upperIndex" ref="qbandmodelmapper.html#upperIndex-prop"/>
+            <keyword name="upperIndex" id="BandModelMapper::upperIndex" ref="qml-qttimeseriescharts-bandmodelmapper.html#upperIndex-prop"/>
+            <keyword name="upperIndexChanged" id="QBandModelMapper::upperIndexChanged" ref="qbandmodelmapper.html#upperIndex-prop"/>
+            <keyword name="upperIndexChanged" id="BandModelMapper::upperIndexChanged" ref="qml-qttimeseriescharts-bandmodelmapper.html#upperIndexChanged-signal"/>
+            <keyword name="value" id="QBandModelMapper::value" ref="qbandmodelmapper.html#value"/>
+            <keyword name="value" id="QOhlcModelMapper::value" ref="qohlcmodelmapper.html#value"/>
+            <keyword name="value" id="QValueModelMapper::value" ref="qvaluemodelmapper.html#value"/>
+            <keyword name="valueAxis" id="QAbstractSeries::valueAxis" ref="qabstractseries.html#valueAxis-prop"/>
+            <keyword name="valueAxis" id="QAbstractSeries::valueAxis" ref="qabstractseries.html#valueAxis-prop"/>
+            <keyword name="valueAxis" id="AbstractSeries::valueAxis" ref="qml-qttimeseriescharts-abstractseries.html#valueAxis-prop"/>
+            <keyword name="valueAxisChanged" id="QAbstractSeries::valueAxisChanged" ref="qabstractseries.html#valueAxis-prop"/>
+            <keyword name="valueAxisChanged" id="AbstractSeries::valueAxisChanged" ref="qml-qttimeseriescharts-abstractseries.html#valueAxisChanged-signal"/>
+            <keyword name="valueChanged" id="ChartsAbstractAnimation::valueChanged" ref="qml-qttimeseriescharts-chartsabstractanimation.html#valueChanged-signal"/>
+            <keyword name="valueIndex" id="ValueModelMapper::valueIndex" ref="qml-qttimeseriescharts-valuemodelmapper.html#valueIndex-prop"/>
+            <keyword name="valueIndex" id="QValueModelMapper::valueIndex" ref="qvaluemodelmapper.html#valueIndex-prop"/>
+            <keyword name="valueIndex" id="QValueModelMapper::valueIndex" ref="qvaluemodelmapper.html#valueIndex-prop"/>
+            <keyword name="valueIndexChanged" id="ValueModelMapper::valueIndexChanged" ref="qml-qttimeseriescharts-valuemodelmapper.html#valueIndexChanged-signal"/>
+            <keyword name="valueIndexChanged" id="QValueModelMapper::valueIndexChanged" ref="qvaluemodelmapper.html#valueIndex-prop"/>
+            <keyword name="valueModelMapper" id="QValueSeries::valueModelMapper" ref="qvalueseries.html#modelMapper-prop"/>
+            <keyword name="valueToLogical" id="QAbstractSeries::valueToLogical" ref="qabstractseries.html#valueToLogical"/>
+            <keyword name="valueToLogical" id="AbstractSeries::valueToLogical" ref="qml-qttimeseriescharts-abstractseries.html#valueToLogical-method"/>
+            <keyword name="verticalLinesColor" id="QGridLines::verticalLinesColor" ref="qgridlines.html#verticalLinesColor-prop"/>
+            <keyword name="verticalLinesColor" id="QGridLines::verticalLinesColor" ref="qgridlines.html#verticalLinesColor-prop"/>
+            <keyword name="verticalLinesColor" id="GridLines::verticalLinesColor" ref="qml-qttimeseriescharts-gridlines.html#verticalLinesColor-prop"/>
+            <keyword name="verticalLinesColorChanged" id="QGridLines::verticalLinesColorChanged" ref="qgridlines.html#verticalLinesColor-prop"/>
+            <keyword name="verticalLinesColorChanged" id="ChartsAnimation::verticalLinesColorChanged" ref="qml-qttimeseriescharts-chartsanimation.html#verticalLinesColorChanged-signal"/>
+            <keyword name="verticalLinesWidth" id="QGridLines::verticalLinesWidth" ref="qgridlines.html#verticalLinesWidth-prop"/>
+            <keyword name="verticalLinesWidth" id="QGridLines::verticalLinesWidth" ref="qgridlines.html#verticalLinesWidth-prop"/>
+            <keyword name="verticalLinesWidth" id="GridLines::verticalLinesWidth" ref="qml-qttimeseriescharts-gridlines.html#verticalLinesWidth-prop"/>
+            <keyword name="verticalLinesWidthChanged" id="QGridLines::verticalLinesWidthChanged" ref="qgridlines.html#verticalLinesWidth-prop"/>
+            <keyword name="verticalLinesWidthChanged" id="ChartsAnimation::verticalLinesWidthChanged" ref="qml-qttimeseriescharts-chartsanimation.html#verticalLinesWidthChanged-signal"/>
+            <keyword name="visibleDateTimeMax" id="TimeAxis::visibleDateTimeMax" ref="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMax-prop"/>
+            <keyword name="visibleDateTimeMax" id="QTimeAxis::visibleDateTimeMax" ref="qtimeaxis.html#visibleDateTimeMax-prop"/>
+            <keyword name="visibleDateTimeMax" id="QTimeAxis::visibleDateTimeMax" ref="qtimeaxis.html#visibleDateTimeMax-prop"/>
+            <keyword name="visibleDateTimeMaxChanged" id="TimeAxis::visibleDateTimeMaxChanged" ref="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMaxChanged-signal"/>
+            <keyword name="visibleDateTimeMaxChanged" id="QTimeAxis::visibleDateTimeMaxChanged" ref="qtimeaxis.html#visibleDateTimeMax-prop"/>
+            <keyword name="visibleDateTimeMin" id="TimeAxis::visibleDateTimeMin" ref="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMin-prop"/>
+            <keyword name="visibleDateTimeMin" id="QTimeAxis::visibleDateTimeMin" ref="qtimeaxis.html#visibleDateTimeMin-prop"/>
+            <keyword name="visibleDateTimeMin" id="QTimeAxis::visibleDateTimeMin" ref="qtimeaxis.html#visibleDateTimeMin-prop"/>
+            <keyword name="visibleDateTimeMinChanged" id="TimeAxis::visibleDateTimeMinChanged" ref="qml-qttimeseriescharts-timeaxis.html#visibleDateTimeMinChanged-signal"/>
+            <keyword name="visibleDateTimeMinChanged" id="QTimeAxis::visibleDateTimeMinChanged" ref="qtimeaxis.html#visibleDateTimeMin-prop"/>
+            <keyword name="visibleLogicalMax" id="QAbstractAxis::visibleLogicalMax" ref="qabstractaxis.html#visibleLogicalMax-prop"/>
+            <keyword name="visibleLogicalMaxChanged" id="QAbstractAxis::visibleLogicalMaxChanged" ref="qabstractaxis.html#visibleLogicalMax-prop"/>
+            <keyword name="visibleLogicalMaxChanged" id="AbstractAxis::visibleLogicalMaxChanged" ref="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMaxChanged-signal"/>
+            <keyword name="visibleLogicalMin" id="QAbstractAxis::visibleLogicalMin" ref="qabstractaxis.html#visibleLogicalMin-prop"/>
+            <keyword name="visibleLogicalMin" id="QAbstractAxis::visibleLogicalMin" ref="qabstractaxis.html#visibleLogicalMin-prop"/>
+            <keyword name="visibleLogicalMin" id="AbstractAxis::visibleLogicalMin" ref="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMin-prop"/>
+            <keyword name="visibleLogicalMinChanged" id="QAbstractAxis::visibleLogicalMinChanged" ref="qabstractaxis.html#visibleLogicalMin-prop"/>
+            <keyword name="visibleLogicalMinChanged" id="AbstractAxis::visibleLogicalMinChanged" ref="qml-qttimeseriescharts-abstractaxis.html#visibleLogicalMinChanged-signal"/>
+            <keyword name="wickDownColor" id="QCandlestickAppearance::wickDownColor" ref="qcandlestickappearance.html#wickDownColor-prop"/>
+            <keyword name="wickDownColor" id="QCandlestickAppearance::wickDownColor" ref="qcandlestickappearance.html#wickDownColor-prop"/>
+            <keyword name="wickDownColor" id="CandlestickAppearance::wickDownColor" ref="qml-qttimeseriescharts-candlestickappearance.html#wickDownColor-prop"/>
+            <keyword name="wickDownColorChanged" id="QCandlestickAppearance::wickDownColorChanged" ref="qcandlestickappearance.html#wickDownColor-prop"/>
+            <keyword name="wickDownColorChanged" id="CandlestickAppearance::wickDownColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#wickDownColorChanged-signal"/>
+            <keyword name="wickStrokeConfiguration" id="QCandlestickAppearance::wickStrokeConfiguration" ref="qcandlestickappearance.html#wickStrokeConfiguration-prop"/>
+            <keyword name="wickStrokeConfiguration" id="QCandlestickAppearance::wickStrokeConfiguration" ref="qcandlestickappearance.html#wickStrokeConfiguration-prop"/>
+            <keyword name="wickStrokeConfiguration" id="CandlestickAppearance::wickStrokeConfiguration" ref="qml-qttimeseriescharts-candlestickappearance.html#wickStrokeConfiguration-prop"/>
+            <keyword name="wickUpColor" id="QCandlestickAppearance::wickUpColor" ref="qcandlestickappearance.html#wickUpColor-prop"/>
+            <keyword name="wickUpColor" id="QCandlestickAppearance::wickUpColor" ref="qcandlestickappearance.html#wickUpColor-prop"/>
+            <keyword name="wickUpColor" id="CandlestickAppearance::wickUpColor" ref="qml-qttimeseriescharts-candlestickappearance.html#wickUpColor-prop"/>
+            <keyword name="wickUpColorChanged" id="QCandlestickAppearance::wickUpColorChanged" ref="qcandlestickappearance.html#wickUpColor-prop"/>
+            <keyword name="wickUpColorChanged" id="CandlestickAppearance::wickUpColorChanged" ref="qml-qttimeseriescharts-candlestickappearance.html#wickUpColorChanged-signal"/>
+            <keyword name="width" id="StrokeConfiguration::width" ref="qml-qttimeseriescharts-strokeconfiguration.html#width-prop"/>
+            <keyword name="width" id="QStrokeConfiguration::width" ref="qstrokeconfiguration.html#width-prop"/>
+            <keyword name="width" id="QStrokeConfiguration::width" ref="qstrokeconfiguration.html#width-prop"/>
+            <keyword name="widthChanged" id="StrokeConfiguration::widthChanged" ref="qml-qttimeseriescharts-strokeconfiguration.html#widthChanged-signal"/>
+            <keyword name="widthChanged" id="QStrokeConfiguration::widthChanged" ref="qstrokeconfiguration.html#width-prop"/>
+            <keyword name="zoom" id="QAbstractAxis::zoom" ref="qabstractaxis.html#zoom"/>
+            <keyword name="zoom" id="AbstractAxis::zoom" ref="qml-qttimeseriescharts-abstractaxis.html#zoom-method"/>
+        </keywords>
+        <files>
+            <file>cmake.html</file>
+            <file>images/arrow_bc.png</file>
+            <file>images/bgrContent.png</file>
+            <file>images/blackfriars.png</file>
+            <file>images/btn_next.png</file>
+            <file>images/btn_prev.png</file>
+            <file>images/bullet_dn.png</file>
+            <file>images/bullet_sq.png</file>
+            <file>images/charts-linearea.png</file>
+            <file>images/charts-trading.png</file>
+            <file>images/examples-l1.png</file>
+            <file>images/examples-l2.png</file>
+            <file>images/examples-o1.png</file>
+            <file>images/examples-o2.png</file>
+            <file>images/examples-r1.png</file>
+            <file>images/examples-r2.png</file>
+            <file>images/examples-r3.png</file>
+            <file>images/examples-r4.png</file>
+            <file>images/home.png</file>
+            <file>images/ico_out.png</file>
+            <file>images/logo.png</file>
+            <file>images/qtimeseriescharts.png</file>
+            <file>index.html</file>
+            <file>qabstractaxis-members.html</file>
+            <file>qabstractaxis.html</file>
+            <file>qabstractmodelmapper-members.html</file>
+            <file>qabstractmodelmapper.html</file>
+            <file>qabstractrenderable-members.html</file>
+            <file>qabstractrenderable.html</file>
+            <file>qabstractseries-members.html</file>
+            <file>qabstractseries.html</file>
+            <file>qabstractstrokeappearance-members.html</file>
+            <file>qabstractstrokeappearance.html</file>
+            <file>qareaappearance-members.html</file>
+            <file>qareaappearance.html</file>
+            <file>qautoscale-members.html</file>
+            <file>qautoscale.html</file>
+            <file>qbandmodelmapper-members.html</file>
+            <file>qbandmodelmapper.html</file>
+            <file>qbandseries-members.html</file>
+            <file>qbandseries.html</file>
+            <file>qcandlestickappearance-members.html</file>
+            <file>qcandlestickappearance.html</file>
+            <file>qchartsabstractanimation-members.html</file>
+            <file>qchartsabstractanimation.html</file>
+            <file>qchartsanimation-members.html</file>
+            <file>qchartsanimation.html</file>
+            <file>qchartsanimationinout-members.html</file>
+            <file>qchartsanimationinout.html</file>
+            <file>qcolormodelmapper-members.html</file>
+            <file>qcolormodelmapper.html</file>
+            <file>qcolorseries-members.html</file>
+            <file>qcolorseries.html</file>
+            <file>qconstantline-members.html</file>
+            <file>qconstantline.html</file>
+            <file>qdataresizeanimation-members.html</file>
+            <file>qdataresizeanimation.html</file>
+            <file>qgridlines-members.html</file>
+            <file>qgridlines.html</file>
+            <file>qhistogramappearance-members.html</file>
+            <file>qhistogramappearance.html</file>
+            <file>qlineappearance-members.html</file>
+            <file>qlineappearance.html</file>
+            <file>qmake.html</file>
+            <file>qml-qttimeseriescharts-abstractaxis-members.html</file>
+            <file>qml-qttimeseriescharts-abstractaxis.html</file>
+            <file>qml-qttimeseriescharts-abstractmodelmapper-members.html</file>
+            <file>qml-qttimeseriescharts-abstractmodelmapper.html</file>
+            <file>qml-qttimeseriescharts-abstractrenderable-members.html</file>
+            <file>qml-qttimeseriescharts-abstractrenderable.html</file>
+            <file>qml-qttimeseriescharts-abstractseries-members.html</file>
+            <file>qml-qttimeseriescharts-abstractseries.html</file>
+            <file>qml-qttimeseriescharts-abstractstrokeappearance-members.html</file>
+            <file>qml-qttimeseriescharts-abstractstrokeappearance.html</file>
+            <file>qml-qttimeseriescharts-areaappearance-members.html</file>
+            <file>qml-qttimeseriescharts-areaappearance.html</file>
+            <file>qml-qttimeseriescharts-autoscale-members.html</file>
+            <file>qml-qttimeseriescharts-autoscale.html</file>
+            <file>qml-qttimeseriescharts-bandmodelmapper-members.html</file>
+            <file>qml-qttimeseriescharts-bandmodelmapper.html</file>
+            <file>qml-qttimeseriescharts-bandseries-members.html</file>
+            <file>qml-qttimeseriescharts-bandseries.html</file>
+            <file>qml-qttimeseriescharts-candlestickappearance-members.html</file>
+            <file>qml-qttimeseriescharts-candlestickappearance.html</file>
+            <file>qml-qttimeseriescharts-chartsabstractanimation-members.html</file>
+            <file>qml-qttimeseriescharts-chartsabstractanimation.html</file>
+            <file>qml-qttimeseriescharts-chartsanimation-members.html</file>
+            <file>qml-qttimeseriescharts-chartsanimation.html</file>
+            <file>qml-qttimeseriescharts-chartsanimationinout-members.html</file>
+            <file>qml-qttimeseriescharts-chartsanimationinout.html</file>
+            <file>qml-qttimeseriescharts-colormodelmapper-members.html</file>
+            <file>qml-qttimeseriescharts-colormodelmapper.html</file>
+            <file>qml-qttimeseriescharts-colorseries-members.html</file>
+            <file>qml-qttimeseriescharts-colorseries.html</file>
+            <file>qml-qttimeseriescharts-constantline-members.html</file>
+            <file>qml-qttimeseriescharts-constantline.html</file>
+            <file>qml-qttimeseriescharts-dataresizeanimation-members.html</file>
+            <file>qml-qttimeseriescharts-dataresizeanimation.html</file>
+            <file>qml-qttimeseriescharts-gridlines-members.html</file>
+            <file>qml-qttimeseriescharts-gridlines.html</file>
+            <file>qml-qttimeseriescharts-histogramappearance-members.html</file>
+            <file>qml-qttimeseriescharts-histogramappearance.html</file>
+            <file>qml-qttimeseriescharts-lineappearance-members.html</file>
+            <file>qml-qttimeseriescharts-lineappearance.html</file>
+            <file>qml-qttimeseriescharts-ngons-members.html</file>
+            <file>qml-qttimeseriescharts-ngons.html</file>
+            <file>qml-qttimeseriescharts-ohlcmodelmapper-members.html</file>
+            <file>qml-qttimeseriescharts-ohlcmodelmapper.html</file>
+            <file>qml-qttimeseriescharts-ohlcseries-members.html</file>
+            <file>qml-qttimeseriescharts-ohlcseries.html</file>
+            <file>qml-qttimeseriescharts-simpletablemodel-members.html</file>
+            <file>qml-qttimeseriescharts-simpletablemodel.html</file>
+            <file>qml-qttimeseriescharts-strokeconfiguration-members.html</file>
+            <file>qml-qttimeseriescharts-strokeconfiguration.html</file>
+            <file>qml-qttimeseriescharts-timeaxis-members.html</file>
+            <file>qml-qttimeseriescharts-timeaxis.html</file>
+            <file>qml-qttimeseriescharts-valueaxis-members.html</file>
+            <file>qml-qttimeseriescharts-valueaxis.html</file>
+            <file>qml-qttimeseriescharts-valuemodelmapper-members.html</file>
+            <file>qml-qttimeseriescharts-valuemodelmapper.html</file>
+            <file>qml-qttimeseriescharts-valueseries-members.html</file>
+            <file>qml-qttimeseriescharts-valueseries.html</file>
+            <file>qngons-members.html</file>
+            <file>qngons.html</file>
+            <file>qohlcmodelmapper-members.html</file>
+            <file>qohlcmodelmapper.html</file>
+            <file>qohlcseries-members.html</file>
+            <file>qohlcseries.html</file>
+            <file>qsimpletablemodel-members.html</file>
+            <file>qsimpletablemodel.html</file>
+            <file>qstrokeconfiguration-members.html</file>
+            <file>qstrokeconfiguration.html</file>
+            <file>qtimeaxis-members.html</file>
+            <file>qtimeaxis.html</file>
+            <file>qttimeseriescharts-examples.html</file>
+            <file>qttimeseriescharts-module.html</file>
+            <file>qttimeseriescharts-qmlmodule.html</file>
+            <file>qttimeseriescharts-toc.html</file>
+            <file>qvalueaxis-members.html</file>
+            <file>qvalueaxis.html</file>
+            <file>qvaluemodelmapper-members.html</file>
+            <file>qvaluemodelmapper.html</file>
+            <file>qvalueseries-members.html</file>
+            <file>qvalueseries.html</file>
+            <file>style/offline-dark.css</file>
+            <file>style/offline-simple.css</file>
+            <file>style/offline.css</file>
+            <file>style/tech_preview.svg</file>
+        </files>
+    </filterSection>
+</QtHelpProject>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- appearances.cpp -->
+  <meta name="description" content="Configures area appearance for series.">
+  <title>AreaAppearance QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AreaAppearance</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AreaAppearance QML Type</h1>
+<!-- $$$AreaAppearance-brief -->
+<p>Configures area appearance for series. <a href="#details">More...</a></p>
+<!-- @@@AreaAppearance -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qareaappearance.html" translate="no">QAreaAppearance</a></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> Inherits:</td><td class="memItemRight bottomAlign"> <p><a href="qml-qttimeseriescharts-lineappearance.html" translate="no">LineAppearance</a></p>
+</td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-areaappearance-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#baseColor-prop" translate="no">baseColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomBaseColor-prop" translate="no">bottomBaseColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomColor-prop" translate="no">bottomColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomStrokeColor-prop" translate="no">bottomStrokeColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#drawFill-prop" translate="no">drawFill</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a></b> : color</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#baseColorChanged-signal" translate="no">baseColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#baseValueChanged-signal" translate="no">baseValueChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomBaseColorChanged-signal" translate="no">bottomBaseColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomColorChanged-signal" translate="no">bottomColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#bottomStrokeColorChanged-signal" translate="no">bottomStrokeColorChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#drawFillChanged-signal" translate="no">drawFillChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-areaappearance.html#topColorChanged-signal" translate="no">topColorChanged</a></b>()</li>
+</ul>
+<!-- $$$AreaAppearance-description -->
+<h2 id="details">Detailed Description</h2>
+<p>This type can not be instantiated directly. It is used as a property to configure area appearance of series.</p>
+<!-- @@@AreaAppearance -->
+<h2>Property Documentation</h2>
+<!-- $$$baseColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">baseColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The gradient color of the area above the base line.</p>
+<p>Specifies the gradient color of the area above the base line.</p>
+<p>The default value is <code translate="no">#65ad05bb</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+</div></div><!-- @@@baseColor -->
+<br/>
+<!-- $$$baseValue -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseValue-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">baseValue</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The base value of the area.</p>
+<p>Specifies the base value of the chart in the logical units of the <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>, it defines the location of the base line that splits area at the top and bottom parts. If it is not a finite value, the base line is located at the bottom of the chart.</p>
+<p>The default value is <code translate="no">NaN</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a>.</p>
+</div></div><!-- @@@baseValue -->
+<br/>
+<!-- $$$bottomBaseColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomBaseColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bottomBaseColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The gradient color of the area below the base line.</p>
+<p>Specifies the gradient color of the area below the base line.</p>
+<p>The default value is <code translate="no">#49eb34bb</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+</div></div><!-- @@@bottomBaseColor -->
+<br/>
+<!-- $$$bottomColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bottomColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The bottom gradient color of the area.</p>
+<p>Specifies of the bottom gradient color of the area.</p>
+<p>The default value is <code translate="no">#eb345f</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+</div></div><!-- @@@bottomColor -->
+<br/>
+<!-- $$$bottomStrokeColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomStrokeColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">bottomStrokeColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The color of the stroke under the base line.</p>
+<p>Specifies the bottom stroke color.</p>
+<p>The default value is <code translate="no">#ff0000</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#topColor-prop" translate="no">topColor</a> and <a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+</div></div><!-- @@@bottomStrokeColor -->
+<br/>
+<!-- $$$drawFill -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawFill-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">drawFill</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables fill rendering.</p>
+<p>If this property is set to <code translate="no">false</code>, the fill is not rendered.</p>
+<p>The default value is <code translate="no">true</code> .</p>
+</div></div><!-- @@@drawFill -->
+<br/>
+<!-- $$$topColor -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="topColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">topColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The top gradient color of the area.</p>
+<p>Specifies of top gradient color. The area has a base line property, the base line can be at the bottom of the chart or somewhere in the middle. If it is in the middle, the area consist of the part above the base line and the part below the base line. The color properties define the gradients and stroke colors of those parts. If <a href="qml-qttimeseriescharts-colorseries.html" translate="no">ColorSeries</a> have their own color data, the area is rendered using the series data.</p>
+<p>The default value is <code translate="no">#504ef2</code> .</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-areaappearance.html#baseValue-prop" translate="no">baseValue</a>.</p>
+</div></div><!-- @@@topColor -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$baseColorChanged[overload1]$$$baseColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">baseColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the base color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBaseColorChanged</code>.</p>
+</div></div></div><!-- @@@baseColorChanged -->
+<br/>
+<!-- $$$baseValueChanged[overload1]$$$baseValueChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="baseValueChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">baseValueChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the base value changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBaseValueChanged</code>.</p>
+</div></div></div><!-- @@@baseValueChanged -->
+<br/>
+<!-- $$$bottomBaseColorChanged[overload1]$$$bottomBaseColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomBaseColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bottomBaseColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bottom base color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBottomBaseColorChanged</code>.</p>
+</div></div></div><!-- @@@bottomBaseColorChanged -->
+<br/>
+<!-- $$$bottomColorChanged[overload1]$$$bottomColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bottomColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bottom color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBottomColorChanged</code>.</p>
+</div></div></div><!-- @@@bottomColorChanged -->
+<br/>
+<!-- $$$bottomStrokeColorChanged[overload1]$$$bottomStrokeColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="bottomStrokeColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">bottomStrokeColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bottom stroke color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onBottomStrokeColorChanged</code>.</p>
+</div></div></div><!-- @@@bottomStrokeColorChanged -->
+<br/>
+<!-- $$$drawFillChanged[overload1]$$$drawFillChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="drawFillChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">drawFillChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of <a href="qml-qttimeseriescharts-areaappearance.html#drawFill-prop" translate="no">drawFill</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDrawFillChanged</code>.</p>
+</div></div></div><!-- @@@drawFillChanged -->
+<br/>
+<!-- $$$topColorChanged[overload1]$$$topColorChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="topColorChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">topColorChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the top color changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTopColorChanged</code>.</p>
+</div></div></div><!-- @@@topColorChanged -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>

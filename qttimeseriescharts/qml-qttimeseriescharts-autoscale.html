@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- qvalueaxis.cpp -->
+  <meta name="description" content="Configues autoscale properties of a value axis.">
+  <title>AutoScale QML Type | Qt Time Series Charts | Qt 6.10.3</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+<link rel="stylesheet" type="text/css" href="style/offline-dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" type="text/css" href="style/fonts.css"/>
+<link rel="stylesheet" type="text/css" href="style/module.css"/>
+<link rel="stylesheet" type="text/css" href="style/content.css"/>
+<link rel="icon" href="images/favicon.svg"></head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt 6.10.3</a></li>
+<li><a href="index.html">Qt Time Series Charts</a></li>
+<li><a href="qttimeseriescharts-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AutoScale</li>
+<li id="buildversion"><a href="index.html">Qt Time Series Charts | GPLv3</a></li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AutoScale QML Type</h1>
+<!-- $$$AutoScale-brief -->
+<p>Configues autoscale properties of a value axis. <a href="#details">More...</a></p>
+<!-- @@@AutoScale -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import QtTimeSeriesCharts</code></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> In C++:</td><td class="memItemRight bottomAlign"> <a href="qautoscale.html" translate="no">QAutoScale</a></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-qttimeseriescharts-autoscale-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#animation-prop" translate="no">animation</a></b> : ChartsAnimation</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#enabled-prop" translate="no">enabled</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#marginBottom-prop" translate="no">marginBottom</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#marginTop-prop" translate="no">marginTop</a></b> : real</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#animationChanged-signal" translate="no">animationChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#enabledChanged-signal" translate="no">enabledChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#marginBottomChanged-signal" translate="no">marginBottomChanged</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-qttimeseriescharts-autoscale.html#marginTopChanged-signal" translate="no">marginTopChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-qttimeseriescharts-autoscale.html#scale-method" translate="no">scale</a></b>(bool <i>animate</i>)</li>
+</ul>
+<!-- $$$AutoScale-description -->
+<h2 id="details">Detailed Description</h2>
+<p>If enabled scales the axis in order to fit vertically all connected series in the visible range according to the properties configured in this type.</p>
+<p>This type can not be instantiated directly, it is used as a property of <a href="qml-qttimeseriescharts-valueaxis.html" translate="no">ValueAxis</a>.</p>
+<!-- @@@AutoScale -->
+<h2>Property Documentation</h2>
+<!-- $$$animation -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="animation-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">animation</span> : <span class="type"><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Configures auto scale animation of the series.</p>
+<p>Specifies the configuration of the axis auto scale animation.</p>
+<p><b>See also </b><a href="qml-qttimeseriescharts-chartsanimation.html" translate="no">ChartsAnimation</a>.</p>
+</div></div><!-- @@@animation -->
+<br/>
+<!-- $$$enabled -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="enabled-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">enabled</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Enables or disables auto scale for the axis.</p>
+<p>If this property is set to <code translate="no">false</code>, the axis ticks are not scaled.</p>
+<p>The default value is <code translate="no">false</code> .</p>
+</div></div><!-- @@@enabled -->
+<br/>
+<!-- $$$marginBottom -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="marginBottom-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">marginBottom</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Top margin between the top edge of the axis and the lowest series item.</p>
+<p>The value is defined as a proportion of the series height, it it is set to 0.2 then the margin will be 20% of the height.</p>
+<p>The default value is 0.0.</p>
+</div></div><!-- @@@marginBottom -->
+<br/>
+<!-- $$$marginTop -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="marginTop-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">marginTop</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Top margin between the top edge of the axis and the highest series item.</p>
+<p>The value is defined as a proportion of the series height, it it is set to 0.2 then the margin will be 20% of the height.</p>
+<p>The default value is 0.0.</p>
+</div></div><!-- @@@marginTop -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$animationChanged[overload1]$$$animationChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="animationChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">animationChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when animation changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAnimationChanged</code>.</p>
+</div></div></div><!-- @@@animationChanged -->
+<br/>
+<!-- $$$enabledChanged[overload1]$$$enabledChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="enabledChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">enabledChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the value of enabled changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onEnabledChanged</code>.</p>
+</div></div></div><!-- @@@enabledChanged -->
+<br/>
+<!-- $$$marginBottomChanged[overload1]$$$marginBottomChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="marginBottomChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">marginBottomChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the bottom margin changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onMarginBottomChanged</code>.</p>
+</div></div></div><!-- @@@marginBottomChanged -->
+<br/>
+<!-- $$$marginTopChanged[overload1]$$$marginTopChanged -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="marginTopChanged-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">marginTopChanged</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal is emitted when the top margin changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onMarginTopChanged</code>.</p>
+</div></div></div><!-- @@@marginTopChanged -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$scale[overload1]$$$scalebool -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="scale-method">
+<td class="tblQmlFuncNode"><p>
+<span class="type">void</span> <span class="name">scale</span>(<span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span> <i>animate</i>)</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Performs the actual scaling of the axis. The <i translate="no">animate</i> argument can be used to disable animation when it is enabled in properties to scale series programmatically instantly, for example during initialisation.</p>
+</div></div><!-- @@@scale -->
+<br/>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <abbr title="Copyright">&copy;</abbr> 2025 <span translate="no">The Qt Company Ltd.</span>
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the <span translate="no">Free Software Foundation</span>.<br/>    <span translate="no">Qt</span> and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of <span translate="no">The Qt Company Ltd.</span> in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+<script type="text/javascript" src="scripts/prettify.js"></script>
+<script type="text/javascript" src="scripts/module.js"></script></body>
+</html>
